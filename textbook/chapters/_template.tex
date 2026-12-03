@@ -1,0 +1,45 @@
+% =====================================================================
+%  Chapter template.  To start a new chapter <slug> (one lowercase word):
+%   1. copy this file to chapters/<slug>.tex and bib/_template.bib to bib/<slug>.bib
+%   2. replace every "slug" below with <slug>
+%   3. add \include{chapters/<slug>} to main.tex
+%   4. put figures in graphics/<slug>/
+%  Labels:  ch:slug  sec:slug:name  fig:slug:name  tab:slug:name  eq:slug:name
+%  Refer to them with \cref{...} (or \vref{...} to add "on the next page").
+% =====================================================================
+\chapter{Chapter Title}
+\label{ch:slug}
+\begin{refsection}[bib/slug.bib]
+\nocite{*}
+
+\begin{quote}
+Opening quote
+\end{quote}
+
+\section{Lesson Plan}\label{sec:slug:plan}
+
+% \begin{marginfigure}
+%   \includegraphics[width=\linewidth]{slug/figure-file}
+%   \caption[Short title]{\textsc{Short title} Caption text.}
+%   \label{fig:slug:name}
+% \end{marginfigure}
+
+\section{First Topic}\label{sec:slug:first}
+
+Key terms: \term{key term}.  Citations: \sidecite{Key2024}.
+
+\section{Activities}\label{sec:slug:activities}
+
+\section{Resources}\label{sec:slug:res}
+
+\subsection{Bibliography}\label{sec:slug:res-bib}
+% One paragraph per topic group; the group is the entry's keywords field.
+\paragraph{Topic group}
+\bibtopic{topic}
+
+% Entries no \bibtopic printed (prints nothing if there are none)
+\bibothers
+
+\section{Questions}\label{sec:slug:questions}
+
+\end{refsection}

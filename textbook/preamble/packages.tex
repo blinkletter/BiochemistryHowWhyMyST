@@ -1,0 +1,61 @@
+% ---- General packages --------------------------------------------------
+\usepackage{microtype}   % better justification
+\usepackage{xspace}      % smart trailing space in macros
+% Tables
+\usepackage{booktabs}
+\usepackage{rotfloat}
+\usepackage{threeparttable}
+\usepackage{longtable}
+% Graphics: every \includegraphics path is relative to graphics/
+\usepackage{graphicx}
+\usepackage{overpic}
+\graphicspath{{graphics/}}
+% Verbatim
+\usepackage{fancyvrb}
+\fvset{fontsize=\normalsize}
+% Chemistry, maths, units
+\usepackage[version=4]{mhchem}
+\usepackage{mathtools}
+\usepackage{nicefrac}
+\usepackage[separate-uncertainty=true, table-align-uncertainty=true]{siunitx}
+\DeclareSIUnit\atm{atm}
+% Lists
+\usepackage{enumitem}    % resumable enumerate lists
+\usepackage{paralist}    % \compactitem
+% Margin notes: marginfix stacks notes so they never overlap, moving one to the
+% next page if the margin is full (no more "Marginpar moved" warnings).
+\usepackage{marginfix}
+% Gap between stacked margin notes. Set it here, not with \vspace at the end of
+% each note (tufte default 10pt; the old per-note \vspace{1em} made it about 18pt).
+\setlength{\marginparpush}{18pt}
+% [BHW 2026-12] A figure or table placed "here" in the text has its caption in the
+% margin, which marginfix cannot see. Reserve the margin beside such a float so
+% notes are not placed over its caption. (Floats at the top or bottom of a page
+% are outside marginfix's margin already.)
+\makeatletter
+% tufte \smash-es the caption, so the float box is only as tall as the figure:
+% record the caption's height per float box when tufte builds it.
+\NewCommandCopy\bhw@orig@float@textwidth\@tufte@float@textwidth
+\renewcommand{\@tufte@float@textwidth}[3][0pt]{%
+  \expandafter\xdef\csname bhw@caph@\number\@currbox\endcsname
+    {\the\dimexpr\ht#3+\dp#3-(#1)\relax}%
+  \bhw@orig@float@textwidth[#1]{#2}{#3}}
+\def\bhw@reserve@margin{%
+  \ifx\mfx@marginstart\relax\else
+    \dimen@\dimexpr\@pageht+\@pagedp+\intextsep\relax
+    \ifdim\dimen@<\mfx@marginstart\relax \dimen@\mfx@marginstart\relax\fi
+    \dimen@ii\dimexpr\ht\@currbox+\dp\@currbox\relax
+    \ifcsname bhw@caph@\number\@currbox\endcsname
+      \ifdim\csname bhw@caph@\number\@currbox\endcsname>\dimen@ii
+        \dimen@ii\csname bhw@caph@\number\@currbox\endcsname\relax\fi
+      \expandafter\xdef\csname bhw@caph@\number\@currbox\endcsname{0pt}%
+    \fi
+    \MFX@cons\mfx@marginpieces{\noexpand\@elt{\mfx@marginstart}{\the\dimen@}}%
+    % gap below the caption: tufte notes draw their first line above their box
+    \xdef\mfx@marginstart{\the\dimexpr\dimen@+\dimen@ii+\marginparpush+\baselineskip\relax}%
+    \global\advance\Mfx@piece@count\@ne
+  \fi}
+\patchcmd{\@addtocurcol}{\vskip\intextsep\box\@currbox}
+  {\vskip\intextsep\bhw@reserve@margin\box\@currbox}{}
+  {\PackageWarningNoLine{BHW}{Could not patch \string\@addtocurcol: notes may overlap captions}}
+\makeatother

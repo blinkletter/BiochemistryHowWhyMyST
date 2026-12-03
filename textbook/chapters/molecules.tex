@@ -1,0 +1,1868 @@
+\chapter{From Atoms to Molecules to Reactions}
+\label{ch:molecules}
+% References: bib/molecules.bib
+\begin{refsection}[bib/molecules.bib]
+\nocite{*}
+
+\begin{quote}
+Let us begin our journey into biochemistry. We will start with how atoms and molecules are treated in this course. This chapter will mostly be familiar to you and you should review your chemistry knowledge whenever you come across something that you have forgotten. It won't take much to remind yourself of what you have learned already.
+
+You have explored everything in this chapter before, but I want to express these ideas in the context of biochemistry to lay the table for what is to come. 
+
+\end{quote}
+
+\section{Lesson Plan}
+
+\begin{marginfigure}
+    \caption[Water in water]{\textsc{A visualization of water} as a liquid. Water is the defining biomolecule of life on Earth. It is the solvent for all biochemical reactions, and a participant in many. $\downarrow$ }  
+    \medskip
+    \centering
+%    \setlength{\fboxsep}{0pt}
+%    \setlength{\fboxrule}{0.5pt}
+%    \fbox{
+    \includegraphics[width=150pt]{molecules/AA-visualization-of-water.png}
+%    }
+    \label{fig:molecules:water-visualization}
+\figcredit{Image produced using \textit{UCSF ChimeraX}. For instructions creating this visualization, see the \imageswebbook.}
+
+\end{marginfigure}
+
+
+
+Atoms can be combined into molecules and these stable arrangements of nuclei and electrons can change. The energies of each arrangement and the path for changes define how chemistry works. In many ways, biochemistry is a simpler subset of the general and organic chemistry that you have already mastered. Almost everything in this course is from the top two rows of the periodic table and all the reactions must happen in water. We will begin with atoms and end with simplest biomolecule, water.
+
+First, we will consider the atoms of life (\cref{sec:molecules:atomsoflife}) and then we will consider the periodic table (\cref{sec:molecules:periodic}) and what it reveals about opportunities to extract energy from the elements alone. Electron transfer between elements is an example of oxidation and reduction (\cref{sec:molecules:ox}). We will describe the nature of covalent bonds and use VSEPR theory and Lewis structure to present molecules (\cref{sec:molecules:bonds}). We will then briefly explore the idea of molecular orbitals and how they explain observations in structure and bonding that Lewis structure alone cannot (\cref{sec:molecules:mo,sec:molecules:hybridmo}). 
+
+The structure and chemistry of a short list of important functional groups will be discussed (\cref{sec:molecules:fungroups,sec:molecules:morefungroups}) followed by the effect of conjugation on the structure and reactivity of functional groups (\cref{sec:molecules:conjugation}). 
+
+
+Bonding in molecules can be changed in a chemical reaction and we will explore the idea of moving electrons around to change bonds (\cref{sec:molecules:react}). The new arrangement will have a different energy and so we will discuss thermodynamics and equilibrium (\cref{sec:molecules:equil}). The kinetics of these reactions and the pathways by which they occur are discussed with the first hints of how we can use that knowledge to understand the function of enzymes (\cref{sec:molecules:mech}).
+
+%In the next chapter, we will use water as an example of a biomolecule and its chemistry .
+
+You will have seen all of these topics in greater detail in your previous general chemistry and organic chemistry courses, so I will try to be a brief as possible. Please review these topics on your own as necessary.
+
+%\medskip \begin{compactitem}
+%\item	Periodic table
+%\item	Oxidation and Reduction
+%\item	Bonds, Lewis Structure
+%\item	Molecular Orbitals
+%\item	Reactions
+%\item	Equilibrium
+%\item	Mechanisms
+%\item	Example of water
+%\end{compactitem}
+
+\section{The Elements of Life}
+\label{sec:molecules:atomsoflife}
+
+Is there something special about biochemistry? For one thing, we must embrace water as the solvent for all our reactions. In organic chemistry we can do amazing things with anhydrous conditions, organic solvents, and rare elements for catalysis. Many important elements used by the organic chemist are expensive and require delicate handling. Biochemistry uses light elements like hydrogen, carbon, oxygen, and nitrogen. Base metals and few rare ones provide specialized chemistry.%
+\sidecite{Remick2023}
+Let us consider the availability of elements for biochemistry, as expressed by their abundance on Earth in \vref{fig:molecules:elementalabundance} 
+
+
+
+\begin{figure}[htbp]
+  \centering
+     \begin{overpic}[width=4in]{molecules/AB-ElementsEarth.pdf}
+        \put(0,0){\includegraphics[width=4in]{molecules/AB-ElementsEarthOverlay3.pdf}}
+     \end{overpic}
+%    \includegraphics[width=4in]{molecules/ElementsEarth.pdf}
+%  \checkparity This is an \pageparity\ page.%
+   \caption[The abundance of the elements in the crust of the Earth][3em]{\textsc{The abundance of the elements in the crust of the Earth}. \\ $\longleftarrow$ \\ A plot of elemental abundance expressed as mass fraction of an element in the Earth's crust. \\ \smallskip
+The common elements found in biomolecules are highlighted in green; the essential trace elements in red; and important salt ions in blue. For contrast, the most important industrial catalysts are highlighted in orange. Other elements of interest are indicated in black.\\ \smallskip
+\figcredit{Data is from the Wikipedia data page\citesn{WikiElementAbundance} for elemental abundance and uses the data sets sourced from the CRC handbook of Chemistry and Physics. I created this image using \textit{MatPlotLib}. It was inspired by a similar image from \href{https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth\%27s_crust}{Wikipedia}. For instructions creating this plot, see the \imageswebbook for more information}}
+  \label{fig:molecules:elementalabundance}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+
+
+It seems that biochemistry favours the lighter elements. Is this simply because they are available? If biochemistry is selecting these elements for chemical reasons, then one might hypothesize that they would become concentrated in biomass relative to the surroundings.
+ 
+
+\subsection{Activity: Elements in Biology} 
+
+We can investigate the hypothesis that life would concentrate essential elements within the biomass of Earth. One method would be to  correlate data of elemental abundance in various milieu. There are several sets of data available for elemental abundance in biological and mineral settings that we can compare.%
+\sidecite{WikiElementAbundance}%
+\tss{,}\sidecite{WikiHumanComposition}%
+\tss{,}\sidecite{Harte1988} 
+
+What do you want to consider? Harte has collected data for elemental abundance in the earth's biomass and its crust.\citesn{Harte1988} We could plot these against each other and see what trends are apparent. We could use different sources for the numbers. The CRC handbook of Chemistry and Physics has tables of abundance data for the Earth's crust and oceans.\citesn{WikiElementAbundance} Hardworking Wikipedia editors have assembled a data set of elemental abundance in humans from diverse sources.\citesn{WikiHumanComposition}
+
+For my contribution, I will plot the elemental abundance observed in humans compared to that of seawater in \cref{fig:molecules:elementalhumansea}. The ocean seems to be a good baseline for the chemistry of life. Do you agree? 
+
+\begin{figure}[htbp]
+   \centering
+     \begin{overpic}[width=4in]{molecules/AC-ElementsHumanSeawater.pdf}
+        \put(0,0){\includegraphics[width=4in]{molecules/AC-ElementsHumanSeawaterOverlay3.pdf}}
+     \end{overpic}
+%    \includegraphics[width=4in]{molecules/ElementsEarth.pdf}
+%  \checkparity This is an \pageparity\ page.%
+   \caption[Comparing elemental abundance in humans and seawater]{\textsc{Comparing elemental abundance in humans and seawater}. \\ $\longleftarrow$ \\ A plot of elemental abundance expressed as mass fraction of an element in human beings against the mass fraction in seawater. \\ \smallskip
+The common elements found in biomolecules are highlighted in green; the essential trace elements in red; and important salt ions in blue. For contrast, the most important industrial catalysts are highlighted in orange. Other elements of interest are indicated in black.\\ \smallskip
+\figcredit{Data sets were sourced from Wikipedia.\citesn{WikiElementAbundance,WikiHumanComposition} I created this image using \textit{MatPlotLib}. For instructions creating this plot, see the \imageswebbook for more information}}
+\label{fig:molecules:elementalhumansea}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+\begin{activitynote}
+You can explore the data sets on your own. Go to the workbook page in the \imageswebbook for \vref{fig:molecules:elementalhumansea}. There you will find interactive plots for several data pairings. Poke around these plots and consider what trends are apparent to you. Do you agree that the elements of life are a subset of the elements available? Does living chemistry favour some elements over others? Try combining the data sets differently. How does elemental abundance in the lithosphere correlate to elemental abundance in the biosphere. How does the biosphere compare to human tissue? Have fun with data. Did you find any surprises? What's up with lead and mercury? Are we poisoning ourselves?
+\end{activitynote}
+The elemental abundance of hydrogen and oxygen is very similar between humans and the ocean, highlighting the essential role of water in biochemistry. One striking observation is that the abundance of carbon, nitrogen, phosphorus, and iron is \num{e4} to \num{e7}-fold greater in humans than in the sea. These elements are essential to life, and living things must fight for them. Nitrogen, phosphorus, and iron are in low supply in the ocean and are limiting nutrients in most marine ecosystems. Living chemistry is not merely selective for these elements; it must scheme and strategize about how to obtain them. Welcome to the struggle.
+
+
+
+
+%%%%%%%%%%%%
+
+
+\section{The Periodic table}
+\label{sec:molecules:periodic}
+
+\begin{reviewnote}{General Chemistry}
+The subject of 
+\href{https://openstax.org/books/chemistry-atoms-first-2e/pages/3-4-electronic-structure-of-atoms-electron-configurations}
+{electronic structure}
+ of elements, their 
+\href{https://openstax.org/books/chemistry-atoms-first-2e/pages/3-5-periodic-variations-in-element-properties}
+{properties}
+, the
+\href{https://openstax.org/books/chemistry-atoms-first-2e/pages/3-6-the-periodic-table}
+{periodic table}
+ and the 
+\href{https://openstax.org/books/chemistry-atoms-first-2e/pages/4-4-lewis-symbols-and-structures}
+{octet rule}
+ can be reviewed in 
+ \openstax{chemistry-atoms-first-2e}{3-introduction}{chapter~3},
+ \openstax{chemistry-atoms-first-2e}{4-introduction}{chapter~4}
+  and 
+  \openstax{chemistry-atoms-first-2e}{5-introduction}{chapter~5} of 
+  ``\openstaxbook{chemistry-atoms-first-2e}{Chemistry: Atoms First}'' by Flowers et al. at OpenStax.
+\end{reviewnote}
+You spent time in your general chemistry course becoming familiar with the periodic table. This table is a graphical arrangement of electron shells in elements. Hydrogen and helium have a shell that can hold 2 electrons. Lithium through Neon have a second shell that can hold eight. You will recall the \term{octet rule} that states that elements prefer to have eight electrons in their valence shell (except for hydrogen and helium, of course). This is generally true for the upper rows of the table, before electronic arrangements get complicated. Speaking of complicated, the transition metals, such as iron and copper, have electrons in a shell that can hold ten electrons. Interesting chemistry becomes available here and we see these metals used in special cases where electron transfer reactions occur in biochemistry. For almost every reaction in this textbook, we will need only consider the octet rule and and the Lewis acid/base model.
+
+\begin{reviewnote}{Organic Chemistry}
+Almost every reaction in biochemistry is simply an acid-base interaction if you use \openstax{organic-chemistry}{2-11-acids-and-bases-the-lewis-definition}{the Lewis definition of acids and bases} as presented in \openstax{organic-chemistry}{2-why-this-chapter}{chapter~2} of ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax.
+\end{reviewnote}
+
+ 
+\begin{figure}[htbp]
+  \centering
+     \includegraphics[width=4in]{molecules/AD-White_periodic_table_color.pdf}
+%  \checkparity This is an \pageparity\ page.%
+   \caption[Periodic Table of the Elements][0em]{\textsc{The periodic table of the elements}. \\ $\longleftarrow$ \\ Color highlights are the same as used in \cref{fig:molecules:elementalabundance,fig:molecules:elementalhumansea}. \\ \smallskip
+The common elements found in biomolecules are highlighted in green; the essential trace elements in red; and important salt ions in blue. For contrast, the most important industrial catalysts are highlighted in orange. Other elements of interest are indicated in black. Extremely rare or non-existent radioactive elements are faded.\\ \smallskip
+\figcredit{Image was obtained from the \href{https://commons.wikimedia.org/wiki/File:White_periodic_table.svg}{Wikimedia commons} on April 30, 2026. Public domain. I edited the image with Affinity Publisher.}}
+  \label{fig:molecules:periodictable}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+The chemical properties of each element are different and give rise to their roles in biochemistry. The major biochemical elements, CHONPS, form strong covalent bonds with each other. The common salt ions, \ce{Na+},\ce{K+},\ce{Mg^{+2}}, and \ce{Cl-}, are used to maintain ionic concentrations and overall electrical charge differences between the inside and the outside of a cell. The trace elements are used in specialized chemistry. I included \ce{Ca^{+2}} in this trace element category because of its functional role in signalling. Would you have placed it in a different category?
+
+\begin{activitynote}
+Discuss with your peers whether I made the right choice about how I grouped calcium into the trace elements. After a few weeks, circle back to this topic and see if you have changed your mind.
+\end{activitynote}
+
+
+The other highlighted elements are important elements used in catalysts for industry or as precious metals. Those elements may make some people rich, but they have no role in biochemistry. There are a few elements that are used by living things that are not highlighted because I do not plan to discuss them in this book. For example, silicon is used to make the shells of diatoms. Diatoms are a very important class of algae that make more than a third of the oxygen produced in the oceans%
+\sidecite{Benoiston2017} and I am not going to mention them again.
+
+\section{Oxidation and Reduction}
+\label{sec:molecules:ox}
+
+Living chemistry works by taking advantage of systems that are far from equilibrium and catalyzing the movement toward that equilibrium. Along the way, the machinery of life uses this downhill movement to a lower energy state to power the processes of life.
+
+\begin{marginfigure}
+  \centering
+
+\caption[Image of Hydrothermal Vent Worms]{\textsc{Weird worms} living near hydrothermal vents in the deep ocean have a symbiotic relationship with bacteria that power their metabolism by transferring electrons from sulphur to oxygen. 
+%Hydrogen sulphide and oxygen want to make sulphuric acid and the bacteria harness that process as it falls downhill in energy toward equilibrium. 
+$\downarrow$\\ \smallskip }
+\includegraphics[width=140pt, height=140pt]{molecules/AE-tube_worms.jpg
+}
+
+    \label{fig:molecules:worms}
+\figcredit{Image from \href{https://oceaninfo.com/animals/giant-tube-worm/}{oceaninfo.com}. Open access CC BY-NC-SA 2.0.}
+\end{marginfigure}
+
+
+I was not around four billion year ago, but you can imagine that the Earth was very different with lots of fresh chemical elements available and wanting to reach a lower energy state. Today, at deep ocean thermal vents, elements are being released from the Earth's mantle and can react with other elements in seawater to reach that lower energy state. Microorganisms are there to help and capture that energy to grow.
+
+Here is a bad example.%
+\sidenote{Bad examples and bad analogies are my favourite kinds.
+}
+Metallic sodium is high in energy and so is chlorine gas. Neither exists on Earth unless manufactured by industry using large amounts of electricity. Look at the periodic table; sodium has a single electron in its outer valence shell. Right beneath that shell is a shell with eight electrons. If that one electron could leave we would have \ce{Na+}, with a new outer valence shell of eight electrons. Chlorine has seven electrons in its outer valence shell. If it could gain one electron, it would have a filled shell of eight. Sound's like these two should meet. Wear your safety goggles! After the explosion and fire, we will have \ce{Na+} and \ce{Cl-}, a low-energy salt. We have started at a high-energy state and reached a low energy state. That is the goal of all of living chemistry. Along that road from high to low, we can make amazing things happen.
+
+
+\begin{reviewnote}{General Chemistry}
+You can review \openstax{chemistry-atoms-first-2e}{16-3-electrode-and-cell-potentials}{redox half reactions} and converting \openstax{chemistry-atoms-first-2e}{16-4-potential-free-energy-and-equilibrium}{electrical potential to free energy} in chapter 16 of ``\openstaxbook{chemistry-atoms-first-2e}{Chemistry: Atoms First}'' by Flowers et al. at OpenStax.
+
+\smallskip
+%Consider the half-reactions that you learned in general chemistry. 
+We can express the exchange of electrons between \ce{Na} and \ce{Cl2} as half reactions.
+\begin{equation*}
+\begin{alignedat}{2}
+\ce{Na &-> Na+ + e-} \qquad & \Delta E^\circ &= +\qty{2.71}{V} \\
+\ce{Cl2 + 2e- &-> 2Cl-} \qquad & \Delta E^\circ &= +\qty{1.36}{V}
+\end{alignedat}
+\end{equation*}
+
+Each half reaction produces energy, as expressed in volts. Add the voltages together and we get \qty{4.07}{V} of electromotive energy per electron. 
+%You will recall that the voltages in half reactions are for each electron.
+
+\smallskip
+The balanced equation is\ldots
+\begin{equation*}
+\begin{alignedat}{2}
+\ce{2Na &-> 2Na+ + 2e-} \qquad & \Delta E^\circ &= +\qty{2.71}{V} \\
+\ce{Cl2 + 2e- &-> 2Cl-} \qquad & \Delta E^\circ &= +\qty{1.36}{V} \\
+\noalign{\vskip 3pt\hrule \vskip 3pt}
+\ce{2Na + Cl2  &-> 2Na+ +2Cl-} \qquad & \Delta E^\circ &= +\qty{4.07}{V} 
+\end{alignedat}
+\end{equation*}
+
+We can convert this electron transfer energy from volts to Joules.
+\begin{equation*}
+\begin{aligned}
+\Delta G^\circ &= -nF\Delta E^\circ \\
+\Delta G^\circ &= -2 \cdot \qty{96500}{\joule\per\mole\per\volt} \cdot \qty{4.07}{\volt} \\
+\Delta G^\circ &= \qty{-785}{\kilo\joule\per\mole}
+\end{aligned}
+\end{equation*}
+
+That's a lot of energy. This is more like a bomb than a battery.
+\end{reviewnote}
+
+
+
+When an element loses an electron, we say that it is \term[oxidation]{oxidized} (\ce{Na+} is the oxidized form of \ce{Na}). When an element gains an electron, we say that it is \term[reduction]{reduced} (\ce{Cl-} is the reduced form of \ce{Cl}).
+
+Oxidation and reduction are very important in biochemistry. Not the above example, though. It's spectacular, but it does not occur in biochemistry. We will revisit the idea of oxidation and reduction later in the course.
+
+
+
+\section{Bonds and Lewis Structure}
+\label{sec:molecules:bonds}
+
+In biochemistry, we construct bonds using the valence bond model and visualize the electrons around elements with Lewis structure diagrams. A simple set of rules explains most structures and reactions in biochemistry. But first, we will consider a connection that is not a bond---the ionic bond (it's not a bond).
+
+\subsection{Ionic Bonding}
+\label{sec:molecules:bonds-ionic}
+
+One observation in the periodic table is the trend in electronegativity. This is a measure of the affinity of an element for electrons. In general, electronegativity increase left-to-right and bottom-to-top on the table.%
+\sidecite{WikiElectronegativity} 
+Chlorine is much more electronegative than sodium and the electron will stay with the chloride anion. Nevertheless, rock salt is called ``rock'' for a reason. The formation of \ce{NaCl} in the redox reaction presented in \vref{sec:molecules:ox} did not create any bonds. The chloride anion will not share any electrons with the sodium cation. The ions of \ce{NaCl} can arrange in a crystal lattice of alternating charges. A separated ion is a very, very high-energy thing. There is a large preference for the oppositely charged ions to pair up in a crystal. 
+
+\begin{figure}[htbp]
+  \centering
+   \caption[Electronegativity Trends in the Periodic table][0em]{\textsc{Electronegativity trends} across the rows of the periodic table. \\ $\longleftarrow$ \\ A plot of Pauling electronegativity values along the periodic table. The common elements found in biomolecules are highlighted in green; the essential trace elements in red; and important salt ions in blue.
+\figcredit{Pauling electronegativity values were sourced from Wikipedia.\citesn{WikiElectronegativity} and are also available in \openstax{chemistry-atoms-first-2e}{4-2-covalent-bonding}{Chapter 4.2} of ``\openstaxbook{chemistry-atoms-first-2e}{Chemistry: Atoms First}'' by Flowers et al. at OpenStax. I created this image using \textit{MatPlotLib} and edited it in Affinity Publisher. For instructions creating this plot, see the \imageswebbook .}}
+
+     \begin{overpic}[width=4in]{molecules/AF-PaulingPlot.pdf}
+        \put(0,0){\includegraphics[width=4in]{molecules/AF-PaulingPlotOverlay.pdf}}
+     \end{overpic}
+
+%\includegraphics[width=300pt, height=220pt]{box.png}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:electronegplot}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+
+\begin{reviewnote}{General Chemistry}
+The subjects of \openstax{chemistry-atoms-first-2e}{4-1-ionic-bonding}{ionic bonds} and \openstax{chemistry-atoms-first-2e}{4-2-covalent-bonding}{covalent bonds} are discussed in \openstax{chemistry-atoms-first-2e}{4-introduction}{chapter~4} of ``\openstaxbook{chemistry-atoms-first-2e}{Chemistry: Atoms First}'' by Flowers et al. at OpenStax.
+\end{reviewnote}
+
+
+The energy to break up the ions in a salt crystal, the \term{lattice energy}, is \qty{788}{\kilo\joule\per\mole}. The energy to separate a \ce{NaCl} pair in gas phase is \qty{590}{\kilo\joule\per\mole}. This is a very strong connection and is sometimes called an \term{ionic bond}. It's not a bond though; it is a favourable association that can be out-competed by a better offer. We will soon see that water can provide similar interaction energies for the ions and allow them to separate into aqueous solution.
+
+\medskip
+\begin{figure}[htbp]
+  \centering
+   \caption[Ionic Bonding in NaCl][0em]{\textsc{Ionic bonding in }\ce{NaCl}. \\ $\longleftarrow$ \\ Separating a pair of ions in gas phase take a large amount of energy. It takes even more energy to separate ions from a crystal lattice. Water is highly polar and can provide similar electrostatic stabilization compared to the crystal lattice and many ionic solids easily dissociate in water. In organic solvent, separating the ions takes a large amount of energy. We will see that effect in the non-polar environment present in the centre of many proteins.\\ \smallskip
+\figcredit{Image was made using ChemDoodle and then edited the image with Affinity Publisher.}}
+\includegraphics[scale=0.7]{molecules/AG-Ionicbonds.pdf}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:sodiumchlorineboom}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+
+\subsection{Covalent Bonding}
+\label{sec:molecules:bonds-covalent}
+
+
+
+A bond can be imagined as a pair of electrons that is being shared between the atoms. Gilbert Lewis would depict methane as a carbon atom, with four electrons in its outer valence shell, interacting with four hydrogen atoms, each with one electron in their valence shell. Lewis would propose that this makes four \term[covalent bond]{covalent bonds}, each composed of a shared pair of electrons. Carbon has a similar electronegativity to hydrogen. Carbon and hydrogen atoms can share electrons almost equally in a covalent bond. By sharing the electrons, the atoms are able to satisfy their valence shells: eight electrons for the carbon and two each for the hydrogens. Lewis structures use a line to represent each electron pair in a bond. The energy required to separate the four covalent \ce{C-H} bonds in methane is \qty{415}{\kilo\joule\per\mole} per bond. This is the \term{dissociation energy} for the covalent bond. Although this takes slightly less energy than separating the ionic pair of \ce{NaCl}, there will be no better offers. Covalent bonds make molecules that will not separate. The molecule could rearrange or exchange covalent bonds and become something new, but it won't just separate in solvent like salt can. Covalent bonds define separate discrete assemblies of atoms that we call \term[molecule]{molecules}.
+
+\medskip
+\begin{figure}[htbp]
+  \centering
+
+\caption[Covalent Bonds in Methane]{\textsc{Covalent bonds in methane}\\ $\longleftarrow$\\ The valence electrons of hydrogen and carbon pair up perfectly in \ce{CH4}.\\ \smallskip
+\figcredit{Image was made using ChemDoodle and then edited the image with Affinity Publisher.}}
+\includegraphics[scale=0.7]{molecules/AH-methanecovalent2.pdf}
+\label{fig:molecules:covalentmethane}
+
+\end{figure}
+
+In \vref{fig:molecules:covalentmethane}, the structure of methane is shown in the classic Lewis dot structure as well as other versions of the Lewis structure. The Kekulé style is named after August Kekulé, who first drew atoms connected by lines long before electrons were discovered. Donald Cram popularized the ``dash and wedge'' style that denotes relative positions of atoms in 3D space. The tetrahedron reveals the tetrahedral structure of methane.
+
+
+
+\subsection{Polar Covalent Bonding}
+\label{sec:molecules:bonds-polar}
+
+
+\begin{reviewnote}{General Chemistry}
+The subject of \openstax{chemistry-atoms-first-2e}{4-6-molecular-structure-and-polarity}{polar bonds} and the net polarity of a molecule is discussed in 
+\openstax{chemistry-atoms-first-2e}{4-introduction}{chapter~4}
+ of ``\openstaxbook{chemistry-atoms-first-2e}{Chemistry: Atoms First}'' by Flowers et al. at OpenStax. \openstax{chemistry-atoms-first-2e}{10-1-intermolecular-forces}{Intermolecular forces} in solution, such as van der Waals, dipole-dipole, ion interactions and hydrogen-bonding forces are discussed in 
+ \openstax{chemistry-atoms-first-2e}{10-introduction}{chapter~10}.
+\end{reviewnote}
+
+Oxygen can share electrons with hydrogen or carbon and make a covalent bond. Oxygen is significantly more electronegative, and a bond to hydrogen or carbon will have electron sharing that is unequal. The electrons will favour the electronegative oxygen and it will have slightly higher electron density. This results in a small negative charge on the oxygen and a small positive on the carbon or hydrogen. This is a \term{polar covalent bond}. 
+
+\medskip
+\begin{figure}[htbp]
+  \centering
+
+\caption[Polar Covalent Bonds]{\textsc{Polar Covalent Bonds}\\ $\longleftarrow$\\ Oxygen is more electronegative than hydrogen and the \ce{O-H} bonds of water are highly polar. \\ \smallskip Observe that in the Kekulé style we often do not show the lone pairs.\\ \smallskip
+\figcredit{Image was made using ChemDoodle and then edited the image with Affinity Publisher.}}
+\includegraphics[scale=0.7]{molecules/AI-waterpolarbond2.pdf}
+\label{fig:molecules:polarcovalentbonds}
+\end{figure}
+
+The slight difference in charge means that the bond generates a weak electric field called a \term{dipole}. The dipoles of several polar bonds in a molecule will add up to a \term{net dipole} for a molecule. Assuming that the dipoles do not cancel out, the molecule will have a net electric field that will result in weak attractive forces between other dipoles, just like a bag of magnets might all stick together.%
+\sidenote{This is a classic bad analogy. Magnetic fields and electric fields, although related, are very different.}
+ The dissociation energies for the \ce{C-O} and \ce{O-H} polar bonds in methanol are \qty{385}{\kilo\joule\per\mole} and \qty{440}{\kilo\joule\per\mole}, respectively. The \ce{O-H} bond is slightly stronger than the \ce{C-H} bond. This has been interpreted as the weak opposite charges adding some extra attractive force between the atoms, but the real answer is more complicated. 
+
+
+
+
+\subsection{Dipoles and Hydrogen Bonds}
+\label{sec:molecules:bonds-dipoles}
+
+
+\begin{marginfigure}
+  \centering
+   \caption[Hydrogen Bonding]{\textsc{Hydrogen bonding in water}.  Each molecule has two lone pairs that can accept H-bonds and two \ce{O-H} bonds that can donate H-bonds. An extensive network of H-bonds defines the physical properties of water. $\downarrow$}
+\medskip
+\includegraphics[scale=0.7]{molecules/AJ-waterHbonds.pdf}
+
+\raggedright
+\smallskip
+\figcredit{Image was made using ChemDoodle.}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:hydrogenbondswater}
+  %\zsavepos{pos:textfig}
+\end{marginfigure}
+
+
+Polar bonds between hydrogen and oxygen or nitrogen can align dipoles to orient the weakly electropositive hydrogen toward the weakly electronegative heteroatom. This dipole-dipole interaction is weakly stabilizing. But these groups can have a further, stronger association---the \term{hydrogen bond}. A hydrogen bond results when the electron-dense oxygen or nitrogen of one group donates a small amount of electron density to the electron-poor hydrogen atom on the adjacent group. This relaxes the uneven electron density and results in lower energy because electrons hate each other.%
+\sidenote{That was another bad analogy. Electrons are lower in energy if they can find a way to be farther apart. Spreading out along a hydrogen bond is one way to do this. Electrons do not feel love or hate. They are the uncaring automatons that power our AI overlords.} 
+The energy required to separate the hydrogen bond is highly dependant on the situation, but can be ball-parked at about \qty{20}{\kilo\joule\per\mole}.
+
+
+
+In water, we will see that ionic bonds have almost no importance. Ask the rock salt what happened to it in water. Hydrogen bonds, although weak, have an important role in enabling and organizing the associations of molecules in water. We will return to this subject in \cref{sec:water:example}.
+
+\subsection{Activity: Making Molecules}
+\label{sec:molecules:bonds-activity}
+
+This activity will review the rules of valence bond theory, Lewis structure diagrams, polar bonds and molecular dipole moments. The short discussion above cannot truly review this subject; I wrote it to remind you that you have seen it all of this before. By practicing, you will quickly remind yourself of this very important topic. In biochemistry, molecules are constantly changing in chemical reactions that manipulate the building blocks of life. To understand these reactions, you must first be able to interpret the structure of a molecule; especially where the electrons are. 
+
+
+You will recall that covalent bonds can be predicted using valence bond theory. Every atom needs four pairs of electrons around it (the octet rule) and hydrogen needs a single pair. 
+
+\begin{reviewnote}{Organic Chemistry}
+The subjects of \openstax{organic-chemistry}{1-4-development-of-chemical-bonding-theory}{bonds in molecules}, \openstax{organic-chemistry}{2-1-polar-covalent-bonds-and-electronegativity}{polar covalent bonds}, and \openstax{organic-chemistry}{2-2-polar-covalent-bonds-and-dipole-moments}{dipoles} are discussed in \openstax{organic-chemistry}{1-why-this-chapter}{chapter~1} and \openstax{organic-chemistry}{2-why-this-chapter}{chapter~2} of ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax.
+\end{reviewnote}
+
+In this activity, we will consider ammonia (\ce{NH3}). Nitrogen has five valence electrons. We place them in four groups spaced around the nitrogen atom. We see that we have one pair and three single electrons. Hydrogen has a single valence electron. Let us match the three hydrogens, each with a single valence electron, to the three single electrons of nitrogen. We now have ammonia. It has three covalent bonds between nitrogen and hydrogen. There are four clouds of electrons around the nitrogen centre: three pairs of electrons in bonds, and the lone pair of electrons. VSEPR theory states that these electron clouds need to be as-far-apart-as-possible.%
+\sidenote{I want to rename VSEPR theory to be AFAAP (as-far-apart-as-possible). Are you on board? We'll stick with VSEPR for now, until IUPAC gets back to me.}
+ The geometry that accomplishes that goal is the corners of a tetrahedron. The \ce{N-H} bonds are polar. The three dipoles of these bonds add up to a net dipole moment aligned with the main axis of rotation (the symmetry axis where you could spin the ammonia molecule one third of a full turn and it would look the same). \vref{fig:molecules:activitylewisstructure} shows the results.
+
+
+\begin{figure}[htbp]
+  \centering
+   \caption[Activity: Lewis Structure][0em]{\textsc{Making molecules}. \\ $\longleftarrow$ \\ A nitrogen atom and three hydrogen atoms are combined to make ammonia. The Lewis structure and VSEPR theory reveal the electronic structure and shape of the molecule. By applying electronegativity, we can identify polar bonds and the dipole moment of the molecule. Hydrogen bonding acceptors and donors are identified.\\ \smallskip
+\figcredit{Image was made using ChemDoodle and then edited the image with Affinity Publisher.}}
+\includegraphics[scale=0.7]{molecules/AK-ammoniabonds.pdf}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:activitylewisstructure}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+Important features have been revealed.%
+\begin{reviewnote}{General Chemistry}
+The subjects of 
+\openstax{chemistry-atoms-first-2e}{5-1-valence-bond-theory}{valence bond theory},
+\openstax{chemistry-atoms-first-2e}{5-2-hybrid-atomic-orbitals}{hybrid atomic orbitals},
+\openstax{chemistry-atoms-first-2e}{5-3-multiple-bonds}{double \& triple bonds}, and 
+\openstax{chemistry-atoms-first-2e}{5-4-molecular-orbital-theory}{molecular orbitals},
+ are discussed in \openstax{chemistry-atoms-first-2e}{5-introduction}{chapter~5} of ``\openstaxbook{chemistry-atoms-first-2e}{Chemistry: Atoms First}'' by Flowers et al. at OpenStax. The treatment of these topics is a general one, suitable for both organic and inorganic chemistry. An organic chemistry textbook would have a view focussed more on the second row elements.
+\end{reviewnote}
+Ammonia is polar. We know the relative positions of the atoms. Ammonia has a lone pair; you will recall that a lone pair could push toward the nucleus of another atom to make a new bond (we would say that it is a nucleophile). The lone pair could also participate in a hydrogen bond with a \ce{N-H} or \ce{O-H} hydrogen bond donor, and we would call it a hydrogen bond acceptor. Speaking of H-bonds, ammonia has three \ce{N-H} bonds that can be H-bond donors.
+
+Now repeat this activity with methane (\ce{CH4}) and water (\ce{H2O}). Are they polar, potential nucleophiles, H-bond acceptors or donors?
+
+
+
+\section{Molecular Orbitals}
+\label{sec:molecules:mo}
+
+
+
+You likely have fond memories of VSEPR theory from your previous chemistry courses. VSEPR theory is very important because it explains the shapes of molecules (most of the time). 
+%The shapes define how dipoles add up to make the net dipole for the molecule. Lewis structure and VSEPR theory are almost as far as we need to go to understand biochemistry, but not quite. 
+There is one more layer of sophistication%
+% that we must turn to explain observations in biochemistry
+---molecular orbital theory. I'm sure you loved it last time around; again, in this course, you will see how it provides real answers. 
+
+For most cases, simple Lewis structures and arrow pushing to show electron movement in changing bonds is all we will ever need in this course.%
+\sidenote{I wrote \cref{sec:molecules:mo,sec:molecules:hybridmo} to express my belief that MO theory needs to be appreciated to better use the shortcuts of Lewis structures and arrow pushing. You could skip to the end of \cref{sec:molecules:hybridmo} (\cref{sec:molecules:mo-tldr} and just read the conclusion, but I hope that you are curious as to why I put some effort into these sections. You will be a better biochemist when you are curious about the chemistry as well as the biology. In the end, Lewis structures and arrow pushing are all we need for this course---except when we need more. The following two chapter sections are all about that ``more.''\sidelabel{sn:molecules:skiptoend}}
+But, an understanding of molecular orbital theory will explain some important and consequential observations. The idea of conjugation, resonance structures and aromatic rings are best expressed using MO theory. That is why you learned it in preparation for biochemistry. You did not study organic chemistry for its own sake; you studied it for biochemistry.%
+\sidenote{Is biochemistry the sole reason for coming to university? I like to think so. It is the bedrock for all of biology and medicine. Unless you are planning a career in astronomy, this course is the most important brick in your academic foundation. Prepare a speech on this subject and deliver it to all your friends; get a soapbox and preach it to the masses. The world must know about biochemistry and you are part of that project now.}
+This is the only subject that matters.
+
+\subsection{Molecular Orbital Mathematics}
+\label{sec:molecules:mo-math}
+
+Lewis structure is almost all we will need, but to understand the nuances of biochemistry we need an appreciation of \term{molecular orbital theory}. Let us use a simple set of rules for combining $s$ and $p$-atomic orbitals into molecular orbitals. The rules are simple.
+
+\begin{enumerate}
+
+\item Two atomic orbitals (AOs) can combine to make two molecular orbitals (MOs).
+\begin{itemize}
+\item Add the two AOs together to produce a lower-energy MO
+\item Subtract the two AOs from each other to produce a higher-energy MO
+\end{itemize}
+\item The effectiveness of the combination is dependant on\ldots
+\begin{itemize}
+
+
+\item Matching symmetry---the two AOs must align along the same kind of axis of symmetry
+\item Matching size---the interaction is more significant when there is a close match in size
+\item Matching energy---the interaction is better when the energy levels are similar
+\item more of the lower energy AO will contribute to the lower energy MO and vice-versa. MOs have more resemblance to the AO contributors that are closer in energy.
+\end{itemize}
+
+\item Its rarely just a pair of orbitals. All atomic orbitals must be used to describe the molecular orbital system. Combining AOs will give you the same number of MOs. The math gets complicated quickly.%
+\sidenote{Everything we do in this course will always be combining pairs of atomic orbitals. That is why we will quickly be turning to hybrid atomic orbitals to keep the math easy.}
+\end{enumerate}
+
+
+
+\begin{figure}[htbp]
+  \centering
+   \caption[Molecular Orbital Diagram for \ce{H2}][0em]{\textsc{Molecular orbital diagram for \ce{H2}}. \\ $\longleftarrow$ \\ Two $1s$ atomic orbitals (AOs) from a pair of hydrogen atoms combine to make the molecular orbital (MO) system that describes the hydrogen molecule.\\ \smallskip
+\figcredit{Image was made using Affinity Publisher.}}
+\includegraphics[scale=0.7]{molecules/BA-hydrogenMOs.pdf}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:h2mo}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+
+
+
+Let us consider the example of the hydrogen molecule, \ce{H2}, as presented in \vref{fig:molecules:h2mo}. If we take two hydrogen atoms and place them at a bond-distance from each other, the $s$-orbitals will overlap.  In \cref{fig:molecules:h2mo}, the simple math of creating MOs is shown. We start with an $s$ AO on each of the two hydrogen atoms. %In the molecular structure of \ce{H2}, the hydrogen atoms are close enough for the orbitals to interact. 
+The orbitals have the same symmetry along the bond axis: they are both circular along that axis. They are the same size and have the same energy.  We expect a significant interaction energy.
+
+
+
+
+We will now combine the two AOs to make two new MOs. We just add the two shapes together or subtract the two shapes from each other. In the diagram, I showed a positive combination as two circle of the same colour being added together. We can express that as just drawing two overlapping circles or we can imagine that they add up to an oval shape. This is the \term{bonding orbital}. It is larger than the two circles combined and so the two electrons in the bond have slightly more room to avoid one another. As a result, positive combinations of atomic orbitals  lower the energy of the resulting bonding molecular orbital. 
+
+The negative combination is depicted as one circle having an opposite sign.%
+\sidenote{Negative is the opposite of positive. You get to decide which colour is which.} 
+The two AOs will cancel out at the midpoint of the bond. This is the \term{anti-bonding orbital}. You can see that we have lost volume in the orbital and any electrons here would be forced to spend more time closer to each other. If this orbital were occupied, it would have a higher energy than the AOs that combined to form it.
+
+\begin{reviewnote}{General Chemistry}
+The subject of \openstax{chemistry-atoms-first-2e}{4-2-covalent-bonding}{bond-dissociation energy} in diatomic molecules is discussed in \openstax{chemistry-atoms-first-2e}{4-introduction}{chapter~4} of ``\openstaxbook{chemistry-atoms-first-2e}{Chemistry: Atoms First}'' by Flowers et al. at OpenStax. \openstax{chemistry-atoms-first-2e}{5-4-molecular-orbital-theory}{Molecular orbital theory} is presented in \openstax{chemistry-atoms-first-2e}{5-introduction}{chapter~5}.
+\end{reviewnote}
+
+Both MOs have circular symmetry along the bond axis. Designating them as $\sigma$-MOs is how we describe this circular symmetry. A circle can rotate a little or a lot and the result is the same circle. We observe that $\sigma$-bonds may rotate freely.
+
+The two electrons that come with two hydrogen atoms will occupy the lowest energy MO. Overall, the energy of electrons in molecular \ce{H2} is much lower than the energy of two separated hydrogen atoms. The bond-dissociation energy (BDE) for \ce{H2} is \qty{430}{\joule\per\mole\per\kelvin}. The lower energy of the bonding MO is the reason that covalent bonds exist.
+
+
+\subsection{Molecular Orbitals of Methane}
+\label{sec:molecules:mo-methane1}
+
+\begin{reviewnote}{Organic Chemistry}
+The structure, naming and properties of alkanes are presented in 
+ \openstax{organic-chemistry}{3-why-this-chapter}{chapter~3} of 
+ ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax.
+\end{reviewnote}
+
+
+If we were to follow the same simple math outlined above for methane, we quickly see that the world gets complicated fast. The bonds of methane are at \qty{109}{\degree} from each other in a tetrahedral arrangement. The AOs on the central carbon do not align to that symmetry. The three $p$-AOs of carbon are at \qty{90}{\degree} w.r.t. each other. 
+
+Let us ignore this more complicated math and  shapes of these orbitals for now, and state that eight AOs that combine together will result in eight MOs. There will be four bonding orbitals and four anti-bonding orbitals. Experiments with powerful X-ray equipment and theoretical calculations with super computers have established the relative energies of the orbitals. \cref{fig:molecules:methanemos} shows a MO diagram for methane. There is a single bonding MO at the lowest energy and three bonding MOs of identical energy slightly higher. All of the eight electrons that are in the valence shell of methane are in lower energy orbitals than the original atomic orbitals. This is why the universe is made of molecules.
+
+\begin{figure}[htbp]
+  \centering
+   \caption[The Molecular Orbital Diagram for Methane][0em]{\textsc{Molecular orbital diagram for methane}. \\ $\longleftarrow$ \\ The four AOs of carbon do not align with the observed positions of the hydrogen atoms. We can combine the four AOs from carbon with the four separate AOs of the four hydrogens and, using real math, produce a set of molecular orbitals that describe the system. We won't be doing that math. We will use a less accurate, but more instructive approximation: hybrid atomic orbitals that follow the bond angles.\\ \smallskip
+\figcredit{Image was made using ChemDoodle and then edited the image with Affinity Publisher.}}
+\includegraphics[scale=0.7]{molecules/BB-MethaneMOs.pdf}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:methanemos}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+
+\section{Hybrid Atomic Orbitals}
+\label{sec:molecules:hybridmo}
+
+Although the diagram in \cref{fig:molecules:methanemos} is the truth, there is a simpler way to describe bonding in the molecules of biochemistry. Rather than use the AOs of carbon as nature presents them, let us use mathematical derivatives of them that align with the four bonds of methane. We will take the four AOs of carbon and recalculate them to produce four hybrid AOs (HAOs) that we can use with the same simple math demonstrated above with the hydrogen atom.
+
+\begin{reviewnote}{General Chemistry}
+The subject of \href{https://sites.science.oregonstate.edu/~gablek/CH334/Chapter1/methane_MOs.htm}{molecular orbitals in methane} is discussed in a set of resources for an organic chemistry course taught by Kevin Gable at \href{https://sites.science.oregonstate.edu/~gablek/CH334/default.htm}{Oregon State University}. As noted previously, the topic of hybrid orbitals is presented in \openstax{organic-chemistry}{1-why-this-chapter}{chapter~1} of ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax.
+\end{reviewnote}
+
+
+
+
+\subsection{Hybrid Atomic Orbitals for Tetrahedral Systems}
+\label{sec:molecules:mo-hybridtetrahedral}
+
+You will recall that methane is considered to be an $sp^3$ hybridized system. All this means is that the bonds are arranged in a tetrahedral, 3-dimensional setup that requires the use of all four AOs on the carbon. We need an AO on a carbon to overlap with an AO on the other atom (in this case, hydrogen and its $s$-orbital). There are four AOs on carbon in the outer valence shell: the $s$-orbital and the three $p$-orbitals. None of them align with the bonds observed in methane. To keep things simple, we will use pre-calculated AOs that align with the bonds. 
+
+Now we must add the idea of \term[hybrid atomic orbital]{hybrid AOs} to our set of tools. Linus Pauling did the math for us in 1930%
+\sidecite{Glendening2021} 
+ and so I'll present this subject in a simple graphical manner; a much better presentation can be found in textbooks for general and organic chemistry. We will start with the cases of methane and ethane.
+
+
+
+Hybrid orbitals are a set of imaginary orbitals calculated from the contributions of each $p$-orbital (plus a share of the $s$-orbital) along the four tetrahedral bonds. It's just trigonometry (and quantum mechanics). In then end, four different carbon AOs that are at the wrong angles can be pre-combined into four identical $sp^3$ hybrid orbitals that are aligned with the bonds and are much simpler to imagine connecting with each of their corresponding hydrogen atoms in the \ce{C-H} bonds of methane.
+
+To construct a set of four $sp^3$ hybrid orbitals, we will consider how the set of AOs on carbon align with each bond. Let us make a simple case by aligning one of the \ce{C-H} bonds along the $x$-axis of our system. Two of the $p$-orbitals, $p_y$ and $p_z$, are at \qty{90}{\degree} to the $x$-axis and will not contribute. The circular axis of the $p_x$ orbital is aligned with the bond and it will contribute fully, as will the $s$-orbital (which, being a sphere, will align with the circular hydrogen orbital not matter what the angle). \vref{fig:molecules:carbon-aos} shows how we have set up our system of orbitals for this calculation.
+
+\begin{figure}[htbp]
+  \centering
+   \caption[Atomic Orbitals on a Carbon Atom][-2em]{\textsc{Atomic orbitals} available for constructing molecular orbitals.\\ $\longleftarrow$ \\a) I have chosen to align one of the bonds along the $x$-axis; b) All of the AOs in placed. The H 1s AOs do not align with the C 2p orbitals; c) We can consider the MO for each bond separately using hybrid atomic orbitals for carbon and here we will consider the bond aligned with the $x$-axis. \\ \smallskip
+\figcredit{Image was made using ChemDoodle and Affinity Publisher.}}
+\includegraphics[scale=0.7]{molecules/BC-MethaneHAO_1.pdf}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:carbon-aos}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+\vref{fig:molecules:carbon-haos} shows only the atomic orbitals on carbon that align with the \ce{C-H} bond along the $x$-axis. Two of the $p$-orbitals are at \qty{90}{\degree} to the axis of the bond so only the $p_x$ and $s$-orbital on the carbon can contribute to the bond. If we add them together we get an $sp^3$ hybrid atomic orbital (HAO). It resembles a $p$-orbital mixed with an $s$-orbital, and that is exactly what it is. The proportion of s and p is \qty{25}{\percent} s and \qty{75}{\percent} p for the case of $sp^3$ HAO. All four will be identical in shape and aligned with each of the fours \ce{C-H} in tetrahedral methane.
+
+\begin{figure}[htbp]
+  \centering
+   \caption[$sp^3$ Hybrid Orbital on a Carbon Atom][0em]{\textsc{SP\textsuperscript{3} Hybrid atomic orbital} available for constructing molecular orbitals. in methane \\ $\longleftarrow$ \\We will have four of these HAOs. The set of four $sp^3$ HAOs required using all four AOs (s, p\tss{x}, p\tss{y}, and p\tss{z}).  We can use this set of HAOs to construct MOs in a tetrahedral system.\\ \smallskip
+\figcredit{Image was made using Affinity Publisher.}}
+\includegraphics[scale=0.7]{molecules/BD-MethaneHAO_2.pdf}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:carbon-haos}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+In the end, $sp^3$ means a tetrahedral atom. \vref{fig:molecules:carbon-haos-all} shows how we combined four AOs into four HAO for tetrahedral carbon. 
+
+\begin{figure}[htbp]
+  \centering
+   \caption[$sp^3$ Hybrid Orbital basis Set a Carbon Atom][0em]{\textsc{All sp\textsuperscript{3} hybrid atomic orbitals} available for constructing molecular orbitals in tetrahedral carbon systems. \\ $\longleftarrow$ \\We started with four AOs that each had a different relationship with each bonded atom: the 2s and the 3p orbitals. We mathematically combined them into imaginary hybrid orbitals that align with each bond. Each of these four new $sp^3$ HAOs is identical in energy and aligned with each of the four bonds.\\ \smallskip
+\figcredit{Image was made using ChemDoodle and Affinity Publisher.}}
+\includegraphics[scale=0.7]{molecules/BE-MethaneHAO_3.pdf}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:carbon-haos-all}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+\subsection{Molecular Orbitals for Methane Using HAO Theory}
+\label{sec:molecules:mo-methanemos}
+
+The MOs that describe the bonds are imagined to be each one of the four hybrid $sp^3$ AOs interacting with the $s$-orbital of the corresponding hydrogen atom in the bond. HAOs keep things simple when constructing MOs. We make a separate MO for each bond from a pair of AOs (in this case, one HOA and the AO of hydrogen). We did not do the complicated math to make a holistic combination of all the AOs to make global MOs (the truth). Instead, we made local MOs describing each bond separately (a lie, but a very useful lie). 
+
+
+\begin{figure}[htbp]
+  \centering
+   \caption[MOs for Methane][0em]{\textsc{MOs for methane.}\\ $\longleftarrow$ \\If we use $sp^3$ HOAs for carbon and combine them with the corresponding $s$-orbital in each \ce{C-H} bond, we can quickly create a set of MOs that approximate the bonding and antibonding MOs of methane. Compare this with the true MO system described in \vref{fig:molecules:methanemos}.\\ \smallskip
+\figcredit{Image was made using ChemDoodle and Affinity Publisher.}}
+\includegraphics[scale=0.7]{molecules/BF-MethaneHAO_4.pdf}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:methanemosfromhoas}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+
+
+All of these bonding MOs constructed from $sp^3$ hybrid orbitals have circular symmetry along the bond axis. If we rotate one atom in the bond, it's still a circle; no difference. Bonds that have circular symmetry along their axis are called $\sigma$-bonds and can rotate freely.
+
+
+\subsection{Molecular Orbitals for Ethane---\texorpdfstring{$\sigma$}{σ} bonds}
+\label{sec:molecules:mo-ethanemos}
+
+
+
+
+
+
+Let us now interpret the structure of ethane using Lewis structure as shown in \vref{fig:molecules:ethane}. Ethane is very straightforward; we just plug the bonds together. Each carbon has four electron groups (all bonds; no lone pairs in this case) around it and so we can say that each is tetrahedral. The carbon-carbon bond rotates freely, not because it is drawn as a single line, but because it is described by a $\sigma$-bonding molecular orbital.  
+
+\begin{marginfigure}
+  \centering
+      \caption[Lewis Structure of Ethane]{\textsc{Lewis structure of ethane}. $\downarrow$}
+\medskip
+\includegraphics[scale=0.7]{molecules/BG-EthaneMolecule.pdf}
+
+\raggedright
+\figcredit{Image was made using ChemDoodle}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:ethane}
+  %\zsavepos{pos:textfig}
+\end{marginfigure}
+
+In ethane, each of the two carbons bond with three hydrogens, as discussed above. The difference is the \ce{C-C} bond. Here, we imagine the fourth $sp^3$ AO on each carbon interacting with a matching $sp^3$ AO from the other carbon to make the $\sigma$-orbital that describes the \ce{C-C} bond. \vref{fig:molecules:ethanehaos} depicts constructing molecular orbitals for ethane using a set of $sp^3$ HAOs.
+
+
+
+\begin{figure}[htbp]
+  \centering
+   \caption[Electronic Structure of Ethane][0em]{\textsc{Electronic structure of ethane}. \\ $\longleftarrow$ \\ Each carbon is tetrahedral, so we are using $sp^3$ HAOs to construct the molecular orbitals. There are eight $sp^3$ HAOs in total (four from each carbon). Six will be used in constructing \ce{C-H} bonds and two (one from each carbon) will be combined to construct the \ce{C-C} bond. We will have six $sigma$-bonding MOs and six $\sigma^*$-antibonding MOs describing the six \ce{C-H} bonds. There will be one $\sigma$-bonding MO and one $\sigma^*$-antibonding MO describing the \ce{C-C} bond. Because the \ce{C-C} $\sigma$-bonding MO has circular symmetry along the axis of the bond, the central bond in ethane can rotate.\\ \smallskip
+\figcredit{Image was made using ChemDoodle and Affinity Publisher.}}
+\includegraphics[scale=0.7]{molecules/BH-EthaneHAO_01.pdf}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:ethanehaos}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+
+\begin{reviewnote}{Organic Chemistry}
+The subjects of 
+\openstax{organic-chemistry}{1-5-describing-chemical-bonds-valence-bond-theory}{hybrid atomic orbitals} in the cases of  
+\openstax{organic-chemistry}{1-6-sp3-hybrid-orbitals-and-the-structure-of-methane}{methane},
+\openstax{organic-chemistry}{1-7-sp3-hybrid-orbitals-and-the-structure-of-ethane}{ethane}, \& 
+\openstax{organic-chemistry}{1-8-sp2-hybrid-orbitals-and-the-structure-of-ethylene}{ethene}, and how these hydrid orbital combine to make the
+\openstax{organic-chemistry}{1-11-describing-chemical-bonds-molecular-orbital-theory}{molecular orbitals},
+ are discussed in 
+ \openstax{organic-chemistry}{1-why-this-chapter}{chapter~1} of 
+ ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax. The nature of the \ce{C-C} bond rotation in ethane and \openstax{organic-chemistry}{3-6-conformations-of-ethane}{Newman projection} is presented in \openstax{organic-chemistry}{3-why-this-chapter}{chapter~3}
+\end{reviewnote}
+
+
+
+
+\subsection{Molecular Orbitals for Ethene---\texorpdfstring{$\pi$}{π} Bonds}
+\label{sec:molecules:mo-ethenemos}
+
+
+In the case of ethene, the molecular formula has two fewer hydrogen atoms. If we take \ce{C2H4} and just plug the atoms together we end up with two single electrons, one on each carbon. The rules of Lewis structure say to avoid single electrons if possible and to fill the valence shells. We can accomplish both goals by placing two electron pairs between the carbon atoms. This is the famous double bond. You will recall the idea of double and triple bonds from your previous chemistry courses. The Lewis diagram is presented in \cref{fig:molecules:ethene}
+\begin{figure}[htbp]
+  \centering
+   \caption[Lewis Structure of Ethene][0em]{\textsc{Lewis structure of ethene}. \\ $\longleftarrow$ \\ To satisfy the octet rule and other rules of Lewis structure, proposing the two pairs of electrons between the carbon atoms, the classic double bond, is the only option.\\ \smallskip
+\figcredit{Image was made using ChemDoodle and edited with Affinity Publisher.}}
+\includegraphics[scale=0.7]{molecules/CA-EtheneBonds.pdf}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:ethene}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+There are three groups of electrons around each carbon atom: the two \ce{C-H} bonds and the grouping of two electron pairs in the double bond. VSEPR theory states that the shape around each carbon will place these groups as-far-apart-as-possible and the location of the groups around the carbon will be described by a flat triangle. We were able to predict the electron arrangement and structure of ethene using only Lewis structure and VSEPR theory, but we cannot explain why the double bond between the carbon atoms will not rotate.
+
+
+%%%%%%%%%%
+
+We know from VSEPR theory that the carbons in ethene are triangular. But VSEPR theory does not explain why all atoms of ethene  are in the same plane and why the central carbon-to-carbon bond cannot rotate.  
+
+\begin{reviewnote}{Organic Chemistry}
+The structure, naming and properties of alkenes are presented in 
+ \openstax{organic-chemistry}{7-why-this-chapter}{chapter~7} of 
+ ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax.
+\end{reviewnote}
+
+
+We model planar triangular carbon atoms as being $sp^2$-hybridized.  
+%The idea of $sp^2$-hybridized atomic orbitals for planar triangular carbon is a system created by our imagination to model the system. 
+If the three groups around a carbon are in a 2-dimensional plane, we only need the atomic orbitals aligned with the $x$ and $y$ axes, not $z$. So we need only three of the four available AOs of the carbon: the $s$-orbital and the two $p$-orbitals in the $xy$ plane. These three AOs can be mathematically combined along each of the three bonds to create the three $sp^2$ hybrid AOs. Three orbitals gave us three orbitals. What about the unused $p$-orbital?
+
+\begin{figure}[htbp]
+  \centering
+   \caption[$sp^2$ HAOs of Ethene][0em]{\textsc{Hybrid Atomic Orbitals} for planar carbon systems. \\ $\longleftarrow$ \\ $sp^2$ HAOs are constructed by useing all the AOs that can interact with other atoms in the planar triangular system. Only orbitals aligned with the $xy$ plane are used in this system. The unused $p$-orbital aligned with the $z$-axis is unchanged. \\ \smallskip
+\figcredit{Image was made using ChemDoodle and Affinity Publisher.}}
+\includegraphics[scale=0.7]{molecules/CB-EtheneHAO_01.pdf}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:haosethene}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+
+The extra $p$-orbital will be the one perpendicular to the $xy$ plane and it is unchanged. The other triangular carbon in ethene will also have a spare $p$-orbital perpendicular to the plane. If the planes of each triangle line up, then the two $p$-orbitals will be parallel along their two-fold axes of symmetry. Orbitals can combine if they have the same symmetry along a bond. Circles match with circles and dumbbells can match with dumbbells. This combination of two $p$-orbitals will create the famous $\pi$-orbital. This molecular orbital is lower in energy than the two original $p$-orbitals. If I were to rotate the triangular planes by spinning the bond, I would be moving the $p$-orbitals out of alignment and breaking the $\pi$-bond. This is why double bonds cannot rotate; we must break the bond and reform it as the rotation completes. That is a very high energy barrier,
+
+\begin{figure}[htbp]
+  \centering
+   \caption[Molecular Orbitals of Ethene][0em]{\textsc{Molecular orbitals of ethene}. \\ $\longleftarrow$ \\ VSEPR theory shows us that the carbon atoms are planar triangular. We will use the three AOs in the $xy$ plane to make $sp^2$ HAOs. Combining these HAOs along their corresponding bonds gives us the $\sigma$-AOs that describe the connectivity of the molecule. Two $p$-AOs remain; one on each carbon. If the two planar carbons are coplanar, the two $p$-AOs can combine along their two-fold axis of symmetry to make the famous $\pi$ molecular orbital system.\\ \smallskip  The interaction energy for the $\pi$ MO system is less than for the $\sigma$ MO system, so the energies of the $\pi$ bonding and $\pi^*$ antibonding MOs can be estimated to be placed between the low energy $\sigma$ bonding MOs and the high-energy $\sigma^*$ antibonding MOs.\\ \smallskip
+\figcredit{Image was made using ChemDoodle and Affinity Publisher.}}
+\includegraphics[scale=0.66]{molecules/CC-EtheneHAO_02.pdf}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:mosethene}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+
+In the end, all $sp^2$-hybridized means is a planar atom with a triangular set of three $\sigma$ bonds and a $\pi$-bond.
+%%%%%%%%
+
+
+
+Observe that in the orbital energy diagram, the electrons in the bonding $\pi$-MO are higher in energy than the bonding $\sigma$-orbitals. Electrons in $\sigma$ bonding MOs tend to be low in energy and the corresponding anti-bonding orbitals are high in energy. Both are far away in energy from where orbitals of other molecules might interact with them. $\sigma$ bonds in alkanes are very nonreactive. The $\pi$-bonds have higher-energy electrons in the bonding orbitals and corresponding lower anti-bonding orbitals. They can react, given the right partner. Recall the bromination of alkenes from organic chemistry.
+
+Groups of atoms that feature electronic arrangements that are more prone to changing than the $\sigma$ bonds of alkanes are called \term[functional group]{functional groups}. They put the function into biochemistry; I also like to say that they bring the fun.
+
+
+\subsection{TLDR}
+\label{sec:molecules:mo-tldr}
+
+I wrote a lot about molecular orbitals and the simplified method of constructing them using hybrid atomic orbitals for the geometry of the system ($sp^3$ for tetrahedral and $sp^2$ for for trigonal planar). When I began, I suggested that you might just skip to the end of this section and read this last part.%
+\sidenote{You might recall \vref{sn:molecules:skiptoend}. 
+I hope this paragraph will inspire you to embrace the truth of the universe and retrace your steps in this textbook to review MO theory.} 
+While we will use Lewis diagrams almost exclusively in this book, the idea of the electronic structure of a molecule will be essential to understanding molecular structures that involve resonance%
+\sidenote{Because of his intuitive understanding of MO theory, Linus Pauling knew the truth about amide bonds and that enabled him to scoop the entire field of protein chemistry in the 1950's, when he proposed the structures for the famous $\alpha$-helix and $\beta$-sheet.}
+and the chemistry of enzyme catalysis.
+
+To summarize the previous two sections, let us take \vref{fig:molecules:mosethene} and simplify it using a set of rules that will directly translate Lewis structure to the local molecular orbitals (MOs that describe individual bonds) constructed using hybrid atomic orbitals (atomic orbitals pre-calculated to align with the bonds).
+
+The rules are\ldots
+
+\begin{itemize}
+
+\item All single bonds are the same---combine two AOs or HAOs with circular symmetry along the bond. 
+\begin{itemize}
+\item The resulting bonding and anti-bonding $\sigma$-MOs will be at the top and bottom of the energy diagram for the MO system.
+\end{itemize}
+\item All double bonds are the same---combine two $p$ AOs with two-fold symmetry along the bond.
+\begin{itemize}
+\item The resulting bonding and anti-bonding $\pi$-MOs will lower and higher than the initial $p$-AO and will be above and below the centre of the MO energy diagram.
+\item Conjugated systems occur when three or more $p$-AOs can line up on adjacent atoms. Three $p$-AOs produce three $\pi$-MOs. The math is simple: The lowest MO is simple addition. The next one has a node in the middle with opposite signs at each end and the next has two nodes (switches in sign), etc.
+\end{itemize}
+
+\item All lone pairs are the same---leave them in the HAO they started in and don't change them.
+\begin{itemize}
+\item The resulting lone pair non-bonding MOs will be at the centre of the MO energy diagram.
+\end{itemize}
+\item Electronegative elements like oxygen lower the energy of MOs that they are involved with. Just move these MOs downward in  the diagram.
+\end{itemize}
+
+Observe how these rules are applied in the case of ethylene as presented in \vref{fig:molecules:mosethenesimple}. We will see these rules applied further as we discuss functional groups in \vref{sec:molecules:fungroups}.
+
+
+\begin{figure}[htbp]
+%  \centering
+   \caption[Molecular Orbitals of Ethene][0em]{\textsc{Molecular orbitals of ethene}. \\ $\longleftarrow$ \\ This is a simplified version of \vref{fig:molecules:mosethene}. The $\sigma$ bonds are described by bonding and anti-bonding MOs that are usually very high or low in energy. MOs from a reactant that is approaching are usually too far away in energy to significantly interact. The MOs available for interaction are in the middle of most MO energy diagrams; here it is the $\pi$ MOs that are most likely to be involved in reactions. \\
+\smallskip
+MOs at intermediate energy levels can interact better with incoming MOs of nucleophiles %(a filled MO interacting with an anti-bonding MO of our molecule) or electrophiles (empty MOs interacting with filled MOs in our molecule). 
+MOs in the middle of our diagram are usually the ones associated with functional groups.\\ \smallskip
+\figcredit{Image was made using ChemDoodle and Affinity Publisher.}}
+
+\hspace{-5mm}\includegraphics[scale=0.7]{molecules/CD-EtheneHAOSimple_01.pdf}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:mosethenesimple}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+
+
+The $\pi$ MO system of the double bond defines the reactivity of ethylene.  The $\sigma$ bonds are too far removed from energy levels that match up with likely reactants and we do not see them involved in reactions that occur in biochemistry.%
+\sidenote{There is a whole field in chemistry dedicated to accessing these $\sigma$ bonds in chemical transformations using heavy metals and their freaky atomic orbitals to do amazing things. Some of these metals are used in biochemistry for similar purposes. I hope you are looking forward to our discussion vitamin B\textsubscript{12} and the role of cobalt later in the course.}
+The alkene group was likely the first functional group that you explored in your previous organic chemistry education and it is also the first functional group that I chose to review in this course.
+\section{Two Functional groups}
+\label{sec:molecules:fungroups}
+
+
+Simple alkenes are normally not reactants in biochemistry. When we see alkenes as reactants, we will find them always in combination with other functional groups that enhance their reactivity. %There are more relevant examples to biochemistry. To begin, 
+Let us now consider two functional groups that are very common in biochemistry, They are both versions of a carbon-oxygen group: alcohol groups and carbonyl groups.
+
+
+\subsection{Alcohol Group}
+\label{sec:molecules:fungroups-alcohol}
+
+\begin{marginfigure}
+  \centering
+   \caption[Example Functional Groups]{\textsc{Functional groups}.  $\downarrow$ \\ After constructing the Lewis diagram, we observe that $sp^3$ HAOs are best used to describe the oxygen AOs in methanol and that $sp^2$ HAOs are best used to describe the oxygen AOs in formaldehyde.}
+   \medskip
+\includegraphics[scale=0.7]{molecules/CE-FunctionalGroups_01.pdf}
+
+\figcredit{Image was made using ChemDoodle.}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:fungroupexamples}
+  %\zsavepos{pos:textfig}
+\end{marginfigure}
+
+
+The \term{alcohol group} is a carbon atom connected to a hydroxide group by a $\sigma$ bond. Both the carbon atom and the oxygen atom are tetrahedral (four sets of electrons around each) and therefore $sp^3$ hybridized. The oxygen atom has two pairs of electrons that we can represent as being in $sp^3$ AOs. We often call these \term[lone pair]{lone pairs} of electrons. The bonding $\sigma$ MOs are low in energy and the corresponding anti-bonding MOs are high. But, the lone pairs were never combined with orbitals of another atom and so remain in the middle. These lone pairs are the highest energy electrons in the molecule, and are available for reactions. We will see the lone pairs of oxygens atoms are able to push into other atoms to make bonds. We often say that alcohol groups are \term[nucleophile]{nucleophilic}.
+
+\begin{figure}[htbp]
+  \centering
+   \caption[The Alcohol Functional Group][5em]{\textsc{Example of an alcohol}. \\ $\longleftarrow$ \\ In methanol, the MOs that matter are again the ones at intermediate energies. The lone pairs are in $sp^3$ HAOs and do not change in energy because they do not interact to make bonds. The MOs that describe the lone pairs are called non-bonding MOs. In an alcohol group, these lone pairs are the most likely nucleophiles. The lowest-energy empty MO is the $\sigma^*$ anti-bonding orbital for the \ce{O-H} bond. It has the largest value at the hydrogen atom because the orbital is close in energy to the original AO on the hydrogen atom. An incoming nucleophile (such as a strong base) could attack into the hydrogen end of the bond.\\ \smallskip
+\figcredit{Image was made using ChemDoodle and Affinity Publisher.}}
+\includegraphics[scale=0.7]{molecules/CF-FunctionalGroups_alcoholMOs.pdf}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:alcohol}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+\begin{reviewnote}{Organic Chemistry}
+An introduction to the structure, naming and chemistry of alcohol groups is presented in 
+ \openstax{organic-chemistry}{17-why-this-chapter}{chapter~17} of 
+ ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax. The structure, naming and chemistry of carbonyl groups is discussed in \openstax{organic-chemistry}{19-why-this-chapter}{chapter~19}.
+\end{reviewnote}
+
+\subsection{Carbonyl Group}
+\label{sec:molecules:fungroups-carbonyl}
+
+\textsc{Carbonyl groups} are oxygen atoms connected to triangular carbon atoms. The carbon atoms is $sp^2$ hybridized and the oxygen atom must be $sp^2$ hybridized as well. It is a high-energy situation to have a lone $p$-orbital that cannot participate in a bond. One of the $p$-orbitals of the oxygen will overlap with the spare $p$-orbital of the carbon to make that $\pi$ bond. This means that there are only three AOs left to participate in bonding and that means we will have $sp^2$ hybridization. The two lone pairs of the oxygen are in the same plane as the $\sigma$-bonds of the carbon. The energy split when the $p$-orbital on carbon and the $p$-orbital on oxygen combine is not as large as in the case of the alkene. The energies of the AOs of oxygen are lower than on carbon and the energy difference reduces the magnitude of the combination. The result is that the empty anti-bonding $\pi^*$ MO is low enough to be attacked by a nucleophilic lone pair of electrons, like those on an alcohol group.
+
+\begin{figure}[htbp]
+  \centering
+   \caption[The Carbonyl Functional Group][0em]{\textsc{Example of a carbonyl group}. \\ $\longleftarrow$ \\ The important MOs in the carbonyl functional group are the $\pi$ system and the lone pairs. In this diagram we can model the system as a collection of local MOs representing each bond or lone pair of electrons. \\
+   \smallskip
+   The $\sigma$ bonds are not reactive. The chemistry of the carbonyl group comes from the intermediate energy MOs. The electrons in the $\pi$ bonding MO are not nucleophilic. The lone pairs are in higher-energy non-bonding MOs and are in the plane of the bonds. When a carbonyl group donates electrons (accepting an acid proton or hydrogen bonding to an \ce{N-H} group, the electrons come from these in-plane lone pairs.\\
+   \smallskip
+   When accepting electrons from a nucleophile, the electrons will enter at the $\pi^*$ MO. Here, the MO has a larger value at the carbon atom and the asymmetry of the $pi^*$ MO results in the angle of approach being tilted away from the oxygen atom.\\ \smallskip
+\figcredit{Image was made using ChemDoodle and Affinity Publisher.}}
+   
+\includegraphics[scale=0.7]{molecules/CG-FunctionalGroups_carbonylMOs.pdf}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:carbonyl}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+\begin{reviewnote}{Organic Chemistry}
+A \openstax{organic-chemistry}{3-1-functional-groups}{list of functional groups} is presented in 
+ \openstax{organic-chemistry}{3-why-this-chapter}{chapter~3} of 
+ ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax. The \openstax{organic-chemistry}{3-1-functional-groups}{addition of bromine} or \openstax{organic-chemistry}{7-7-electrophilic-addition-reactions-of-alkenes}{hydrogen bromide} to an alkene and other reactions with alkenes are discussed in \openstax{organic-chemistry}{7-why-this-chapter}{chapter~7} and \openstax{organic-chemistry}{8-why-this-chapter}{chapter~8} of McMurry.
+\end{reviewnote}
+
+\subsection{Our First Reaction: Nucleophilic Addition to a Carbonyl Group}
+\label{sec:molecules:fungroups-reactalcoholtocarbonyladdition}
+
+An alcohol group can push a lone pair of electrons into the empty $\pi^*$ orbital of a carbonyl group. This is an example of a \term{nucleophilic addition} reaction. We added the oxygen of the alcohol to the carbon of the carbonyl and made a new bond. Functional groups are where the action is in biochemistry and the reactions that you learned in organic chemistry are all going to come back and show how they matter in the real world of living chemistry. Who cares about synthesizing medicines or making plastics?%
+\sidenote{Both of these fields or organic chemistry make a lot of people very rich. Biochemistry will make you richer and cooler.
+} We're talking about real life here! That is why biochemistry is the most important course that you will ever take.%
+\sidenote{Am I overselling it? I can't stop myself.} 
+
+Neutral alcohol groups are poor nucleophiles, but carbonyl groups are generally good electrophiles. The addition reaction is slow unless the carbonyl group is activated by protonation. Acid helps these addition reactions and we will revisit the idea of acid (and base) catalysis many times in this course. For now, I will present the acid-catalyzed addition reaction. First, a proton is transferred from an acid, perhaps hydronium ion, to the oxygen of the carbonyl group. It is one of the lone pairs that accepts the proton, not the $\pi$-bond. The lone pairs are the highest occupied molecular orbitals and the most likely source of electrons to make a bond. This means that the proton approaches along the axis of the non-bonding MO in the plane of the carbonyl group. Simple Lewis structure predicts the reactivity but not the directionality.
+
+\begin{figure}[htbp]
+ % \centering
+   \caption[Protonation of a Carbonyl Group][0em]{\textsc{Protonation of a carbonyl group} by a strong acid.  \\ $\longleftarrow$ \\ Observe how the molecular orbitals of the starting materials that are involved---the highest occupied MO of the nucleophile and the Lowest unoccupied MO of the electrophile---define the initial path of the reaction. We can predict which bonds are made or broken using Lewis diagrams. Applying MO theory allows us to predict the physical arrangement within the reaction. Helping create this physical positioning is one strategy observed in enzyme catalysis.\\ \smallskip
+\figcredit{Image was made using ChemDoodle and Affinity Publisher.}}
+\hspace{-4mm}\includegraphics[scale=0.7]{molecules/CH-FunctionalGroups_carbonyl_addition.pdf}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:nucadditioncarbonyl01}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+
+The activated, protonated carbonyl now has much lower-energy MOs (the positive charge lowers the energy levels of all MOs and makes the anti-bonding $\pi^*$ MO more reachable). The lone pair on the alcohol oxygen can begin to associate with the $\pi^*$ anti-bonding MO of the carbonyl group. Obviously, the reaction will involve a transition at the carbon and oxygen of the carbonyl group from $sp^2$ hybridization (planar) to $sp^3$ hybridization. Modelling the initial approach based on the MOs of the starting materials is called Frontier Molecular Orbital Theory (FMOT). FMOT is based on the idea that, if things start well, they tend to end well. We see that the larger lobe of the $\pi^*$ MO has circular symmetry along its axis, and that the axis is slightly tilted away from the oxygen atom. The filled non-bonding lone-pair MO of the alcohol group can align to interact with this lobe, and that is the best way to start forming the bond. That means the reaction will be fastest if the oxygen nucleophile of the alcohol approaches the carbon atom from above the plane, slightly to the back of the carbonyl double bond.
+
+\begin{figure}[htbp]
+  \centering
+   \caption[Addition to a Carbonyl Group][0em]{\textsc{Addition to a carbonyl group} by an alcohol nucleophile.  \\ $\longleftarrow$ \\ As in \cref{fig:molecules:nucadditioncarbonyl01}, we observe how MO theory predicts the physical arrangement of the starting materials as they begin the reaction.\\ \smallskip
+\figcredit{Image was made using ChemDoodle and Affinity Publisher.}}
+\includegraphics[scale=0.7]{molecules/CI-FunctionalGroups_carbonyl_addition2.pdf}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:nucadditioncarbonyl02}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+
+These positional issues are unimportant in a bulk solvent, where everything is random collisions. Eventually, something will align with the best route to reaction as molecules bang around. We could accelerate the reaction if everything were aligned in advance, and that is one way enzymes can speed up reactions in biochemistry. One could easily imagine that an enzyme might have a pocket that holds the alcohol with the oxygen group positioned above and slightly to the back of the carbonyl group.%
+\sidenote{The angle of approach to a carbonyl carbon was an active area of investigation for many years. Do enzymes take advantage of this by creating a physical arrangement that leads directly into the transition state? This was posited as a "near-attack-conformation" by Thomas Bruice in the 1990s. His group used computational chemistry to show that the conformational arrangement of a nucleophile and a carbonyl group in enzyme catalysis benefitted from enforcing the best angle of attack.}\tss{,}\sidecite{Bruice2002}
+
+
+ An acidic group could also be present in this enzyme pocket and aligned with the carbonyl group's lone pair. In addition to all of that, a group that can accept an acidic proton (a base) could be positioned so that it can accept the proton from the alcohol group. These positions matter because of the molecular orbital arrangements of the reactants. We will see later that the real thing that we need to think about is the nature of the transition state for the reaction, but using FMOT and considering only the starting materials is a fine way to appreciate how an enzyme can use precise positioning of reactants and other functional groups to catalyze the reactions of living chemistry.
+
+
+\subsection{Our First Mechanism}
+\label{sec:molecules:fungroups-reactmech}
+
+The reaction of an alcohol group pushing electrons into a $\pi$ bond of a carbonyl group to give the addition product proceeds by a path that provides the lowest energy barrier to the change. This path is called the reaction mechanism. A mechanism describes the steps and the electron movement as bonds change in a reaction. 
+
+For the addition of an alcohol to carbonyl group, let us consider the addition of methanol to acetone (propanone). The reaction, as it occurs in the presence of acid, is shown in \vref{fig:molecules:nucadditioncarbonylmech01}. Add the acetone to methanol solvent and put in a dash of sulphuric acid. The mechanism can be interpreted as protonation of the carbonyl group followed by addition of a methanol nucleophile to the activated carbonyl electrophile. In a final step, the proton on the oxygen in the product is donated back to the solvent system. I will imagine it returns to the sulphate ion to regenerate the sulphuric acid, but the acid proton likely is accepted by a methanol solvent molecule where it will bounce around from methanol to methanol until it ends up on a another carbonyl group. The amount of acid proton ion the system remains constant, a hallmark of a catalytic system.
+
+\begin{figure}[htbp]
+%  \centering
+   \caption[Mechanism for Addition to a Carbonyl Group in Acid][0em]{\textsc{Mechanism for acid-catalyzed addition to a carbonyl group} by an alcohol nucleophile.  \\ $\longleftarrow$ \\ This reaction in proposed to occur in three steps: 1) protonation of the carbonyl group by the acid; 2) Nucleophilic addition of the alcohol nucleophile to the carbonyl group; and 3) Transfer of the proton on the product back to the acidic medium. The acid is returned, making this a reaction that was catalyzed by the acid.\\ \smallskip
+\figcredit{Image was made using ChemDoodle and edited with Affinity Publisher.}}
+\hspace{-1cm}\includegraphics[scale=0.7]{molecules/CJ-FunctionalGroups_mechanism1.pdf}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:nucadditioncarbonylmech01}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+
+Now compare that stepwise mechanism from \cref{fig:molecules:nucadditioncarbonylmech01} with an imaginary enzyme mechanism that uses careful positioning of the reactants and acidic and basic groups from the enzyme to achieve this in a single concerted step as presented in \vref{fig:molecules:nucadditioncarbonylmech02}. Here we need to keep in mind the molecular orbital requirements that enforce the three-dimensional plan for catalysis. If we position all groups to follow the frontier molecular orbitals, we will be able to smoothly approach the transition state of the reaction without creating any high-energy acidic or basic groups. We are, in fact, optimizing the binding pocket of the enzyme to best interact with the transition state. A major strategy for accelerating biological reactions to have an enzyme that enables the transition state for a reaction to be reached more easily.
+
+\begin{figure}[htbp]
+ % \centering
+   \caption[Addition to a Carbonyl Group in a Hypothetical Enzyme][-1em]{\textsc{Enzyme catalysis of addition to a carbonyl group} by an alcohol nucleophile. \\ $\longleftarrow$ \\ \smallskip
+\figcredit{Image was made using ChemDoodle and edited with Affinity Publisher.}}
+\hspace{-5mm}\includegraphics[scale=0.65]{molecules/CK-FunctionalGroups_mechanism2.pdf}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:nucadditioncarbonylmech02}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+
+In the mechanism presented in \cref{fig:molecules:nucadditioncarbonylmech02}, we imagine a pocket in an enzyme that holds the two reactants positioned on the reaction coordinate.%
+\sidenote{``Positioned on the reaction coordinate'' is the same as saying ``on the railroad tracks that lead directly to the transition state.''} In additions, two carboxylic acid groups that are part of the enzyme can act as an acid or a base to transfer protons as the reaction proceeds. Compare this to the stepwise mechanism presented in \cref{fig:molecules:nucadditioncarbonylmech01}. Here, we do not need a very strong acid to enable equilibrium protonation of the carbonyl group ahead of nucleophilic addition. We have put this reaction "on rails" by aligning the reactants so that they are already positioned at the entry point of the reaction coordinate for the reaction. 
+   
+   As the electrons of the alcohol oxygen push into the carbonyl group of the aldehyde, the alcohol group will become more acidic and the carbonyl oxygen will become more basic. During the reaction, the acidity and basicity change of the groups are changing and protons will transfer when they are acidic or basic enough to do so. It can all happen in a single step, without needing high-energy strongly acidic/basic intermediates. 
+   
+   By physically aligning everything with the electronic structure of the eventual transition state for the reaction, the reaction can proceed via a smooth, concerted process that would be highly unlikely (I say impossible) in bulk solvent. This whole book is about that very idea. There will be more on this subject\ldots much more.
+   
+   
+As we move forward in biochemistry, we will see many more reactions that you have seen already, and none that you have not. We will always pause to recall an example from your organic chemistry experience when we encounter a similar reaction in biochemistry. We will see the example that we just explored again when we discuss the chemistry of sugars. 
+
+   
+\section{More Functional Groups}
+\label{sec:molecules:morefungroups}
+
+
+In \cref{sec:molecules:hybridmo}, we examined simple alkanes, which some would say have no functional groups. We drew the conclusion that the electrons in alkanes are in very low-energy $\sigma$-bonding molecular orbitals (MOs) and the anti-bonding MOs are very high in energy. They are out of the range of room temperature reactivity. Alkanes are considered to be nonreactive and make great solvents for chemistry.%
+\sidenote{Nothing is truly nonreactive. Alkanes mixed with liquid oxygen are used for rocket fuel. In biochemistry, alkanes can be reactants when high-energy free radicals are present. These are reactions that are so wild, they cannot be controlled (that is why they clear the area around a rocket launch for miles in every direction). In biochemistry, we will see such reactions tamed by metal cofactors safely held apart from other molecules in the reactive sites of enzymes. Vitamin~B\textsubscript{12} is one such system. Never to be outdone, chemists have also made many amazing metal-based catalysts for doing chemistry with these nonreactive alkanes. Talk to an inorganic chemist and they will have tales to tell.}
+
+We also explored the electronic structure to alkenes, our first functional group.  They have a $\pi$-molecular orbital system. The bonding and anti-bonding MOs are at intermediate energies. Simple alkenes are at the limits of accessible reactivity, but can donate electrons into strong electrophiles such as activated molecular bromine or very strong acids. The structure of alkenes and alkanes could be predicted using VSEPR theory but the reason for their relative reactivity is best interpreted using MO theory.
+
+We then considered two more functional groups, alcohol groups and carbonyl groups, in \cref{sec:molecules:fungroups}. The presence of the electronegative oxygen atoms lowers the energy level of the molecular orbitals and brings the $\pi$ anti-bonding MOs of the carbonyl group into the range of reactivity. Carbonyl groups are an electrophile that can accept electrons in bond-forming reactions. Oxygen atoms in molecules will have two lone pairs of electrons in non-bonding MOs that are near the midpoint in energy of the system and can be nucleophiles.
+
+We will discuss other functional groups as we move forward. Rather than explore each in this chapter, we will discuss each as we need them. To whet your appetite, here is an incomplete list of functional groups that you will encounter in biochemistry.
+
+
+
+
+\begin{marginfigure}
+    \caption[Examples of Functional Groups]{\textsc{Examples of functional groups} are shown below. $\downarrow$ }  
+    \medskip
+    \centering
+%    \setlength{\fboxsep}{0pt}
+%    \setlength{\fboxrule}{0.5pt}
+%    \fbox{
+    \includegraphics[scale=0.7]{molecules/CL-FunctionalGroupsList1.pdf}
+%    }
+    \label{fig:molecules:fungroupslist1}
+\figcredit{Image produced using Chemdoodle and edited with Affinity Publisher, see the \imageswebbook.}
+
+\end{marginfigure}
+
+\begin{description} 
+\item[Alkane] The base case of a hydrocarbon (a molecule made of carbon and hydrogen) with all single bonds. I consider this to be a molecule with no functional groups.
+\item[Alkene] A double bond in a hydrocarbon. The $\pi$ molecular orbitals are accessible for chemistry and require a planar structure.
+\item[Hydroxyl] An oxygen atom bonded to a hydrogen atom and one other atom. Hydroxyl groups can donate a proton to a base or a lone pair could donate a pair of electrons acting as a nucleophile.
+\item[Alcohol] An alkane atom carbon bonded to a hydroxyl group. Alcohol groups include the carbon in their definition. 
+\item[Carbonyl] A carbonyl group is a carbon atom connected to an oxygen atom with a double bond and to two other atoms. The $\pi$ molecular orbitals are lower in energy and the empty anti-bonding $\pi$ MO is able to accept electrons from nucleophiles, such as alcohol groups. See \cref{sec:molecules:fungroups-reactalcoholtocarbonyladdition} for an example.
+\item[Aldehyde] A carbonyl group with the carbon atom bonded to a carbon atom and a hydrogen atom. Aldehydes are common electrophiles in biochemistry and easily accept electrons from nucleophiles like alcohols.
+\item[Ketone] A carbonyl group with carbon atom bonded to two other carbon atoms. Alkyl groups are slightly electron-donating toward $\pi$ systems and ketones will be weaker electrophiles than aldehydes. 
+\item[Carboxylic Acid] A carbonyl group bonded to a hydroxyl group and another carbon group. The hydroxyl group is a much stronger acid in carboxylic acids compared to alcohols. In neutral water, carboxylic acids will have given up their proton to a base and will be negatively charged.
+\item[Amine] A nitrogen atom connected to three other carbon or hydrogen atoms. The lone pair of the nitrogen atom is a stronger nucleophile than an alcohol group. It is also a base and can accept a proton from an acid. In neutral water, most amines will have accepted a proton from an acid and will be positively charged.
+\end{description} 
+
+There are many more functional groups to come. We will list more functional groups after discussing some reactions in \cref{sec:molecules:react}. We can combine the functional groups above to make new groups like esters and amides, which we'll see soon.
+   
+\section{Conjugation}
+\label{sec:molecules:conjugation}
+
+Functional groups with $\pi$ molecular orbital systems can combine their $\pi$ MOs if they are connected to each other. Groups with lone pairs that are adjacent to $\pi$ MOs have the option to adopt an electronic structure that makes a $p$ AO available to conjugate.
+
+\begin{figure}[htbp]
+  \centering
+   \caption[Examples of Conjugation][-1em]{\textsc{Examples of conjugation}\\ \smallskip
+The left two molecules do not have conjugation. Conjugation requires two or more adjacent $\pi$ MO systems. 
+\\ \smallskip
+\figcredit{Image was made using ChemDoodle and edited with Affinity Publisher.}}
+\includegraphics[scale=0.7]{molecules/DA-Conjugation-01.pdf}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:conjugation-01}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+
+\subsection{An Example of Conjugation}
+\label{sec:molecules:conjugation-example1}
+
+First let us consider the observation that butane rotates around the central bond to adopt conformers with minimal steric clash and butadiene prefers a planar structure that maximizes steric clash. There is clearly more going on in that central bond than just a $\sigma$ bond.
+
+
+\begin{reviewnote}{Organic Chemistry}
+The subject of \openstax{organic-chemistry}{14-1-stability-of-conjugated-dienes-molecular-orbital-theory}{conjugation of $\pi$-bonds} is presented in 
+ \openstax{organic-chemistry}{14-why-this-chapter}{chapter~14} of 
+ ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax. The biologically relevant reaction of \openstax{organic-chemistry}{19-13-conjugate-nucleophilic-addition-to-a-b-unsaturated-aldehydes-and-ketones}{nucleophilic addition to an alkene conjugated with a carbonyl group} is presented in \openstax{organic-chemistry}{19-why-this-chapter}{chapter~19} .
+\end{reviewnote}
+
+
+
+Here we will need MO theory to fully explain the observations. Lewis structure is often invoked to explain the preference for overall planar structure in butadiene through the use of resonance structures. I don't like this approach because it sometimes requires us to propose ridiculously high-energy resonance contributors and then hand-wave how they are ``minor'' contributors (because they are ridiculous) but still important enough to cause the observed effect. Let us start with some observations that highlight the effect of conjugation on molecular structure.
+
+The central \ce{C-C} bond of butane can rotate freely at room temperature. It is a $\sigma$-bond with circular symmetry along the bond axis and the bond remains the same no matter how it spins. The maximum energy barrier to rotation is about \qty{20}{\kilo\joule\per\mole} and is due to steric clash of the methyl groups.
+ This value is widely agreed and easily determined by experimental or computational methods.%
+\sidecite{Murcko1996} 
+The central \ce{C-C} bond of butadiene can also rotate freely, but the most stable conformations are when there is maximum steric interactions between the groups on either end of that bond. The energy maximum is about \qty{25}{\kilo\joule\per\mole} and occurs at a torsion angle where steric clash is minimal. The energy required for bond rotation in butadiene is dominated by the electronic effect of conjugation and not steric interactions.
+
+\begin{activitynote}
+Go to the \imageswebbook and use the \textit{Python} notebooks there to repeat the calculation for the rotational energy profile of butane and butadiene. Try alternate molecules like ethane and propane for non-conjugated cases, and acrolein or an amide for the effect of conjugation on the energy of rotation. All the information you need will be in the notebooks.
+\end{activitynote}
+
+We can visualize this by comparing the energy profile for bond rotation in the cases of butane and butadiene. We can calculate the energies with the central bond rotation set to any value using a computational chemistry tool. In this activity, I used the \textit{Psi4} package to perform quantum calculations to obtain the energies at a set of torsional angle between zero and \qty{180}{\degree}. In butane, this will take us from a \textit{syn} conformation, where the bulky carbon groups are clashing, to the \textit{anti} conformation, where the bulky groups are as far apart as possible. 
+
+\begin{reviewnote}{Organic Chemistry}
+The subjects of \openstax{organic-chemistry}{3-6-conformations-of-ethane}{alkane conformations} and the \openstax{organic-chemistry}{3-7-conformations-of-other-alkanes}{conformational energy profile of butane} is presented in 
+ \openstax{organic-chemistry}{3-why-this-chapter}{chapter~3} of 
+ ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax. Conformations in cycloalkanes are explored in \openstax{organic-chemistry}{4-why-this-chapter}{chapter~4}.
+\end{reviewnote}
+
+\vref{fig:molecules:butane-pes} shows the result of the calculations for butane. We already know how this should appear and we see the expected result. Butane was a major example in conformational analysis in your previous organic chemistry studies. It's all coming back and it's all going to actually be useful this time around. Understanding preferred conformations of flexible molecules will help us to interpret sugar chemistry and protein structure. Every course that you have ever taken has been to prepare you for biochemistry.
+%
+%\sidenote{With an energy barrier of \qty{25}{\kilo\joule\per\mole} we can calculate that the rate constant for rotation is about \qty{E6}{\per\second} using the Eyring equation. That would make both methyl groups equivalent in slow spectroscopy methods like NMR. The Eyring equation is a more precise version of the Arrhenius equation. You would have seen it if you took a course in physical chemistry, otherwise just take note that we can determine rates from energy barriers.}
+\begin{figure}[htbp]
+  \centering
+   \caption[Rotation in Butane][0em]{\textsc{Rotational energy profile for butane}. \\ $\longleftarrow$ \\Results of a potential energy scan for torsional rotation at the central bond of butane. Calculations were performed using \textit{Psi4} at the HF/6-31* level of theory. This is a low level and the calculation took over 30 minutes to complete on my humble laptop computer. The results are close to experimental values.
+\figcredit{I created this image using \textit{MatPlotLib} and data produced from the calculation. I then edited it in Affinity Publisher to add chemical structures made using ChemDoodle. For instructions creating this plot, see the \imageswebbook.}}
+
+     \begin{overpic}[width=4in]{molecules/DB-butane_scan_hf-631G.pdf}
+        \put(0,0){\includegraphics[width=4in]{molecules/DB-butane_scan_hf-631G_overlay.pdf}}
+     \end{overpic}
+  \label{fig:molecules:butane-pes}
+\end{figure}
+
+
+\begin{figure}[htbp]
+  \centering
+   \caption[Rotation in Butadiene][0em]{\textsc{Rotational energy profile for butadiene}.  \\ $\longleftarrow$ \\Results of a potential energy scan for torsional rotation at the central bond of butane. The conformations that have steric clash are lower in energy than the conformation with the least steric clash. Calculations were performed using \textit{Psi4} at the HF/6-31* level of theory.
+\figcredit{I created this image using \textit{MatPlotLib} and data produced from the calculation. I then edited it in Affinity Publisher to add chemical structures made using ChemDoodle. For instructions creating this plot, see the \imageswebbook.}}
+
+     \begin{overpic}[width=4in]{molecules/DC-butadiene_scan_hf-6-31G.pdf}
+        \put(0,0){\includegraphics[width=4in]{molecules/DC-butadiene_scan_hf-6-31G_overlay.pdf}}
+     \end{overpic}
+
+%\includegraphics[width=300pt, height=220pt]{box.png}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:butadiene-pes}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+Now compare the plot in \cref{fig:molecules:butane-pes} to the rotational energy scan for butadiene presented in \vref{fig:molecules:butadiene-pes}. We observe that the \textit{syn} and \textit{anti} conformers, both of which have significant steric clash, are the lowest in energy. To be conjugated, all of the atoms of the alkene groups must be in the same plane. The \textit{syn} conformation shows the most steric clash and this pushes the stable conformation away from perfectly planar. Yet, we still see the demands of conjugation here; the system is trying to be planar and a dihedral angle of about \qty{40}{\degree} is a close as it can get. When the torsion angle approaches \qty{90}{\degree}, we see an energy maximum. We are as far away from the planar ideal as possible here, and the two double bonds no longer have an electronic connection. They are now truly two separate $pi$-systems. 
+
+Conjugation of the two double bonds can create a larger, lower-energy $\pi$ system if the two double bonds are in the same plane. When the torsional angle is at \qty{90}{\degree}, the $\pi$ systems of the double bonds cannot interact and we lose the stabilization of conjugation. In butadiene, conjugation has a greater effect on conformation than steric clash. Now that we have a greater faith that conjugation is a real observable phenomenon, let us propose some models to explain it. We can then hypothesize observations based on these models and test our hypotheses from the comfort of our chairs using computational chemistry.
+
+\subsection{Visualizing the Effect of Conjugation}
+\label{sec:molecules:conjugation-visualize}
+
+We can visualize the effect of conjugation in the case of bond rotation in butane compared to butadiene. In \cref{fig:molecules:butane-gaussian,fig:molecules:butadiene-gaussian}, I am attempting to show the contribution of steric and electronic effects that define the shape of the potential energy curves for bond rotation. In butane, we have the two steric effects of the two types of steric clash in the molecule: the \ce{CH3} vs \ce{CH3} clash and the lesser \ce{H} vs \ce{CH3} clash. In butadiene we have similar clashes when the terminal methylene (\ce{CH2}) groups are in a \textit{syn} conformation, and when they are in an \textit{anti} conformation where the steric clash is between the methylene group and a hydrogen atom.
+
+In butane, the maximum steric clash costs about \qty{25}{\kilo\joule\per\mole} (according to the quantum calculation using a low level of theory). The steric clashes account for all the features of the potential energy profile for the bond rotation. In butadiene, the steric clashes cost less energy. The larger bond angles in the $sp^2$ carbon systems results in the groups being farther apart when they come toward each other. The maximum steric clash seems to cost about \qty{15}{\kilo\joule\per\mole}. However, steric clash alone does not explain the energy profile. There is an increase in energy of the system as the stabilizing benefits of conjugation are lost when the bond torsion approaches \qty{90}{\degree}. The cost of breaking conjugation seems to be about \qty{25}{\kilo\joule\per\mole}, making it the largest effect in determining the stable conformations of butadiene.
+
+\begin{figure}[htbp]
+  \centering
+   \caption[Rotation in Butane with Components][0em]{\textsc{Rotational energy profile for butane}. \\ $\longleftarrow$ \\This is a version of \vref{fig:molecules:butane-pes} in which I have added the individual contributions to the energy of rotation. Here we see that there are two kinds of steric clash that combine to create the energy profile: The \ce{CH3-CH3} clash of the terminal methyl groups is the major energy barrier and the \ce{H-CH3} clash of a terminal methyl group with one of the two hydrogen atoms is the other energy barrier. When combined, they account for the shape of the energy profile.
+\figcredit{I created this image using \textit{MatPlotLib} and data produced from the calculation. I then edited it in Affinity Publisher. For instructions creating this plot, see the \imageswebbook.}}
+
+     \begin{overpic}[width=4in]{molecules/DD-butane_scan_gaussian2.pdf}
+        \put(0,0){\includegraphics[width=4in]{molecules/DD-butane_scan-gaussian2_overlay.pdf}}
+     \end{overpic}
+
+
+%\includegraphics[width=300pt, height=220pt]{box.png}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:butane-gaussian}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+
+\begin{figure}[htbp]
+  \centering
+   \caption[Rotation in Butadiene with Components][0em]{\textsc{Rotational energy profile for butadiene}.  \\ $\longleftarrow$ \\This is a version of \vref{fig:molecules:butadiene-pes} in which I have added the individual contributions to the energy of rotation. Here we see that there are two kinds of steric clash that combine to create the energy profile: The \ce{CH2-CH2} clash of the terminal methylene groups is the major energy barrier and the \ce{H-CH2} clash of a terminal methylene group with one of the two hydrogen atoms is the other energy barrier. When combined, they do not account for the shape of the energy profile. There is a third contribution. A destabilization of the molecule occurs around \qty{90}{\degree}. This is the electronic cost of breaking conjugation as the bond is twisted out of the planar ideal.
+\figcredit{I created this image using \textit{MatPlotLib} and data produced from the calculation. I then edited it in Affinity Publisher. For instructions creating this plot, see the \imageswebbook.}}
+
+     \begin{overpic}[width=4in]{molecules/DE-butadiene_scan_Gaussian2.pdf}
+        \put(0,0){\includegraphics[width=4in]{molecules/DE-butadiene_scan_Gaussian2_overlay.pdf}}
+     \end{overpic}
+
+%\includegraphics[width=300pt, height=220pt]{box.png}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:butadiene-gaussian}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+Conjugation can trump VSEPR considerations when proposing structures. The most stable conformations in butane prefer groups on the two central carbons to be staggered to minimize steric clash. This follows the ``as far apart as possible'' goals defined in VSEPR theory. In the case of butadiene, the terminal groups prefer to be in the same plane and will be eclipsed. This is because the energy stabilization due to combining the two $\pi$ systems into a single, larger system is greater than the costs incurred by adopting the required planar conformation.
+
+This idea of conjugation enforcing a planar arrangement in a system that might otherwise prefer another conformation due to steric clash or VSEPR theory will be important when we explore the structure of amide groups in proteins and nucleotide bases in DNA and RNA. The idea of conjugation that you learned in your organic chemistry studies and have explored again in this chapter will return several times throughout this course. 
+
+In kindergarten, you learned the alphabet so that you could eventually read this book. Now, you are benefitting from the organic chemistry that you learned as a foundation for biochemistry. We will keep building on our previous knowledge throughout this course. From the English alphabet to the basic reactions of organic chemistry and into the world of living chemistry, there is only forward. Knowledge has no reverse gear.
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Interpreting Conjugation Using Lewis Diagrams}
+\label{sec:molecules:conjugation-lewis}
+
+I told you above that I disapprove of using Lewis structures to express conjugation. However, this is probably how it was taught to you, so I'll hold my tongue and present it for you again. 
+
+
+
+The Lewis structure for butadiene can be expressed in the standard manner and can also be presented as alternate ``resonance structures.'' \cref{fig:molecules:butadiene-resonance} presents some options for different electronic structures that can interconvert by resonance. The major contributor is the canonical Lewis structure in the middle of the diagram. The two other resonance contributors imagine splitting charges and are much less likely electronic arrangements. Both of those resonance contributors feature a double bond in the centre of the butadiene. We observe that butadiene prefers to be planar across all four carbon atoms. That fact supports the idea that, at least to a minor extent, the two alternative contributors allow electron delocalization and lower the energy of the system. Remember, electrons prefer to be as far apart as possible, and delocalization gives them more room. 
+
+\begin{reviewnote}{Organic Chemistry}
+The subjects of \openstax{organic-chemistry}{2-4-resonance}{resonance}, \openstax{organic-chemistry}{2-5-rules-for-resonance-forms}{resonance structures} and \openstax{organic-chemistry}{2-6-drawing-resonance-forms}{expressing resonance structures} is presented in 
+ \openstax{organic-chemistry}{2-why-this-chapter}{chapter~2} of 
+ ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax.
+\end{reviewnote}
+
+
+
+
+\begin{figure}[htbp]
+  \centering
+   \caption[Resonance in Butadiene][0em]{\textsc{Resonance contributors for butadiene}.  \\ $\longleftarrow$ \\The two resonance contributors with split charges violate the rules of Lewis structure by splitting charges in the molecule. Still, they contribute enough to the system that we observe the effect of resonance in the preference for a planar system across the molecule.
+\figcredit{Image created in ChemDoodle and edited in Affinity Publisher.}}
+
+\includegraphics[scale=0.7]{molecules/DF-resonance_structure1.pdf}
+
+
+%\includegraphics[width=300pt, height=220pt]{box.png}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:butadiene-resonance}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+The key realization of these Lewis structure resonance contributors is that if an atom is drawn as $sp^2$ hybridized in any one contributor, it must be $sp^2$ in every other contributor. Resonance is movement of electrons, not movement of atoms; the atoms must already be where they need to be. To enjoy the benefits of conjugation the structure of butadiene must be planar at every carbon, and the central carbons are coplanar with the terminal carbons. If this is true, we can then draw the three resonance contributors presented in \cref{fig:molecules:butadiene-resonance}
+
+\subsection{Interpreting Conjugation Using MO Diagrams}
+\label{sec:molecules:conjugation-mo}
+
+\begin{reviewnote}{Organic Chemistry}
+The subject of conjugation and the \openstax{organic-chemistry}{14-1-stability-of-conjugated-dienes-molecular-orbital-theory}{MO theory of resonance} is presented in 
+ \openstax{organic-chemistry}{14-why-this-chapter}{chapter~14} of 
+ ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax.
+\end{reviewnote}
+
+The alternate resonance structures expressing conjugation within butadiene that were presented in \vref{fig:molecules:butadiene-resonance} are patently ridiculous. Splitting charges for no reason makes no sense. However, we do observe the effects of conjugation as demonstrated by our bond rotation experiments presented in \cref{fig:molecules:butane-pes,fig:molecules:butadiene-pes} and in \cref{fig:molecules:butane-gaussian,fig:molecules:butadiene-gaussian}. Proposing resonance contributors is a fine ``hand waving'' argument to explain the observation associated with conjugation, however molecular orbital theory will get us closer to the truth.
+
+Let us reconsider the $\pi$-MO system for ethylene, as presented in \vref{fig:molecules:mosethene} and \vref{fig:molecules:mosethenesimple}, we took two adjacent $p$-atomic orbitals (AOs) and combined them to make two $\pi$-MOs. Recall how, when combining two AOs, the two new MOs are higher and lower in energy than the original AOs. Adding two $p$-orbitals together creates the bonding MO and subtracting them creates the anti-bonding MO. Observe that the positive combination yielded an MO with a continuous lobe of electron density and the negative combination split the lobe with a node, where the sign changes. How much is the energy split? We can estimate it using a mathematical trick called Hückel molecular orbital theory (HMOT). I won't describe it here, but the result is that, if we say the splitting for a two-carbon $\pi$-system has a value of 1.0, we can calculate the relative splitting of more extended $\pi$-systems. 
+
+Let us now compare a molecule with two separated alkene functional groups, 1,4-pentadiene, with a similar molecule in which there are two conjugate alkene groups, butadiene. The MO energy diagrams for the $\pi$ MO systems of these two cases are presented in \cref{fig:molecules:conjugationmos1,fig:molecules:conjugationmos2}.
+
+
+
+
+\begin{figure}[htbp]
+  \centering
+   \caption[Molecular Orbitals in Non-conjugated System][0em]{\textsc{Molecular orbitals in a non-conjugated system}.  \\ $\longleftarrow$ \\The two alkene groups each have a pair of $\pi$ MOs from the combination of the two $p$ AOs that combine to make each separated $\pi$ system.
+\figcredit{Image created in ChemDoodle and edited in Affinity Publisher.}}
+
+\hspace{0mm}\includegraphics[scale=0.7]{molecules/DG-ConjugationMOs1.pdf}
+
+
+%\includegraphics[width=300pt, height=220pt]{box.png}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:conjugationmos1}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+   \caption[Molecular Orbitals in a Conjugated System][0em]{\textsc{Molecular orbitals in a conjugated system}.  \\ $\longleftarrow$ \\The two alkene groups are adjacent and, if coplanar, conjugated. The four $p$ AOs combine into four $\pi$ MOs. This is a different electronic arrangement than in the non-conjugated case. This system is lower in energy than two separate alkene groups.
+\figcredit{Image created in ChemDoodle and edited in Affinity Publisher.}}
+
+\hspace{0mm}\includegraphics[scale=0.7]{molecules/DH-ConjugationMOs2.pdf}
+
+
+%\includegraphics[width=300pt, height=220pt]{box.png}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:conjugationmos2}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+
+
+In the non-conjugated case of 1,4-pentadiene, we observe that the two separate alkene%
+\begin{reviewnote}{Organic Chemistry}
+The \openstax{organic-chemistry}{14-4-the-diels-alder-cycloaddition-reaction}{Diels-Alder reaction} and the ideas of highest occupied and lowest unoccupied MOs (HOMOs and LUMOs) is presented in 
+ \openstax{organic-chemistry}{14-why-this-chapter}{chapter~14} of 
+ ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax.
+\end{reviewnote}
+groups have MO systems nearly identical to the case of ethylene. In the conjugated case of butadiene, we observe that the $\pi$ MO system of four MOs requires a more complicated set of combinations. However, it can be simply modelled by starting with the lowest energy MO as the result of a total positive combination and placing a node in the next MO and adding nodes as we move up the diagram. Take note that the signs of the lobes for the highest-occupied molecular orbital are opposite. This is important in interpreting electrocyclic reactions like the Diels-Alder reaction, which I am sure you fondly remember and will never see in this course.\sidenote{Cycloaddition reactions like the Diels-Alder reaction are important in the biosynthesis of natural products from terpenes (a type of lipid). We will not explore that interesting subject in this course. I had to leave something on the cutting room floor.}
+
+The point of the two energy diagrams that I presented in \cref{fig:molecules:conjugationmos1,fig:molecules:conjugationmos2} is to demonstrate the effect of conjugation on the energy of the system. The energy of the $\pi$ system will be set by the energy of the electrons involved. In the non-conjugated case, the electrons are in two identical $\pi$ MOs representative of the two separate alkene groups. If we say that these are at $-1.0$ energy units (relative to the initial $p$-AOs) we can then observe from the HMOT calculations that the relative energies of the two occupied MOs in the butadiene system are at $-0.62$ and $-1.62$ energy units.%
+\sidenote{If you want to see results for HMOT these calculations yourself you can use the free HULIS app from Aix Marseilees Université at \url{https://ctom-ism2.github.io/hulis/index.shtml}. The screenshot below shows the result for the lowest-energy $\pi$-MO in butadiene. Compare this to the lowest MO in \vref{fig:molecules:conjugationmos2}. See the \imageswebbook for instructions on using the HULIS app.\snlabel{HuLiS}%
+  \\[1.0em]%
+  \includegraphics[width=\linewidth]{molecules/DI-Hulis.png}%
+ } 
+If we add up the energies of all the electrons in each case we get a bonding energy of $-4.0$ energy units for the non-conjugated pentadiene and $-4.48$ energy units for the conjugated butadiene. We could thus say that conjugating the two double bonds provided an extra $0.48$ energy units of stabilization energy compared to when they are not conjugated. Breaking up the conjugation by rotating the central bond of butadiene raised the energy of the system. This extra stabilization due to conjugation is why butadiene prefers a planar conformation.
+
+\subsection{A Conclusion for Conjugation}
+\label{sec:molecules:conjugation-conjugation}
+
+\begin{activitynote}
+Go to the \imageswebbook for the calculations presented in \cref{fig:molecules:butane-pes,fig:molecules:butadiene-pes} and use the data for the structure of butadiene to look up the length of the central \ce{C-C} bond of butadiene and butane at various torsional angles. What do you observe? Does this back up any of the ideas presented above about the conjugation in butadiene?
+\end{activitynote}
+
+
+In \cref{sec:molecules:conjugation-example1} we demonstrated the effect of conjugation in the case of butadiene using a computational chemistry experiment. We calculated the energy of butadiene as the central bond was rotated. It is drawn as a single bond in Lewis structure and should rotate easily. We observed a large energy cost for moving the two alkene groups out-of-plane with each other. The explanation is the electronic effect of conjugation. In \cref{sec:molecules:conjugation-visualize} we analyzed the data from the experiment and showed that the energy barrier for rotation of butadiene was not due to steric effects and must be due to an electronic preference for a planar structure. Again, the reason was interpreted to be conjugation. To explain these observations, we invoked the idea of resonance contributors to show that the central bond had partial double-bond character in \cref{sec:molecules:conjugation-lewis}. In \cref{sec:molecules:conjugation-mo}, I used a ``back-of-the-envelope'' numerical method to estimate the relative energies of the $\pi$-MO systems in conjugated and non-conjugated molecules and showed that conjugation provides an extra stabilization.
+%
+
+As we move forward in this course, we will observe that amine groups in DNA and RNA bases are planar, due to conjugation. We will soon be exploring why the amide group, which connects amino acids together in protein chains, is planar and highly polar. We will never leave organic chemistry behind in this course; it will be our trusty sidekick throughout our biochemistry adventure.
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+
+
+\section{Reactions}
+\label{sec:molecules:react}
+
+In \cref{sec:molecules:hybridmo} we were introduced to our first functional group, the alkene group. In \cref{sec:molecules:fungroups}, we were introduced to two functional groups, alcohols and carbonyl groups and examined our first reaction, the addition of an alcohol nucleophile to a carbonyl group.  In \cref{sec:molecules:morefungroups} we defined more functional groups. In \cref{sec:molecules:conjugation} we explored consequences of conjugation on molecular structure and reactivity. Now let us review reactions from your previous organic chemistry training that will enable us to combine the functional groups that we know to make new molecules containing new functional groups.
+
+\begin{reviewnote}{Organic Chemistry}
+An introduction to \openstax{organic-chemistry}{6-1-kinds-of-organic-reactions}{reactions in organic chemistry} is presented in
+ \openstax{organic-chemistry}{6-why-this-chapter}{chapter~6} of 
+ ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax.
+\end{reviewnote}
+
+
+It is a key concept in organic chemistry and biochemistry that covalent bonds can be rearranged in reactions to produce products with lower net energy. Rearranging glucose to make two molecules of lactic acid does not change the atoms or the number of electrons, yet this conversion releases energy that is captured in two molecules of ATP.%
+\sidenote{You will recall from your biology classes that the famous glycolysis pathway performs the highly endothermic conversion of two ADP molecules to make two ATP. The rearrangement of glucose into two molecules of lactate is very exothermic. These reactions occur as part of the eleven steps of the glycolysis pathway and the total energy change is negative. Everything in biochemistry goes downhill.}
+ The reactions of biochemistry extract energy and use that energy to build the structures essential for living chemistry to continue. To understand how life can capture energy from the environment to grow, fight, and reproduce, we must use the tools of organic chemistry.
+
+We will now embark on an incomplete survey of reactions that you have learned and that we will see again in this course.
+
+ 
+\subsection{Acids and Bases}
+\label{sec:molecules:react-acidbase}
+
+The following chapter on the chemistry of water explores the concept of acids and bases more deeply, but here we will present it as a simple reaction. A base is something with a pair of electrons that can be donated into something else. An acid is something that can accept that pair of electrons. In water, the proton is that something. The Brønsted-Lowry concept of acids and bases uses the proton as the thing transferred between acids and bases. 
+
+Consider the dissociation of hydrochloric acid in water. The hydrogen in \ce{HCl} participates in a covalent bond with the chlorine. In water, the lone pair on a water molecule can donate to that proton%
+\sidenote{The proton moves and makes a bond with the lone pair from the base. It leaves behind the two electrons of the former bond. So the hydrogen atom moves as a proton, from one pair of electrons to another. That is why the Brønsted-Lowry model speaks of proton transfer in acid-base reactions.}
+ and the \ce{H-Cl} bond breaks to give a solvated chloride ion and the famous hydronium ion. As you know, the equilibrium constant for this reaction is very large and we generally consider this to be a one-way reaction that proceeds completely to the dissociated products.
+
+\begin{figure}[htbp]
+%  \centering
+   \caption[Example Acid-Base Reaction][0em]{\textsc{An example acid-base reaction}.  \\ $\longleftarrow$\\ Dissociation of \ce{HCl} in water.
+\figcredit{Image created in ChemDoodle and edited in Affinity Publisher.}}
+
+%\hspace{0mm}\includegraphics[scale=0.7]{molecules/DH-ConjugationMOs2.pdf}
+\hspace{-5mm}\includegraphics[scale=0.7]{molecules/EB-Acid_Dissociation.pdf}
+  \label{fig:molecules:reactions-acidbase1}
+\end{figure}
+
+\vref{fig:molecules:reactions-acidbase1} presents the dissociation of \ce{HCl} in water. Take note of the electron flow described using the curved arrows. The lone pair of the oxygen atom in water pushes into the proton and forms a new \ce{O-H} covalent bond. The bond to the chlorine atom breaks and becomes a lone pair on that atom.
+
+We will discuss many more acid-base reactions in the next chapter.
+
+\subsection{Substitution Reactions}
+\label{sec:molecules:react-substitution}
+
+\begin{reviewnote}{Organic Chemistry}
+A review of \openstax{organic-chemistry}{11-2-the-sn2-reaction}{S\textsubscript{N}2} and \openstax{organic-chemistry}{11-4-the-sn1-reaction}{S\textsubscript{N}1} reactions for alkyl halides can be found in 
+ \openstax{organic-chemistry}{11-why-this-chapter}{chapter~11} of 
+ ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax.
+\end{reviewnote}
+
+In organic chemistry, you became familiar with substitution reactions where one group attached to a given atom was replaced by another group. The incoming group is the nucleophile and will donate electrons into the atom at the centre of the substitution to make a new covalent bond. The bond to the departing group will break and we will refer to the group that leaves as the leaving group (LG). The nucleophile substitutes the leaving group. For this to happen, the leaving group must be a ``good'' leaving group; it must be a low-energy group in water after it leaves. There are only a handful of good leaving groups and, in organic chemistry, the leaving groups that you encountered were likely the halogen groups: chloride, bromide and iodide.%
+\sidenote{How can a single atom be a group? A group can be any number and you can have a group of one. I dare you to dine alone at a fancy restaurant once in your life. A reservation of a lone diner might get you the VIP treatment reserved for food critics.}
+
+
+
+The process for the substitution can be stepwise, with the leaving group departing, followed by the nucleophile adding, or it can be in a concerted single step where the nucleophile adds while the leaving group is leaving. Recall that the first case is the S\textsubscript{N}1 mechanism, and the second is the S\textsubscript{N}2 mechanism. 
+
+\begin{figure}[htbp]
+  \centering
+   \caption[Example of an S\textsubscript{N}1 Substitution Reaction][0em]{\textsc{An S\textsubscript{N}1 substitution reaction}.  \\ $\longleftarrow$\\ A good leaving group can depart if the cationic intermediate is relatively low in energy. The cationic intermediate is very reactive and poor nucleophiles can easily add to make a new bond.
+   
+   \smallskip
+\noindent   Observe that the comments about arrow pushing are the same as in \cref{fig:molecules:reactions-acidbase1}
+\figcredit{Image created in ChemDoodle and edited in Affinity Publisher.}}
+
+\hspace{-0mm}\includegraphics[scale=0.7]{molecules/EC-SN1.pdf}
+  \label{fig:molecules:reactions-sn1}
+\end{figure}
+
+In \vref{fig:molecules:reactions-sn1}, I present an example S\textsubscript{N}1 mechanism. The bromide ion is a good leaving group and can depart if the high-energy cationic intermediate is relatively low in energy. A highly substituted carbon group, like the tertiary butyl group in this case, is stable enough to form the cation. It is also too bulky to allow for the S\textsubscript{N}2 option and the slow S\textsubscript{N}1 mechanism is the only possible path for substitution. Poor nucleophiles can add to the cation, which is a very strong electrophile. A neutral alcohol group is an example of a poor nucleophile. We have connected two molecules together and the product is an ether functional group.
+
+\begin{figure}[htbp]
+  \centering
+   \caption[Example of an S\textsubscript{N}2 Substitution Reaction][0em]{\textsc{An S\textsubscript{N}2 substitution reaction}.  \\ $\longleftarrow$\\ A good leaving group can pushed out be a strong nucleophile. 
+
+\smallskip
+\noindent   Observe that the comments about arrow pushing are the same as in \cref{fig:molecules:reactions-acidbase1,fig:molecules:reactions-sn1}. The rules of arrow pushing are simple and always the same in every case.
+\figcredit{Image created in ChemDoodle and edited in Affinity Publisher.}}
+\hspace{-0mm}\includegraphics[scale=0.7]{molecules/EC-SN2.pdf}
+  \label{fig:molecules:reactions-sn2}
+\end{figure}
+
+An example of an S\textsubscript{N}2 substitution reaction is presented in \vref{fig:molecules:reactions-sn2}.
+A strong nucleophile can push out a good leaving group. The primary alkyl bromide presented here cannot form a cationic intermediate because less substituted cationic carbon atoms are extremely high in energy. The S\textsubscript{N}2 mechanism is the only possible path for substitution in this case. Amines are stronger nucleophiles than alcohol groups and in this example we connect two molecules together and make a product that contains a secondary amine functional group.%
+%\sidenote{Primary and secondary amines are both amines. An amine is a nitrogen with three other hydrogen or carbon atoms attached. A primary amine has a single carbon atom, a secondary amine has two alkyl groups attached, and a tertiary amine has three alkyl groups and no hydrogen groups. It is confusing, I know, that the ether group from the other examples is not named in a similar manner. Alcohols are the carbon attached to a hydroxyl group. The idea of primary, secondary and tertiary for alcohols refers to how many alkyl groups are connected to the carbon atom of the alcohol group. If a second carbon is attached to the oxygen atom then we have an ether. Alcohols and ethers have very different chemistry and the different names reflect that.}
+
+\subsection{Elimination Reactions}
+\label{sec:molecules:react-eliminations}
+
+\begin{reviewnote}{Organic Chemistry}
+\openstax{organic-chemistry}{11-7-elimination-reactions-zaitsevs-rule}{Elimination reactions} can proceed via an \openstax{organic-chemistry}{11-8-the-e2-reaction-and-the-deuterium-isotope-effect}{E2 mechanism}, an \openstax{organic-chemistry}{11-10-the-e1-and-e1cb-reactions}{E1 mechanism} or an \openstax{organic-chemistry}{11-11-biological-elimination-reactions}{E1cb mechanism}. All of these topics are explored in 
+ \openstax{organic-chemistry}{11-why-this-chapter}{chapter~11} of 
+ ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax.
+\end{reviewnote}
+
+
+In alkanes with a leaving group we might observe an elimination reaction rather than substitution. The proton on the carbon adjacent to the leaving group can be transferred to a base and the leaving group can be eliminated to make an alkene. The reaction can occur in two steps, with departure of the leaving group followed by transfer of the proton, or in a single step where both occur simultaneously. You will recall the E1 and E2 mechanisms for elimination from your organic chemistry studies. 
+
+If the reactant also contains a carbonyl group there is the possibility of an E1cb mechanism where the proton is transferred first. Most introductory organic chemistry courses don't spend much time on that option, but it is the most common pathway for elimination in biochemistry. We will review that mechanism again when we encounter it later in this course.
+
+\begin{figure}[htbp]
+%  \centering
+   \caption[Example of an E2 Elimination Reaction][0em]{\textsc{An E2 elimination reaction}.  \\ $\longleftarrow$\\ A strong base can accept the proton simultaneously as the leaving group is departing.
+\figcredit{Image created in ChemDoodle and edited in Affinity Publisher.}}
+\hspace{0mm}\includegraphics[scale=0.7]{molecules/EE-E2.pdf}
+%\includegraphics[width=300pt, height=90pt]{box.png}
+  \label{fig:molecules:reactions-e2}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+   \caption[Example of an E1 Elimination Reaction][0em]{\textsc{An E1 elimination reaction}.  \\ $\longleftarrow$\\ If the cationic intermediate is stabilized, a good leaving group can depart in an initial step, followed by a base accepting the proton.
+\figcredit{Image created in ChemDoodle and edited in Affinity Publisher.}}
+\hspace{-0mm}\includegraphics[scale=0.7]{molecules/EF-E1.pdf}
+%\includegraphics[width=300pt, height=90pt]{box.png}
+  \label{fig:molecules:reactions-e1}
+\end{figure}
+
+\begin{figure}[htbp]
+%  \centering
+   \caption[Example of an E1cb Elimination Reaction][0em]{\textsc{An E1cb substitution reaction}.  \\ $\longleftarrow$\\ This mechanism can eliminate a poor leaving group if the anionic intermediate can be formed by a base accepting the proton. An adjacent carbonyl group can make that proton acidic enough to be transferred to a strong base.
+\figcredit{Image created in ChemDoodle and edited in Affinity Publisher.}}
+\hspace{-10mm}\includegraphics[scale=0.7]{molecules/EG-E1cb.pdf}
+%\includegraphics[width=300pt, height=90pt]{box.png}
+  \label{fig:molecules:reactions-e1cb}
+\end{figure}
+
+\subsection{Substitution or Elimination}
+\label{sec:molecules:react-elimorsub}
+
+You will recall spending some time in your organic chemistry course on cases where both substitution and elimination reactions are possible for a given reactant. It is conceivable to have cases where S\textsubscript{N}1, S\textsubscript{N}2, E1, and E2 mechanisms are all providing some portion of the observed substitution and elimination products. There are ways to control this, for example, if you wanted to favour elimination, you would use a base that cannot act as a nucleophile. In enzyme-catalyzed biochemical reactions, we don't have to worry about these many options. The enzyme will catalyze a single route to the only product. Understanding these mechanisms will help you to interpret how enzyme catalysis can accelerate reactions like these. Organic chemistry is the foundation for understanding biochemistry. 
+
+\subsection{Addition to Carbonyl Groups}
+\label{sec:molecules:react-addtocarbonyl}
+
+\begin{reviewnote}{Organic Chemistry}
+It may seem like half of the reactions in this course involve a carbonyl group. \openstax{organic-chemistry}{19-why-this-chapter}{Chapter 19} of 
+ ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry covers the chemistry of aldehyde and ketone groups. The addition of an alcohol to an aldehyde to make a \openstax{organic-chemistry}{19-10-nucleophilic-addition-of-alcohols-acetal-formation}{hemiacetal} is presented in that chapter.
+\end{reviewnote}
+
+Aldehydes and ketones can undergo addition reactions. We have already discussed an example in \cref{sec:molecules:fungroups-reactalcoholtocarbonyladdition,sec:molecules:fungroups-reactmech} where an alcohol group is the nucleophile that adds to an aldehyde group to produce a new bond. The new functional group is a hemiacetal, an ether with a hydroxyl group on the carbon atom of the original aldehyde. If a ketone was used, then the product is a hemiketal.
+
+\begin{figure*}[htbp]
+  \centering
+   \caption[Example of a Hemiacetal Formation][0em]{\textsc{Formation of a hemiacetal}.  \\ $\uparrow$\\ An alcohol adds to an aldehyde group to form a cyclic version of glucose. This is actually the most stable form of glucose and is the major reason why glucose does not kill you quickly. I hope you are looking forward to an explanation of that statement.
+\figcredit{Image created in ChemDoodle and edited in Affinity Publisher.}}
+%\hspace{0mm}
+\includegraphics[scale=0.7]{molecules/EH.pdf}
+\label{fig:molecules:reactions-cyclicglc}
+\end{figure*}
+
+
+\subsection{Oxidation and Reduction}
+\label{sec:molecules:react-redox}
+
+Most biological oxidation and reduction reactions in metabolism involve oxidizing alcohols to make aldehydes or ketones and reducing aldehydes or ketones to make alcohols. 
+
+In organic chemistry, you would have seen a reaction where carbonyl groups are reduced to make alcohols using a hydride donor, like lithium aluminum hydride (\ce{LiAlH4-}). The hydride group adds as a nucleophile to the carbonyl carbon and the result is an alkoxide group, which easily accepts a proton when the reaction conditions are neutralized. \ce{LiAlH4-} is a high-energy reactant and will push the hydride onto carbonyl groups in a irreversible reaction. The reaction must be carried out in anhydrous conditions with some care. We will see this exact reaction performed in biochemistry using a lower-energy hydride carrier, NADH, in an enzyme-catalyzed reaction.
+
+\begin{figure}[htbp]
+%  \centering
+   \caption[Example of a Reduction Reaction][0em]{\textsc{A reduction reaction}.  \\ $\longleftarrow$\\ The hydride group of \ce{LiAlH4} is transferred to the carbonyl group to make an alcohol.
+\figcredit{Image created in ChemDoodle and edited in Affinity Publisher.}}
+\hspace{-10mm}\includegraphics[scale=0.7]{molecules/EI.pdf}
+%\includegraphics[width=300pt, height=90pt]{box.png}
+  \label{fig:molecules:reactions-lialh4}
+\end{figure}
+
+\begin{reviewnote}{Organic Chemistry}
+As always, ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry is a great resource for review. The \openstax{organic-chemistry}{17-7-oxidation-of-alcohols}{oxidation of an alcohol} to make an aldehyde or ketone and the \openstax{organic-chemistry}{17-4-alcohols-from-carbonyl-compounds-reduction}{reduction of those carbonyl groups} to make an alcohols presented in \openstax{organic-chemistry}{17-why-this-chapter}{Chapter 17}.
+\end{reviewnote}
+
+
+Count the number of electrons in the ketone starting material shown in \vref{fig:molecules:reactions-lialh4} and compare to the number of electrons in the alcohol product. Be sure to count all the pairs of electrons in bonds and don't forget that all oxygen groups will have two lone pairs. You will see that the alcohol product has two more electrons than the aldehyde. The hydride group is a proton with two electrons and it made the new bond to the carbonyl carbon using those two electrons. Recall that the definition of reduction is the addition of electrons to a molecule or group. We added two electrons to a carbonyl group and made an alcohol group.
+
+This exact reaction is carried out in nature using molecules that can donate hydride groups. NADH is an example of such a biological hydride carrier. NADH has a 6-membered ring that has a conjugated $\pi$-system. After donating the hydride to an acceptor, the  NAD$^+$ product now possesses an aromatic ring.%
+\begin{reviewnote}{Biology}
+You already know a lot of the basic of biochemistry. Introductory biology is full of it.  You can review the basics of metabolism, including \openstax{biology-2e}{7-1-energy-in-living-systems}{the role of \ce{NAD+}/\ce{NADH}} in oxidation/reduction reactions in
+ \openstax{biology-2e}{7-introduction}{chapter~7} of 
+ ``\openstaxbook{biology-2e}{Biology}'' by Clark et al, at OpenStax.
+\end{reviewnote}
+Acheiving aromaticity is a powerful driving force for the hydride transfer. But, the aromatic ring is positively charged, which raises it's energy and pushed back on that driving force so that the reaction can be reversed. We will see many examples of oxidations of alcohols to make ketones using \ce{NAD+} as the oxidant in biochemistry.
+
+%The reverse reaction, to oxidize an alcohol to make a carbonyl group, is common in biochemistry with NAD$^+$ accepting the hydride to become NADH. In organic chemistry, you were shown how to use sulphuric acid combined with \ce{CrO3} to oxidize alcohols. Obviously, that has no relevance here. I will show a representative biological oxidation reaction in \cref{fig:molecules:reactions-oxidize}
+
+\begin{figure}[htbp]
+ % \centering
+   \caption[Example of a Biological Reduction Reaction][0em]{\textsc{A biological oxidation reaction}: the reduction of dihydroxyacetone to glycerol \\ $\longleftarrow$\\ The NADH donates a hydride as a nucleophile to a carbonyl group. This is only possible due to careful alignment of the frontier molecular orbitals, and an enzyme can do that for us. This is an example of a biological reduction catalyzed by the enzyme \textit{glycerol dehydrogenase}. Take note that the enzyme was named for the reverse direction of this reversible reaction.
+\figcredit{Image created in ChemDoodle and edited in Affinity Publisher.}}
+\hspace{-5mm}\includegraphics[scale=0.65]{molecules/EJ-B.pdf}
+%\includegraphics[width=300pt, height=90pt]{box.png}
+  \label{fig:molecules:reactions-oxidize}
+\end{figure}
+
+Again, count electrons in the reactant and the product, and you will see that there are two additional electrons in glycerol compared to dihydroxyacetone (glycerone); a reduction.
+
+\subsection{Condensation Reactions and Hydrolysis Reactions}
+\label{sec:molecules:react-condense}
+
+
+A condensation reaction is when two molecules combine to make a new bond and water is one of the products. We saw in \cref{sec:molecules:react-substitution} an example of a substitution reaction making an ether group as a new connection between the reactants. Consider the same goal accomplished using a condensation reaction in acidic conditions as shown in \vref{fig:molecules:reactions-ethercond}.
+
+\begin{figure}[htbp]
+ % \centering
+   \caption[Synthesis of an Ether via a Condensation Reaction][0em]{\textsc{Synthesis of an ether via a condensation reaction}. \\ $\longleftarrow$\\ The protonated hydroxide is a good leaving group, and can be substituted by another alcohol to make the ether. This reaction is completely reversible and conditions will determine which side is prevalent. If we remove water, the reaction will proceed toward products as shown.
+\figcredit{Image created in ChemDoodle and edited in Affinity Publisher.}}
+\hspace{-5mm}
+\includegraphics[scale=0.7]{molecules/EK.pdf}
+%\includegraphics[width=300pt, height=90pt]{box.png}
+  \label{fig:molecules:reactions-ethercond}
+\end{figure}
+
+\begin{reviewnote}{Organic Chemistry}
+\openstax{organic-chemistry}{20-2-structure-and-properties-of-carboxylic-acids}{Carboxylic acids} are a very important class of molecules in biochemistry and are explored in 
+ \openstax{organic-chemistry}{20-why-this-chapter}{chapter~20} of 
+ ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax.
+\end{reviewnote}
+
+In \vref{fig:molecules:reactions-examplecond}, I present some other condensation reactions. All of these are impossible in water. If the solvent is one of the products in a reversible reaction, the reaction would favour the reactants. In fact, placing an amide in acidic water will result in the separate amine and carboxylic acid only. This would be an example of the acid hydrolysis of an amide. All groups that are possible products of condensation reactions, ethers, esters, amide and anhydrides, are subject to hydrolysis in biochemical conditions. We cut up starch (ethers), protein (amides) and fats (esters) using these hydrolysis reactions. 
+
+
+\begin{figure}[ht]
+  \centering
+   \caption[Examples of Condensation Reactions][0em]{\textsc{Examples of condensation reactions}. \\ $\longleftarrow$\\ a)~Ether synthesis, b)~ester synthesis, c)~amide synthesis, d)~anhydride synthesis, e)~acetal synthesis. These are all important classes of functional groups in biochemistry and none of them are made using condensation reactions. Later in this course you will see how these are achieved by coupling these reactions with another reaction, e.g. phosphate transfer from ATP.
+\figcredit{Image created in ChemDoodle and edited in Affinity Publisher.}}
+%\hspace{0mm}
+\includegraphics[scale=0.7]{molecules/EL.pdf}
+%\includegraphics[width=300pt, height=270pt]{box.png}
+  \label{fig:molecules:reactions-examplecond}
+\end{figure}
+
+\begin{reviewnote}{Organic Chemistry}
+The hydrolysis of \openstax{organic-chemistry}{21-5-chemistry-of-acid-anhydrides}{anhydrides}, \openstax{organic-chemistry}{21-6-chemistry-of-esters}{esters}, and \openstax{organic-chemistry}{21-7-chemistry-of-amides}{amides} is discussed in 
+ \openstax{organic-chemistry}{21-why-this-chapter}{chapter~21} of 
+ ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax.
+\end{reviewnote}
+
+
+The above discussion of condensation reactions actually just introduced examples of the hydrolysis reactions that we observe in biochemistry. I started with the concept of the condensation reaction because that is likely how these were presented to you in your organic chemistry course. These reactions only proceed in the reverse direction in biochemistry. In \vref{fig:molecules:reactions-examplehydrolysis}, the reactions presented in \cref{fig:molecules:reactions-ethercond,fig:molecules:reactions-examplecond} are shown as hydrolysis reactions.
+
+\begin{figure}[ht]
+  \centering
+   \caption[Examples of Hydrolysis Reactions][0em]{\textsc{Examples of hydrolysis reactions}. \\ $\longleftarrow$\\ a)~Ether hydrolysis, b)~ester hydrolysis, c)~amide hydrolysis, d)~anhydride hydrolysis, e)~acetal hydrolysis. 
+   
+\smallskip
+\noindent In water, all of these reactions proceed completely to product. They would require strongly acidic or basic conditions to occur with any measurable rate (except for the anhydride reaction, which would be fairly rapid in neutral water). Later in this course we will see how enzymes can vastly increase the rate of hydrolysis in neutral conditions. %In biochemistry, these groups are cut via hydrolysis only when the specific enzyme is present. The genetic code will ultimately decide when and where your amides get chopped up.
+\figcredit{Image created in ChemDoodle and edited in Affinity Publisher.}}
+%\hspace{0mm}
+\includegraphics[scale=0.7]{molecules/EM.pdf}
+%\includegraphics[width=300pt, height=360pt]{box.png}
+  \label{fig:molecules:reactions-examplehydrolysis}
+\end{figure}
+
+\subsection{Acyl Substitution Reactions}
+\label{sec:molecules:react-acylsubs}
+
+\begin{reviewnote}{Organic Chemistry}
+The synthesis of \openstax{organic-chemistry}{21-4-chemistry-of-acid-halides}{acyl chlorides} and their use in \openstax{organic-chemistry}{21-2-nucleophilic-acyl-substitution-reactions}{acyl substitution reactions} to make \openstax{organic-chemistry}{21-6-chemistry-of-esters}{esters}, \openstax{organic-chemistry}{21-7-chemistry-of-amides}{amides}, and \openstax{organic-chemistry}{21-5-chemistry-of-acid-anhydrides}{anhydrides} are presented in
+ \openstax{organic-chemistry}{21-why-this-chapter}{chapter~21} of 
+ ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax.
+\end{reviewnote}
+
+
+
+An acyl substitution reaction is the exchange of a group attached to a carbonyl group with another group. The condensation reactions in \vref{fig:molecules:reactions-examplecond} are examples of acyl substitution: the hydroxyl group of the carboxylic acid is exchanged for some other group. The hydrolysis reactions of esters, amides and anhydrides presented in \vref{fig:molecules:reactions-examplehydrolysis} are also acyl substitutions: in hydrolysis, a group is exchanged for a hydroxyl group from water.
+
+Organic chemists crave control, and so do biochemists; biochemists do it better. In organic chemistry, we prefer to synthesize condensation products in unidirectional reactions using high-energy intermediates. You will recall the example of acyl chlorides that you learned previously. We can use a high-energy thionyl chloride (\ce{SOCl2})%
+\sidenote{Thionyl chloride is very high in energy and is classified as a chemical weapon. In organic chemistry, we buy the energy that drives our reactions forward from chemical suppliers. In biochemistry, we will see that ATP takes on the role of high-energy reactants like thionyl chloride for driving reactions forward.}
+to convert a carboxylic acid to a high-energy acyl chloride. Acid chlorides undergo acyl substitution easily with even weak nucleophiles. Alcohols, amides and carboxylic acids can replace the chloride group to make esters, amides and anhydrides.%
+\sidenote{There are much better methods for coupling derivatives of carboxylic acids to make esters and amides. %You probably weren't shown these more sophisticated and expensive methods and I won't be discussing them here. Spending money to save time and increase yields is not a bad investment. 
+I hope you will take more advanced organic chemistry courses and see how we can make anything, including sequences of proteins, DNA and RNA using the full power of organic chemistry.} 
+Observe that the \ce{SOCl2} incorporates the oxygen of the hydroxyl group of the carboxylic acid. Instead of leaving as water in a condensation reaction, the hydroxide group departs as part of the sulphur dioxide product. You could consider that the \ce{SOCl2} acted as a dehydration agent in the condensation reaction of a carboxylic acid and an alcohol to make an ester (and similarly for amides and anhydrides). We will see later how ATP is nature's dehydrating agent that drives these condensation reactions forward. An example of ester synthesis using thionyl chloride is presented in \vref{fig:molecules:reactions-thionylchloride}.
+
+
+
+
+
+\begin{figure}[htbp]
+  \centering
+   \caption[Thionyl Chloride in Acyl Substitution][0em]{\textsc{Thionyl chloride in acyl substitution}. \\ $\longleftarrow$\\ Thionyl chloride can convert carboxylic acids to acyl chlorides, which can react with an alcohol to make an ester. Both reactions are unidirectional and are pushed forward by the high-energy nature of the reactants. %Amides and anhydrides can be synthesized in similar reactions.
+\figcredit{Image created in ChemDoodle and edited in Affinity Publisher.}}
+%\hspace{0mm}
+\includegraphics[scale=0.7]{molecules/EN.pdf}
+%\includegraphics[width=300pt, height=90pt]{box.png}
+  \label{fig:molecules:reactions-thionylchloride}
+\end{figure}
+
+
+\begin{figure}[htbp]
+  \centering
+   \caption[Acyl Substitution in Biochemistry][0em]{\textsc{Acyl substitution in biochemistry}\\ $\longleftarrow$\\  The same approach as \cref{fig:molecules:reactions-thionylchloride} is used in ester synthesis in biochemistry. Enzymes involved in triglyceride synthesis make esters by activating a carboxylic acid and substituting the leaving group with an alcohol. Here we use ATP to create a highly activated mixed anhydride which is used to make a high-energy thioester group, which can be substituted by an alcohol to make an ester.
+\figcredit{Image created in ChemDoodle and edited in Affinity Publisher.}}
+%\hspace{0mm}
+\includegraphics[scale=0.7]{molecules/EO.pdf}
+%\includegraphics[width=300pt, height=90pt]{box.png}
+  \label{fig:molecules:reactions-thionylchloridebutatp}
+\end{figure}
+
+
+\subsection{Carbonyls and Making Carbon-Carbon Bonds}
+\label{sec:molecules:react-kingcarbonyl}
+
+\begin{reviewnote}{Organic Chemistry}
+The subjects of making a nucleophilic carbon adjacent to a carbonyl group and using it to create a new carbon-carbon bond in synthesis reactions are presented in
+ \openstax{organic-chemistry}{22-why-this-chapter}{chapter~22} and  \openstax{organic-chemistry}{23-why-this-chapter}{chapter~23} of 
+ ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax.
+\end{reviewnote}
+
+
+Esters and amides all include carbonyl groups, and carbonyl groups are almost always adjacent to where carbon-carbon bonds are made in biochemical reactions. You will recall the \term{aldol reaction} and the \term{Claisen condensation} from the last few days of your organic chemistry course. These are very important reactions to understand, and you just had a few moments with them before your final exam. We will need to spend some time on these important reactions, but I will wait until later, when they become relevant to understanding the reactions of metabolism. \vref{fig:molecules:reactions-aldol} shows an example aldol reaction that we will see in biochemistry. 
+
+There is much more organic chemistry to explore as we journey through biochemistry. The short review presented here has just scratched the surface of the organic chemistry that you spent months learning as you prepared for this biochemistry course, the only course that matters.
+
+\begin{figure}[htbp]
+  \centering
+   \caption[Example of Aldol Reaction in Biochemistry][0em]{\textsc{The aldol reaction in biochemistry}. \\ $\longleftarrow$\\ In the biosynthesis of glucose, two small sugars are combined to make fructose using the aldol reaction. The enzyme that catalyzes this reaction is called \textit{aldolase}. \\ \smallskip
+   
+ In the aldol reactions, the carbon next to a carbonyl group can be made into a nucleophile with acid-base chemistry. Then this nucleophile can add to an aldehyde to make the new carbon-carbon bond. many biosynthesis reactions involve using the carbon adjacent to a carbonyl group as a nucleophile.
+\figcredit{Image created in ChemDoodle and edited in Affinity Publisher.}}
+%\hspace{0mm}
+\includegraphics[scale=0.7]{molecules/EP.pdf}
+%\includegraphics[width=300pt, height=180pt]{box.png}
+  \label{fig:molecules:reactions-aldol}
+\end{figure}
+
+
+
+\section{Equilibrium}
+\label{sec:molecules:equil}
+
+
+Imagine a river that flows slowly down a gentle valley and kayakers can paddle downstream and upstream.%
+\sidenote{Another bad analogy for biochemistry. Keep track of my bad analogies and see if your count is the same as your peers'.}
+ There will likely be more paddlers downstream because that is the easier direction to go, but kayakers like room around themselves, so there will be lots upstream as well. When we have a large number of kayakers, we might observe that the ratio of downstream to upstream eventually stabilizes at 10 to 1. The two groups could be considered to be in equilibrium if the ratio is not changing over time. Chemical reactions that do not have large differences in energy between reactants and products can also reach a final state where concentrations are not changing but measurable amounts of both are observed. Reactions that reach equilibrium like this are reversible in biochemistry.
+\begin{reviewnote}{General Chemistry}
+You will recall these concepts of thermodynamics from your general chemistry courses. You can review \openstax{chemistry-atoms-first-2e}{9-3-enthalpy}{enthalpy}, \openstax{chemistry-atoms-first-2e}{12-2-entropy}{entropy}, \openstax{chemistry-atoms-first-2e}{12-4-free-energy}{free energy}, and \openstax{chemistry-atoms-first-2e}{13-2-equilibrium-constants}{equilibrium constants} in \openstax{chemistry-atoms-first-2e}{9-introduction}{chapter 9},  \openstax{chemistry-atoms-first-2e}{12-introduction}{chapter 12}, and \openstax{chemistry-atoms-first-2e}{13-introduction}{chapter 13} of ``\openstaxbook{chemistry-atoms-first-2e}{Chemistry: Atoms First}'' by Flowers et al. at OpenStax.
+\end{reviewnote}
+
+
+Now imagine a waterfall. Kayakers love plunging down waterfalls. In this situation we might observe that all the kayakers end up at the bottom of the waterfall over time. Chemical reactions that have a large difference in energy are often considered to be unidirectional. If no reactant can be detected then we don't have a measurable equilibrium, we have a one-way trip.
+
+How is equilibrium even possible? Any energy difference at all should result in a process sliding completely downhill. If my pool table is not level, all the balls end up at one end. The answer lies in the laws of thermodynamics.
+
+\subsection{Thermodynamics}
+\label{sec:molecules:equil-thermo}
+
+Taxes and statistics both enable the decisions of your government; enthalpy and entropy both decide the fate of a chemical change.%
+\sidenote{Was this a bad analogy or a great one? Read on before you judge me.} 
+\textsc{Enthalpy} is the energy difference between the initial state and the final state. As bonds change, the energy of the molecule is changing. If the system is to remain at room temperature then it will need to give off heat (an exothermic reaction) or absorb heat (an endothermic reaction). A negative enthalpy change from reactant to product is an exothermic change; the system contains less energy after the change and that energy was released as heat. We might say the reaction change was ``downhill'' in energy in that case. \textsc{Entropy} arises from the statistics of a system. A state that has more arrangements at the same energy level is more likely than a state that has fewer arrangements. A negative change in entropy means that there are fewer equivalent states available in the system and that it is statistically ``less likely''. Both enthalpy and entropy must be considered to evaluate an equilibrium.
+
+
+\begin{reviewnote}{Organic Chemistry}
+An very brief introduction to the concepts of \openstax{organic-chemistry}{6-7-describing-a-reaction-equilibria-rates-and-energy-changes}{thermodynamics and equilibrium} is presented in
+ \openstax{organic-chemistry}{6-why-this-chapter}{chapter~6} of 
+ ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax.
+\end{reviewnote}
+
+
+Let us consider the analogy of kayakers on a slow river. We found that the equilibrium ratio was 10 to 1, favouring downstream. Why are all the kayakers not down the river. The answer is that kayakers like to spread out. If they were in a flat pond, they would likely be evenly distributed across the surface. On a river with a small energy difference between upstream and down, they are mostly downstream at equilibrium but some are upstream.
+
+
+
+Every reaction will have a value for the change in standard enthalpy, $\Delta H^\circ$, and a change in standard entropy, $\Delta S^\circ$.  The small circle above each symbol indicates that the value is for standard conditions. Standard conditions are standard temperature (\qty{25}{\degreeCelsius} or \qty{298}{\kelvin}), standard air pressure (\qty{1}{\atm} or \qty{101}{\kilo\pascal}) and setting all concentrations in the observed system to a value of \qty{1}{\mole\per\litre}.
+
+\subsection{Equilibrium Constants}
+\label{sec:molecules:equil-keq}
+
+
+
+You will recall the idea of equilibrium constants. When a reaction reaches a point where concentrations of reactants and products are no longer changing, we are at equilibrium. If were are able to measure all concentrations then we can calculate the equilibrium constant, $K_{eq}$. For a simple change between two different states, A and B, we can define an equilibrium as\ldots
+\begin{equation}
+\ce{A <=>[K_{eq}] B}
+\end{equation}
+Recall that the value of the equilibrium constant is the concentrations of the product divided by the concentrations of the reactants.
+\begin{equation}
+K_{eq} = \frac{[A]}{[B]}
+\end{equation}
+For an example of how enthalpy and entropy combine to define chemical equilibrium, let us consider the energy profile for bond rotation of butane that was presented in \cref{sec:molecules:conjugation-example1} and presented again in \cref{fig:molecules:butane-equilibrium}. 
+
+If we measure the ratio of the two conformations of butane at standard temperature, we would observe that the value of the equilibrium constant for the change from \textit{gauche} to \textit{anti} is $K_{eq} = \qty{0.26}{}$. That corresponds to an energy difference of \qty{-3.4}{\kilo\joule\per\mole}. We have used quantum calculations to show that the enthalpy difference is \qty{-3.8}{\kilo\joule\per\mole}, as shown previously in \vref{fig:molecules:butane-pes}, and presented again for the full bond rotation in \cref{fig:molecules:butane-equilibrium}. The real, measurable heat energy for the difference between the \textit{gauche} and \textit{anti} conformations is that enthalpy value of $\Delta H^\circ = \qty{-3.8}{\kilo\joule\per\mole}$ and yet the equilibrium is behaving as if that energy difference was \qty{-3.4}{\kilo\joule\per\mole}. The reason for this discrepancy is entropy.
+
+\begin{figure}[htbp]
+  \centering
+   \caption[Full Rotation in Butane with Components][0em]{\textsc{Complete rotational energy profile for butane}. \\ $\longleftarrow$ \\This is a version of \vref{fig:molecules:butane-pes} in which I have extended the $x$-axis to include the full turn of the central bond of butane. There is one state (\textit{anti}) that is the energy minimum and two equivalent states that represent a second stable conformation (\textit{gauche}). The enthalpy difference between the two options is \qty{3.8}{\kilo\joule\per\mole}.
+\figcredit{I created this image using \textit{MatPlotLib} and data produced from the calculation. I then edited it in Affinity Publisher. For instructions creating this plot, see the \imageswebbook.}}
+
+     \begin{overpic}[width=4in]{molecules/EA-butane_scan_hf-631G-previous3.pdf}
+        \put(0,0){\includegraphics[width=4in]{molecules/EA-butane_scan_hf-631G-previous3-overlay.pdf}}
+     \end{overpic}
+
+
+%\includegraphics[width=300pt, height=220pt]{box.png}
+%  \checkparity This is an \pageparity\ page.%
+  \label{fig:molecules:butane-equilibrium}
+  %\zsavepos{pos:textfig}
+\end{figure}
+
+
+\subsection{Entropy and Free Energy}
+\label{sec:molecules:equil-freeenergy}
+
+The calculated enthalpy difference between the two stable conformers, \textit{gauche} and \textit{anti}, is about \qty{-3.8}{\kilo\joule\per\mole}
+and the equilibrium constant disagrees with this value%
+\sidenote{The computational methods that I used calculate only electronic energy, not the whole system. I am missing vibrational and rotational components to the total energy, although these are usually very small. Most importantly, a single molecule has no concept of entropy. The universe cannot perform statistics with a sample of one. Entropy arises from populations of molecules. There are ways to calculate the entropy within the molecule using vibrational analysis, but we will always be missing the effects of interactions with other molecules in a condensed phase. The value given here represents enthalpy only.} 
+and indicates that the difference in energy is \qty{-3.4}{\kilo\joule\per\mole}.
+
+Remember that the equilibrium constant is not defined by enthalpy only. It is related to a combination of enthalpy (real energy of the change) and entropy (statistical likelihood for the change) and this combination is called \textit{free energy}. The standard free energy, $\Delta G^\circ$, for a change is related to equilibrium constant, $K_{eq}$, by the following equation\ldots
+\begin{equation}
+K_{eq} = e^{-\frac{\Delta G^\circ}{RT}}
+\end{equation}
+where R is the gas constant and T is the absolute temperature.
+
+The energy that defines the equilibrium constant, $\Delta G^\circ$ for the change from \textit{gauche} and \textit{anti}, has been revealed to be \qty{-3.4}{\kilo\joule\per\mole}. We have calculated the change in standard enthalpy, $\Delta H^\circ$ to be \qty{-3.8}{\kilo\joule\per\mole}. We can now calculate the change in standard entropy, $\Delta S^\circ$, using the Gibbs equation.
+\begin{reviewnote}{General Chemistry}
+The math of the \openstax{chemistry-atoms-first-2e}{12-4-free-energy}{Gibbs equation} is discussed in \openstax{chemistry-atoms-first-2e}{12-introduction}{chapter 12} of ``\openstaxbook{chemistry-atoms-first-2e}{Chemistry: Atoms First}'' by Flowers et al. at OpenStax.
+\end{reviewnote}
+\begin{equation}
+\Delta G^\circ = \Delta H^\circ - T\Delta S^\circ
+\label{eq:molecules:gibbs}
+\end{equation}
+Let us do the math. We know the following values\ldots
+\begin{align*}
+\Delta G^\circ &= \qty{-3.4}{\kilo\joule\per\mole} \\
+\Delta H^\circ &= \qty{-3.8}{\kilo\joule\per\mole} \\
+T &= \qty{298}{\kelvin} \\
+\end{align*}
+Using \cref{eq:molecules:gibbs}, we calculate that the value of $\Delta S^\circ$ is \qty{-1.3}{\joule\per\mole\per\kelvin}. Is this a reasonable value?
+
+The change in entropy of a system can be calculated by comparing the total number of states in the reactants to the products. In a simple case, like the bond rotation between the \textit{gauche} and \textit{anti} conformations, we may be able to estimate the entropy change using such a statistical treatment. The \textit{gauche} state has two equivalent states and the most stable \textit{anti} conformation is a single state. If a state can exist in more arrangements compared to another state, it is statistically more likely. Entropy can be calculated from the number of microstates (arrangements) using an equation derived from the third law of thermodynamics.
+\begin{reviewnote}{Chemistry \& Physics}
+Entropy was discussed in both your introductory chemistry and physics courses. Every course you have ever taken has prepared you for biochemistry. Biochemistry has always been your destiny; embrace it. 
+
+\smallskip
+You can review how to \openstax{college-physics-2e}{15-7-statistical-interpretation-of-entropy-and-the-second-law-of-thermodynamics-the-underlying-explanation}{calculate entropy} from populations of equivalent states in \openstax{college-physics-2e}{15-introduction-to-thermodynamics}{Chapter~15} of ``\openstaxbook{college-physics-2e}{College Physics, 2\tss{nd} ed.}'' by Dirk et al. at OpenStax.      A shorter treatment of the \openstax{chemistry-atoms-first-2e}{12-3-the-second-and-third-laws-of-thermodynamics}{subject of entropy} is also presented in \openstax{chemistry-atoms-first-2e}{12-introduction}{chapter 12} of ``\openstaxbook{chemistry-atoms-first-2e}{Chemistry: Atoms First}'' by Flowers et al. at OpenStax. 
+
+\smallskip
+Take note that in both of those textbooks, the authors use the Boltzmann constant, $k_B$, rather than the gas constant, $R$. They get entropy in units of \unit{\joule\per\kelvin}. If we want units of \unit{\joule\per\mole\per\kelvin}, we will need to divide by Avogadro's number, $N$. You might recall that $\nicefrac{k_B}{N} = R$.
+\end{reviewnote}
+\begin{equation}
+\Delta S^\circ = R\ln{\frac{W_P}{W_R}}
+\label{eq:molecules:entropyeqn}
+\end{equation}
+where R is the gas constant, $W_R$ is the number of energy-equivalent states in the reactant and $W_P$ is the number of energy-equivalent states in the product. In our case we can say that $W_R$ represents the number of equivalent \textit{gauche} states and $W_P$ represents the number of equivalent \textit{anti} states. So $W_R = 2$ and $W_P = 1$.
+
+Using those values we can calculate that $\Delta S^\circ = \qty{-5.8}{\joule\per\mole\per\kelvin}$. This is lower than the observed value, but it is in the ball park. The real world is more complicated than can be captured in our simple idea of two states vs one. Butane has many vibrating bonds. The \textit{gauche} conformation experiences more steric strain and this constrains some of the bond vibrations compared to the \textit{anti} conformation. We can say that the \textit{gauche} conformation is higher in entropy, but this is counteracted by the fact that its bond vibrations have fewer options, and represent a lower entropy. We can conclude that the true entropy change will be higher than \qty{-5.8}{\joule\per\mole\per\kelvin} and the value of \qty{-1.3}{\joule\per\mole\per\kelvin} is consistent with that.
+
+\subsection{Free Energy in Biochemistry}
+\label{sec:molecules:equil-freeenergyinbiochem}
+
+The standard free energy, $\Delta G^\circ$, is a combination of the enthalpy and entropy of the reaction. The standard value is only true if all concentrations are unity. What is the actual free energy difference between the initial and final state of a reaction in a real cell, where concentrations are never anywhere near \qty{1}{\mole\per\litre}? There is another aspect of chemical energy---concentration.
+
+You will recall the idea of the reaction quotient for a reaction, $Q$. It is the ratio of the products and reactants. When $Q$ has the same value as $K_{eq}$, we are at equilibrium. I like to refer to $Q$ as ``chemical pressure.'' If there is more product than reactant, there is a ``pressure'' pushing the reaction toward product. Pressure%
+\sidenote{Beware! Bad analogy alert!} 
+is energy and that energy component due to the reaction quotient is captured in the equation for nonstandard free energy\ldots
+\begin{equation}
+\Delta G = \Delta G^\circ + RT\ln{\frac{P}{R}}
+\label{eq:molecules:nonstandardg}
+\end{equation}
+\begin{reviewnote}{General Chemistry}
+The concept of the \openstax{chemistry-atoms-first-2e}{13-2-equilibrium-constants}{reaction quotient} and how it can be used to \openstax{chemistry-atoms-first-2e}{13-3-shifting-equilibria-le-chateliers-principle}{interpret whether a system is at equilibrium} or \openstax{chemistry-atoms-first-2e}{13-4-equilibrium-calculations}{calculate the nonstandard free energy} of a reaction is discussed in \openstax{chemistry-atoms-first-2e}{13-introduction}{chapter 13} of ``\openstaxbook{chemistry-atoms-first-2e}{Chemistry: Atoms First}'' by Flowers et al. at OpenStax.
+\end{reviewnote}
+\cref{eq:molecules:nonstandardg} can be used to explain how reactions are reversible. The thermodynamic parameters for almost all of the biochemical reactions that you will see in this course are already known. %We can look up the standard free energy difference for just about anything. 
+If we know the concentrations of the reactants and products, then we can calculate the actual free energy difference at that moment in the cell. If the $\Delta G$ is negative, then the reaction is proceeding toward products; if the $\Delta G$ is positive, then the reaction is proceeding in the reverse (as written) and the concentration of reactants will be increasing. 
+
+\cref{eq:molecules:nonstandardg} will be used extensively as we interpret the reactions of metabolism and the driving forces that push them forward, or the lack thereof that permits them to be easily reversed. This is a central idea for understanding cellular chemistry and how it is driven by energy metabolism and regulated by several different systems. Thermodynamics will be back. We'll review it again before we apply it.
+
+
+
+\section{Reaction Mechanisms and Kinetics}
+\label{sec:molecules:mech}
+
+Chemical reactions usually involve structural change in a molecule. As new bonds are made and others are broken, the energy of the system changes. Molecules are most stable when the octet rule is obeyed and all atoms are at their preferred bond distances from each other. The process of making and breaking bonds requires energy to stretch a bond to the breaking point or to push the electrons of a nucleophile into a happy octet to start the formation of a new bond. While bonds are breaking and forming, we will be at much higher energies than the initial or final states. 
+
+\subsection{The Transition State}
+\label{sec:molecules:mech-ts}
+
+\begin{reviewnote}{Organic Chemistry}
+The subject of \openstax{organic-chemistry}{6-9-describing-a-reaction-energy-diagrams-and-transition-states}{transition states and reaction coordinates} is presented in
+ \openstax{organic-chemistry}{6-why-this-chapter}{chapter~6} of 
+ ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax.
+\end{reviewnote}
+
+
+
+Somewhere between the start and finish of a change will be the highest energy point. Before this point, the system would relax back to starting material; after this point it will fall forward to product; at this exact point, we don't know which way it will go. This is the \term{transition state}.
+
+Let us return to the concerted addition of an alcohol to an aldehyde that was presented in \cref{sec:molecules:fungroups-reactmech} and \vref{fig:molecules:nucadditioncarbonylmech02}. I will present that reaction again using a reaction coordinate diagram in \vref{fig:molecules:reaction-coord-concerted}. The initial state and the final state are low in energy. The transition state is high in energy and has many partially formed and broken bonds. Observe that all the dotted lines in the transition state structure correspond to the curved arrows of the reaction mechanism. ``Arrow pushing'' in organic chemistry is just a way of showing what bonds are breaking or forming as the change occurs (and exactly where the electrons are coming from and going to).
+
+\begin{figure}[htbp]
+ % \centering
+   \caption[Reaction Coordinate for a Concerted Reaction][0em]{\textsc{Reaction coordinate for a concerted reaction}. \\ $\longleftarrow$\\ This addition reaction occurs in a single step. The diagram is based on the reaction scheme presented in \cref{fig:molecules:nucadditioncarbonylmech02}, which imagines an enzyme catalyzing the addition. %The placement of an acidic and a basic group enables the reaction to occur in a single concerted step without any high-energy charged intermediates.  
+Observe that the structures of the initial and final states as well as the transition state are different. They are each located in distinct regions of the reaction coordinate.  \\ \smallskip  We will soon be discussing enzyme catalysis and will learn that enzymes are generally observed to interact most strongly with the transition state of a reaction. We can design inhibitors to interfere with enzyme activity by matching them to the structure of the transition state rather than the starting material. \figcredit{Image created in ChemDoodle and edited in Affinity Publisher.}}
+\hspace{-6mm}
+\includegraphics[scale=0.7]{molecules/FA-coordinatediagramCK.pdf}
+%\includegraphics[width=300pt, height=270pt]{box.png}
+  \label{fig:molecules:reaction-coord-concerted}
+\end{figure}
+
+
+
+
+\subsection{Reaction Rates}
+\label{sec:molecules:mech-rates}
+
+\begin{reviewnote}{General Chemistry}
+The subjects of \openstax{chemistry-atoms-first-2e}{17-3-rate-laws}{rate laws} and the \openstax{chemistry-atoms-first-2e}{17-5-collision-theory}{Arrhenius equation} are presented in
+   \openstax{chemistry-atoms-first-2e}{17-introduction}{chapter~17} of 
+  ``\openstaxbook{chemistry-atoms-first-2e}{Chemistry: Atoms First}'' by Flowers et al. at OpenStax.
+\end{reviewnote}
+%%%XX%%%
+
+The standard free energy difference between initial and final state will define the equilibrium constant for this reaction. However, just because a reaction wants to move forward to reach equilibrium does not mean that it will get there in your lifetime. The rate of the change is defined by the energy required to reach the transition state. This is the free energy of activation, $\Delta G^\ddagger$. The rate constant of the reaction is related to $\Delta G^\ddagger$ by the Eyring equation as shown in \cref{eq:molecules:eyringeq}.
+\begin{equation}
+k = \frac{k_B T}{h}e^{-\frac{\Delta G^\ddagger}{RT}}
+\label{eq:molecules:eyringeq}
+\end{equation}
+where $k_B$ is the Boltzmann constant, $h$ is the Planck constant, $T$ is the absolute temperature and $k$ is the rate constant for the reaction. This might be the first time that you have seen the Erying equation. You were probably taught collision theory and how energy affects reaction rates using the Arrhenius equation shown in \cref{eq:molecules:eyringeq}.
+\begin{equation}
+k = Ae^{-\frac{E_a}{RT}}
+\label{eq:molecules:arrheniuseq}
+\end{equation}
+where $A$ is the ill-defined ``pre-exponential factor'' and $E_a$ is the activation energy for the reaction.
+
+You will note that both equations have the same exponential relationship to the energy barrier for the reaction. The Erying equation applies only to discrete single steps in a reaction. Because $\Delta G^\ddagger$ can be broken down to its constituent $\Delta H^\ddagger$ and $T \Delta S^\ddagger$, we can use it to evaluate the enthalpy and entropy changes in the transition state. The Arrhenius equation is suitable for any reaction, even multi-step ones, over a narrow range of temperature. The pre-exponential factor, $A$, is largely influenced by the entropy changes and the activation energy, $E_a$, contains both elements of enthalpy and entropy.
+
+In both cases, the energy that it takes to reach the transition state will govern the rate of reaction. A catalyst, like an enzyme, reduces the energy difference between the reactants and the transition state. To do this, a catalyst must stabilize the transition state more than the ground state. Enzymes are usually designed to stabilize the transition state of a reaction more than the reactants or products. Understanding the nature of the transition state for a reaction will help you to understand how an enzyme works.
+
+\subsection{More than One Transition State?}
+\label{sec:molecules:mech-whichts}
+
+Most reactions in biochemistry are multi-step mechanisms. For example, the S\textsubscript{N}1 mechanism is by far the most common path for substitution reactions in enzyme-catalyzed reactions. In \vref{fig:molecules:reactions-sn1}, I presented an S\textsubscript{N}1 reaction for the substitution of a bromide by an alcohol group. The reaction coordinate for a similar two-step reaction is now presented in \vref{fig:molecules:reactions-sn1-coord}
+
+\begin{figure}[htbp]
+%  \centering
+   \caption[Reaction Coordinate for a Two-Step Reaction][0em]{\textsc{Reaction coordinate for a two-step reaction}. \\ $\longleftarrow$\\ This is an example of an S\textsubscript{N}1-like mechanism. The departure of the leaving group to form a high-energy intermediate is the first step. We see a similar mechanism in enzymes that cut sugar polymers, like starch or cellulose. There are a large variety of these enzymes and they all have subtle differences to their mechanisms. But, thanks to the Hammond postulate, we can propose that the transition state resembles the cationic intermediate. \\ \smallskip  Later in this course, when we are examining a few examples of enzyme mechanism in more detail, we will return to this topic. \figcredit{Image created in ChemDoodle and edited in Affinity Publisher.}}
+\hspace{-8mm}
+\includegraphics[scale=0.7]{molecules/FB-coordinatediagram.pdf}
+%\includegraphics[width=300pt, height=270pt]{box.png}
+  \label{fig:molecules:reactions-sn1-coord}
+\end{figure}
+
+There are two transition states in the diagram, but which is the most important? the answer is that the highest energy point in the diagram controls the rate of the reaction. The transition state that represents this point is the TS for the \term{rate-determining step}. In the case of S\textsubscript{N}1 substitution involving a stabilized carbocation intermediate, the formation of the carbocation is the rate-determining step. The subsequent addition of a nucleophile is generally very rapid.
+
+\begin{reviewnote}{Organic Chemistry}
+A discussion of the \openstax{organic-chemistry}{7-10-the-hammond-postulate}{Hammond postulate} is presented in
+ \openstax{organic-chemistry}{7-why-this-chapter}{chapter~7} of 
+ ``\openstaxbook{organic-chemistry}{Organic Chemistry}'' by McMurry at OpenStax. An \openstax{organic-chemistry}{11-5-characteristics-of-the-sn1-reaction}{interpretation of the S\textsubscript{N}1 mechanism} using the Hammond Postulate is presented in \openstax{organic-chemistry}{11-why-this-chapter}{chapter~11}
+\end{reviewnote}
+
+
+In this case, we have a fairly good idea of what the TS looks like. It will closely resemble the carbocation intermediate. High-energy intermediates are similar in energy to the transition state. The structure of the transition state will therefore will be more closely related to the intermediate compared to the products (or reactants) that are greatly different in energy. Recall Hammond's postulate and how it predicts that the transition state leading to and from the carbocation intermediate is very similar to the two nearby transition states. This means that anything that lowers the energy of the intermediate will lower the energy of the transition states by a similar amount.
+
+Enzymes in biochemistry usually are designed to provide the greatest effect on the energy of high-energy intermediates or their related transition states. Lowering the energy of the intermediate and the transition states on either side will accelerate the reaction.
+
+\section{A Final Word} 
+\label{sec:molecules:lastword}
+
+This chapter was a review of a few selected topics from your previous chemistry and biology (and physics) courses. In the end, the key idea is that structure results in function. A \ce{CH3} group adjacent to a carbonyl group is very different compared to the same next to an alcohol group. Placing acidic and basic groups in exactly the right location relative to a molecule can enable a reaction to happen much more easily compared to the when we rely only on random collisions. When we are thinking about this exact positioning, we are thinking about structure.
+
+Recalling your training in organic chemistry will allow you to interpret the structure and the reactivity of the molecules of biochemistry. Next, we will explore another subject that you already know; the chemistry of water. Water is the most important biomolecule and biochemistry is the most important subject that you will encounter in university. So try to contain your enthusiasm and consider the resources and notes below before you jump ahead into the water.
+
+
+%\clearpage
+
+
+\section{Resources}\label{sec:molecules:res}
+
+Here, I will present resources to help you explore the topics in a chapter, should you be inspired to learn more.
+
+\subsection{Bibliography}\label{sec:molecules:res-bib}
+
+In the bibliography for each chapter, I will repeat any literature references that were used. This will help to quickly find any reading resources you have been inspired to investigate further. I will also present suggested readings for exploring the ideas that were presented in this chapter. I will organize this section by topic.
+
+\paragraph{Elements of Life and the Periodic Table} Below are references that were used in this chapter for data about the elements on Earth.
+
+\bibtopic{elements}
+
+\paragraph{Datasets} Below are sources of data that I used for elemental abundance in the Earth, in living things, and electronegativity values.
+
+\bibtopic{datasets}
+
+\paragraph {Limiting Nutrients} Nitrogen and Phosphorous are limiting nutrients for plant growth. They are the chief limits to biomass in the ocean. 
+
+\bibtopic{nutrients}
+
+\paragraph {Simple Molecules} Simple molecules and their chemistry are the setting for complex life.
+
+\bibtopic{simple-molecules}
+
+\paragraph {Hybrid Atomic Orbitals} are not uncontroversial. The first contribution below argues that HAO theory should no longer be used; the second celebrates how useful HAO theory is, even when compared to modern quantum computational methods.
+The key is to not take HAO theory too seriously. It is just a tool to help understand observations---it is not a real theory that can predict structure. It is the quantum equivalent of a naughty rhyme that helps you remember the names of the amino acids. 
+
+\bibtopic{hao}
+
+\paragraph {Linus Pauling} was the greatest chemist ever---at least he was the coolest. He was a physical chemist and wrote the book on chemical structure in the 1930's. Biochemists didn't read his book, otherwise the field would have understood protein structure much earlier than it did. Pauling himself became interested in biochemistry in the 1940s as part of his studies into the molecular causes of sickle cell anemia. Once he entered the room, he educated biochemists on the chemistry of biochemistry and changed the field. Below are some short career biographies of Pauling that highlight his biochemical contributions.
+
+\bibtopic{pauling}
+
+\paragraph{Thomas C. Bruice} was a giant in the field of bio-organic chemistry (he named it himself). I had the privilege of working in his lab for five years from 1995 to 2000. Buy me a beer and I'll tell you some stories that must never be written down. His later work on enzyme catalysis was mentioned in this chapter. Read more about his life and his arguments for the near-attack-conformation in enzyme catalysis in the publications below.
+
+\bibtopic{bruice}
+
+The concept of the near-attack-conformation has gained traction and is being used in current research.
+
+\bibtopic{nac}
+
+\paragraph{Computational Chemistry} was used to visualize the rotational energy profiles of butane and butadiene. Below are some relevant references.
+
+\bibtopic{computational}
+
+\begin{itemize}
+	\item[] More information about the \textit{Psi4} package can be found at \url{https://psicode.org}	
+\end{itemize}
+
+\paragraph{Hückel Molecular Orbital Theory} was briefly described and the HULIS app was used to investigate the excess stabilization energy imparted by conjugation of $\pi$ systems. The authors of the HULIS app used the math that underpins that tool to calculate the relative contributions of resonance contributors to the overall electronic structure of a conjugated $\pi$ system.
+
+\bibtopic{huckel-hlci}
+
+The app was published by the authors of the above paper and is available via the link below.
+
+\bibtopic{huckel-hulis}
+
+While reading about the HULIS app, I came across a more recent project based in \textit{Python}.  It is hosted on an AI platform and already seems to be abandoned. I plan to look into it and see what I can learn. It's referenced here mostly for my own information, but you might find it interesting also.
+
+\bibtopic{huckel-python}
+
+\paragraph{Organic Chemistry Reactions} are in your head. All of the organic chemistry presented in this chapter was explored in your previous courses. Below are some references for reactions mentioned in this chapter, in case you want to read about the exact conditions and methods. Consider these examples when we discuss similar reactions in biochemical pathways.
+
+\begin{itemize}
+ 	\item[] \textsc{Method for synthesis of acyl chlorides}. Thionyl chloride is the organic chemistry version of ATP. It is a high-energy molecule used to activate carboxylic acids for acyl substitution reactions.\smallskip\\ \citefull{Yazzie2024}
+	
+    \item[] \textsc{Carbon-carbon bond-forming reactions} are important in organic chemistry and biosynthesis. The aldol reaction is seen in glycolysis/gluco\-neo\-gen\-esis; the benzoin reaction is similar to reactions that use thiamine in biochemistry.\smallskip\\  \citefull{Han2026}
+    \item[] \textsc{Catalysis using enamines} is demonstrated in the enzyme-catalyzed aldol reaction observed in glycolysis/gluco\-neo\-gen\-esis.\smallskip\\  \citefull{Puigcerver2024}
+    \item[] \textsc{More carbon-carbon bond-forming reactions} are in your wheelhouse. You might recall the Claisen reaction for synthesis. It is used in fatty acid biosynthesis.\smallskip\\  \citefull{Duff2012}
+\end{itemize}
+
+\bibothers
+
+%Triplet/singlet O2
+% https://galileo-unbound.blog/2025/10/08/a-story-of-singlets-and-triplets-relativistic-biology/
+
+\end{refsection}

@@ -1,0 +1,21 @@
+# latexmk configuration for "Biochemistry: How & Why"
+#   Build:  latexmk            (from the textbook/ folder)
+#   Clean:  latexmk -c         (keep PDF)   /   latexmk -C (remove PDF too)
+# latexmk runs pdflatex, biber and makeindex as many times as needed.
+
+@default_files = ('main.tex');
+$pdf_mode      = 1;                      # pdflatex
+$pdflatex      = 'pdflatex -interaction=nonstopmode -file-line-error -synctex=1 %O %S';
+$bibtex_use    = 2;                      # run biber when needed; delete .bbl on clean
+
+# biber: uses the TeX Live biber (works in TeX Live 2026). To use another
+# binary, set BIBER, e.g.  export BIBER=$HOME/bin/biber
+#
+# Before each biber run, tools/checkbib.py checks the .bib files. A syntax error
+# (e.g. a missing "}") stops the build here with the file and line, instead of
+# biber failing and every citation in the book becoming undefined. Warnings are
+# printed but do not stop the build. To skip the check once:  BHW_NOCHECK=1 latexmk
+my $checkbib = $ENV{BHW_NOCHECK} ? '' : 'python3 tools/checkbib.py && ';
+$biber = $checkbib . ($ENV{BIBER} // 'biber') . ' %O %S';
+
+$clean_ext = 'bbl bcf run.xml synctex.gz ind ilg idx lof lot toc out';

@@ -1,0 +1,36 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: 32cf5587-bdb1-44b5-8f76-1ad4309b6497
+  title: "Biochemistry: How & Why"
+  short_title: How & Why
+  description: An open textbook of biochemistry seen through the lens of organic chemistry.
+  # The LaTeX edition is licensed CC BY-NC-ND 4.0 (front/00Frontmatter.tex).
+  license: CC-BY-NC-ND-4.0
+  authors:
+    - name: Barry Linkletter
+      affiliations:
+        - Department of Chemistry, University of Prince Edward Island
+  exclude:
+    - _build
+    - CLAUDE.md
+    - README.md
+    - .DS_Store
+    - '**.ipynb_checkpoints'
+  toc:
+    - file: index.md
+    - file: chapters/01-introduction/introduction.md
+    - file: chapters/02-foundations/foundations.md
+    - title: Molecules
+      children:
+        - file: chapters/03-atoms-to-molecules/atoms-to-molecules.md
+        - file: chapters/04-water/water.md
+    - title: Appendices
+      children:
+        - file: appendix/tools/tools.md
+site:
+  template: book-theme
+  options:
+    style: ./custom.css
+    folders: true
+    logo_text: "Biochemistry: How & Why"

@@ -1,0 +1,55 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%  Biochemistry: How & Why
+%  Build with:  latexmk          (see README.md)
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\PassOptionsToPackage{full}{textcomp}
+% nobib: tufte-book must not load natbib/bibentry (biblatex is used instead)
+\documentclass[oneside,sfsidenotes,nobib]{tufte-book}
+%\geometry{showframe} % show the page frame when debugging layout
+
+\input{preamble/fonts}
+\input{preamble/packages}
+\input{preamble/bibliography}  % biblatex + citation commands
+\input{preamble/links}         % hyperref setup, varioref, cleveref, link macros (load last-ish)
+\input{preamble/macros}
+\input{preamble/index}
+
+\setcounter{secnumdepth}{2}
+
+% ---- Book metadata -----------------------------------------------------
+\title[Biochemistry: How \& Why]{Biochemistry:\\How \& Why}  % [plain title for running heads and PDF metadata]
+\author[Barry Linkletter]{Barry Linkletter}
+\publisher{Department of Chemistry\\\noindent University of Prince Edward Island}
+
+% While writing, rebuild only the chapter(s) you are working on. Page
+% numbers and references into other chapters keep their last full-build values.
+%%%
+%\includeonly{chapters/molecules}
+%%%
+
+\begin{document}
+
+\frontmatter
+\input{front/frontmatter}
+
+\justify
+\mainmatter
+
+\include{chapters/introduction}
+\include{chapters/foundations}
+
+\part{Molecules}
+\include{chapters/molecules}
+\include{chapters/water}
+
+\appendix
+% tufte-book bypasses cleveref's \appendix hook; name appendix numbers explicitly
+\crefalias{chapter}{appendix}\crefalias{section}{subappendix}\crefalias{subsection}{subsubappendix}
+\part{Appendices}
+\include{appendix/tools/tools}
+
+\backmatter
+\input{back/bibliography}  % book-wide alphabetical list; delete this line to drop it
+\printindex
+
+\end{document}

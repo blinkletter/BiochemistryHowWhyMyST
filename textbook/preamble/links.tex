@@ -1,0 +1,67 @@
+% ---- Links and cross-references ----------------------------------------
+% tufte-book loads hyperref; set its options here.
+\hypersetup{
+    pdftitle={Biochemistry: How and Why},
+    pdfauthor={Barry Linkletter},
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,
+    urlcolor=blue,
+    pdfborder={0 0 0},
+    frenchlinks=false,
+    pdfpagemode=FullScreen,
+}
+\urlstyle{same}
+% Tighter kerning around / and _ in URLs
+% (after http://anti.teamidiot.de/nei/2009/09/latex_url_slash_spacingkerning/)
+\makeatletter
+\let\UrlSpecialsOld\UrlSpecials
+\def\UrlSpecials{\UrlSpecialsOld\do\/{\Url@slash}\do\_{\Url@underscore}}%
+\def\Url@slash{\@ifnextchar/{\kern-.03em\mathchar47\kern-.15em}%
+    {\kern-.0em\mathchar47\kern-.08em\penalty\UrlBigBreakPenalty}}
+\def\Url@underscore{\nfss@text{\leavevmode \kern.06em\vbox{\hrule\@width.3em}}}
+\makeatother
+
+% varioref: "on the next page"; cleveref: writes the type name for you.
+%   \cref{fig:water:hbonds}          -> Figure 4.2
+%   \cref{fig:a,fig:b}               -> Figures 4.2 and 4.3
+%   \vref{fig:water:hbonds}          -> Figure 4.2 on the next page
+%   \cref{sec:molecules:bonds}       -> Section 3.4   (Appendix A.2 in the appendix)
+% Label scheme:  <type>:<chapter>:<name>
+%   type = ch | sec (also subsections) | fig | tab | eq | sn (a sidenote)
+% Inside a \sidenote use \sidelabel{sn:...} instead of \label: tufte sidenotes do
+% not tell cleveref their type or number, so \label there would give "Section 1.2".
+\usepackage[nospace]{varioref}
+\renewcommand\reftextfaceafter{on the following page}
+\renewcommand\reftextafter{on the next page}
+\renewcommand\reftextfacebefore{on the previous page}
+\renewcommand\reftextbefore{on the previous page}
+\usepackage[capitalise,noabbrev,nameinlink]{cleveref}
+\crefname{footnote}{note}{notes}          % tufte sidenotes are footnotes
+\Crefname{footnote}{Note}{Notes}
+\makeatletter
+\newcommand*{\sidelabel}[1]{\begingroup
+  \protected@edef\@currentlabel{\thefootnote}%
+  \def\@currentcounter{footnote}% TeX Live 2025+ rebuilds cleveref's data from this
+  \protected@edef\cref@currentlabel{[footnote][\arabic{footnote}][]\thefootnote}%
+  \label{#1}\endgroup}
+\makeatother
+\crefname{appendix}{Appendix}{Appendices}
+
+% ---- Link macros for frequently linked sites ---------------------------
+% \openstax{organic-chemistry}{7-10-the-hammond-postulate}{Hammond postulate}
+%   -> a link to that page of an OpenStax book
+% \openstaxbook{organic-chemistry}{Organic Chemistry}
+%   -> a link to the book's landing page
+% Book slugs used: chemistry-atoms-first-2e, organic-chemistry, biology-2e,
+% college-physics-2e (the books themselves are in bib/foundations.bib).
+\newcommand*{\openstaxurl}{https://openstax.org}
+\newcommand{\openstax}[3]{\href{\openstaxurl/books/#1/pages/#2}{#3}}
+\newcommand{\openstaxbook}[2]{\href{\openstaxurl/details/books/#1}{#2}}
+% \imageswebbook            -> "Images Web Book", linked to its home page
+% \imageswebbook[path]      -> linked to that page of it, e.g. [intro/trypsin.html]
+\newcommand*{\imageswebbookurl}{https://blinkletter.github.io/BiochemistryHowWhyImages/}
+\NewDocumentCommand{\imageswebbook}{o}{%
+  \IfNoValueTF{#1}
+    {\href{\imageswebbookurl}{Images Web Book}}
+    {\href{\imageswebbookurl#1}{Images Web Book}}\xspace}

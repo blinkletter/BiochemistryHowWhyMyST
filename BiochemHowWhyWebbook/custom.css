@@ -1,0 +1,20 @@
+/* Palatino for body text, matching the Images Web Book. The theme applies
+   Tailwind's font-sans class to some containers, so override that too. */
+body,
+.font-sans,
+article {
+  font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+}
+
+/* Equations in margin notes: the margin column is narrower on the web than in
+   the printed Tufte layout, so set them a little smaller to fit. */
+.myst-aside .katex-display {
+  font-size: 0.78em;
+}
+
+/* The figures are drawn for white paper (black lines, transparent backgrounds).
+   Keep them on white in dark mode so they stay readable. */
+html.dark figure img,
+html.dark .myst-aside img {
+  background: #fff;
+}

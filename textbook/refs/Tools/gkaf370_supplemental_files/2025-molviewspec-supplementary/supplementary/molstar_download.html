@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <script src="https://cdn.jsdelivr.net/npm/molstar@latest/build/viewer/molstar.js"></script>
+        <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/molstar@latest/build/viewer/molstar.css" />
+    </head>
+    <body>
+        <div id="viewer1"></div>
+        <script>
+            var mvsData = "{\"kind\":\"single\",\"root\":{\"kind\":\"root\",\"children\":[{\"kind\":\"download\",\"params\":{\"url\":\"https://files.wwpdb.org/download/1cbs.cif\"},\"children\":[{\"kind\":\"parse\",\"params\":{\"format\":\"mmcif\"},\"children\":[{\"kind\":\"structure\",\"params\":{\"type\":\"model\"},\"children\":[{\"kind\":\"component\",\"params\":{\"selector\":\"all\"},\"children\":[{\"kind\":\"representation\",\"params\":{\"type\":\"cartoon\"},\"children\":[{\"kind\":\"color\",\"params\":{\"color\":\"blue\"}}]}]}]}]}]}]},\"metadata\":{\"timestamp\":\"2026-04-08T23:12:19.311674+00:00\",\"version\":\"1.8\"}}";
+            molstar.Viewer
+                .create('viewer1', { 
+                    layoutIsExpanded: false,
+                    layoutShowControls: false,
+                    viewportShowToggleFullscreen: false,
+                    viewportShowExpand: false
+                })
+                .then(viewer => viewer.loadMvsData(mvsData, 'mvsj'));
+        </script>
+    </body>
+</html>

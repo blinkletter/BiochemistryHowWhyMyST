@@ -1,0 +1,47 @@
+% ---- Text macros -------------------------------------------------------
+% superscript shorthand
+\DeclareRobustCommand{\tss}[1]{\textsuperscript{#1}}
+% \term{covalent bond}            key term: small caps + index entry
+% \term[bond!covalent]{covalent bonds}  ... with an explicit index entry
+\NewDocumentCommand{\term}{o m}{%
+  \textsc{#2}\IfNoValueTF{#1}{\index{#2}}{\index{#1}}}
+% Hanging parentheses / asterisk that take no width (tables)
+\newcommand{\hangp}[1]{\makebox[0pt][r]{(}#1\makebox[0pt][l]{)}}
+\newcommand{\hangstar}{\makebox[0pt][l]{*}}
+% Month name and year, e.g. "January 2008"
+\newcommand{\monthyear}{%
+  \ifcase\month\or January\or February\or March\or April\or May\or June\or
+  July\or August\or September\or October\or November\or
+  December\fi\space\number\year}
+% Epigraph and speaker in sans-serif capitals
+\newcommand{\openepigraph}[2]{%
+  \begin{fullwidth}
+  \sffamily\large
+  \begin{doublespace}
+  \noindent\allcaps{#1}\\% epigraph
+  \noindent\allcaps{#2}% author
+  \end{doublespace}
+  \end{fullwidth}}
+% Blank page
+\newcommand{\blankpage}{\newpage\hbox{}\thispagestyle{empty}\newpage}
+
+% ---- Margin boxes -------------------------------------------------------
+% A titled note in the margin. Change the look of every box here.
+%   \begin{asidenote}{LLM confession} ... \end{asidenote}
+%   \begin{reviewnote}{Organic Chemistry} ... \end{reviewnote}   -> "Organic Chemistry Review"
+%   \begin{activitynote} ... \end{activitynote}                  -> "Activity Opportunity"
+% Placement is automatic (marginfix): do not add offsets; if a box must sit lower,
+% move it later in the source.
+\newcommand*{\noteheading}[1]{\textsc{#1}\par\smallskip}
+\NewDocumentEnvironment{asidenote}{m +b}
+  {\marginnote{\raggedright\noteheading{#1}#2\par}}{}
+\NewDocumentEnvironment{reviewnote}{m +b}
+  {\begin{asidenote}{#1 Review}#2\end{asidenote}}{}
+\NewDocumentEnvironment{activitynote}{+b}
+  {\begin{asidenote}{Activity Opportunity}#1\end{asidenote}}{}
+
+% ---- Figure credits ----------------------------------------------------
+% \figcredit{Image made using ChemDoodle.}  -- small print under a figure,
+% caption or margin image (source, tools, licence).
+\NewDocumentCommand{\figcredit}{+m}
+  {\par\medskip{\raggedright\tiny\noindent #1\par}}

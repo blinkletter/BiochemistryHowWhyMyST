@@ -1,0 +1,166 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%  Bibliography setup  (biblatex + biber, ACS style from biblatex-chem)
+%
+%  Data:  one BibTeX database per chapter/appendix in bib/.
+%         Each chapter wraps itself in
+%             \begin{refsection}[bib/<chapter>.bib]  ...  \end{refsection}
+%         so it sees (and numbers) only its own references.
+%
+%  Commands for authors
+%    \sidecite{key}          full reference in a sidenote (Tufte style);
+%                            the sidenote number becomes the entry's label
+%                            in the chapter bibliography.
+%    \citefull{key}          full reference typeset in place (inside a
+%                            sidenote/marginnote with other text, or in a list).
+%    \snlabel{key}           mark the *current* sidenote as the one that
+%                            cites key (use with \citefull in a composite sidenote).
+%                            (Uses \sidelabel from preamble/links.tex.)
+%    \citesn{key1,key2}      superscript, linked number(s) of the sidenote(s)
+%                            that cited the key(s) -- "see note 3".
+%    \snref{key}             \vref-style reference to that sidenote
+%                            ("6 on the previous page").
+%    \bibtopic{keyword}      print every entry of this chapter whose
+%                            keywords field contains keyword.
+%    \bibothers              after the last \bibtopic: list the chapter's
+%                            entries that no \bibtopic printed (safety net).
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage{csquotes}
+\usepackage[
+  backend=biber,
+  style=chem-acs,
+  articletitle=true,   % ACS omits article titles by default; this book shows them
+  chaptertitle=true,
+  doi=true,
+  url=true,
+  isbn=true,
+  eprint=false,
+  sorting=none,        % order = order in the .bib file (see \nocite{*} below)
+  maxnames=5,          % lists longer than 5 authors become "A; B; C; et al."
+  minnames=3,
+  giveninits=true,
+  backref=true,        % "Cited on page …" with live links back to the text
+  backrefstyle=three,
+  hyperref=true,
+  autolang=other,      % honour langid (e.g. French titles)
+]{biblatex}
+
+% ---- Look: match the hand-formatted references used so far ------------
+\BiblatexSplitbibDefernumbersWarningOff % topical lists use sidenote labels, not numbers
+\uspunctuation                           % period inside closing quotes: “Title.”
+\DefineBibliographyStrings{english}{%
+  backrefpage  = {cited on page},
+  backrefpages = {cited on pages},
+}
+% Titles in quotation marks, as in the original text.
+\DeclareFieldFormat*{title}{\mkbibquote{#1\isdot}}
+\DeclareFieldFormat[book]{title}{\mkbibquote{#1\isdot}}
+\DeclareFieldFormat*{booktitle}{\mkbibquote{#1\isdot}}
+% Let long DOIs/URLs break anywhere in the narrow margin column
+\setcounter{biburlnumpenalty}{9000}
+\setcounter{biburlucpenalty}{9000}
+\setcounter{biburllcpenalty}{9000}
+% DOIs as clickable https://doi.org/ links rather than "DOI: …"
+\DeclareFieldFormat{doi}{\url{https://doi.org/#1}}
+% The access note ("Open access", …) is a separate sentence closing the entry.
+\DeclareFieldFormat{addendum}{#1}
+\renewbibmacro*{addendum+pubstate}{%
+  \setunit{\adddot\space}\newblock
+  \printfield{addendum}%
+  \newunit\newblock
+  \printfield{pubstate}}
+% Author's commentary on an entry (only shown in the chapter bibliography).
+\DeclareFieldFormat{annotation}{#1}
+\renewbibmacro*{finentry}{%
+  \finentry
+  \ifbibliography
+    {\iffieldundef{annotation}{}{\space\printfield{annotation}}}%
+    {}}
+
+% ---- Sidenote bookkeeping ----------------------------------------------
+\makeatletter
+% label name for "the sidenote that cites <key> in this refsection"
+\newcommand*{\bhw@snname}[1]{sn:\the\c@refsection:#1}
+% place a \label for the current entry, only the first time it is cited
+\newcommand*{\bhw@snlabel}{%
+  \ifcsundef{bhw@sn@\the\c@refsection @\thefield{entrykey}}
+    {\csgdef{bhw@sn@\the\c@refsection @\thefield{entrykey}}{}%
+     \edef\bhw@tmp{\noexpand\sidelabel{\bhw@snname{\thefield{entrykey}}}}%
+     \bhw@tmp}
+    {}}
+\newcommand*{\bhw@snrefcmd}[1]{%
+  \edef\bhw@tmp{\noexpand#1{\bhw@snname{\thefield{entrykey}}}}\bhw@tmp}
+
+\DeclareCiteCommand{\snlabel}{}{\bhw@snlabel}{}{}
+\DeclareCiteCommand{\citesn}[\mkbibsuperscript]{}{\bhw@snrefcmd\ref}{\supercitedelim}{}
+\DeclareCiteCommand{\snref}{}{\bhw@snrefcmd\vref}{\multicitedelim}{}
+\newcommand*{\citefull}{\fullcite}
+
+\NewDocumentCommand{\sidecite}{O{0pt} m}{%
+  \sidenote[][#1]{\citefull{#2}\snlabel{#2}}}
+
+% ---- Chapter bibliography: topical lists labelled by sidenote number -----
+\newcommand*{\bhw@biblabel}{%
+  \ifcsdef{r@\bhw@snname{\thefield{entrykey}}}
+    {\bhw@snrefcmd\ref}
+    {}}
+\defbibenvironment{topical}
+  {\list{\bhw@biblabel}{%
+     \setlength{\leftmargin}{2.5em}%
+     \setlength{\labelwidth}{2em}%
+     \setlength{\labelsep}{0.5em}%
+     \setlength{\itemindent}{0pt}%
+     \setlength{\itemsep}{0.4\baselineskip}%
+     \setlength{\parsep}{0pt}}%
+   \raggedright}
+  {\endlist}
+  {\item}
+% \bibtopic also records its keyword, so \bibothers knows what was listed.
+\newcommand*{\bibtopic}[1]{%
+  \listcsgadd{bhw@topics@\the\c@refsection}{#1}%
+  \printbibliography[heading=none, env=topical, keyword={#1}]}
+
+% ---- Safety net: entries that no \bibtopic printed ----------------------
+% \bibothers (after the chapter's last \bibtopic) lists every entry of the
+% chapter that none of its \bibtopic groups printed, under "Other references".
+% Prints nothing when there are none. Entries with the keyword `unlisted` are
+% left out on purpose (kept for later, or printed inline with \citefull).
+% A chapter that never calls \bibothers gets the list at its end.
+\newtoggle{bhw@listed}
+\newcounter{bhw@others}
+\newcommand*{\bhw@testkw}[1]{\ifkeyword{#1}{\toggletrue{bhw@listed}\listbreak}{}}
+\defbibcheck{bhw@unlisted}{%
+  \togglefalse{bhw@listed}%
+  \ifkeyword{unlisted}{\toggletrue{bhw@listed}}{}%
+  \forlistcsloop{\bhw@testkw}{bhw@topics@\the\c@refsection}%
+  \iftoggle{bhw@listed}{\skipentry}{\stepcounter{bhw@others}}}
+\defbibheading{bhw@others}[Other references]{\paragraph{#1}}
+\newcommand*{\bibothers}{%
+  \csgdef{bhw@others@\the\c@refsection}{}%
+  % dry run in a discarded box to count the entries, so that an empty list
+  % (the normal case) prints neither a heading nor a warning
+  \setcounter{bhw@others}{0}%
+  \begingroup
+  \let\blx@warn@bibempty\relax
+  \setbox\z@\vbox{\printbibliography[heading=none, env=topical, check=bhw@unlisted]}%
+  \endgroup
+  \ifnum\value{bhw@others}>\z@
+    \printbibliography[heading=bhw@others, env=topical, check=bhw@unlisted]%
+  \fi}
+\newcommand*{\nobibothers}{\csgdef{bhw@others@\the\c@refsection}{}}% for back/bibliography.tex
+\AddToHook{env/refsection/end}{%
+  \ifcsdef{bhw@others@\the\c@refsection}{}{\bibothers}}
+
+% ---- Book-wide bibliography (back/bibliography.tex): no labels, hanging indent
+% (annotations stay in the chapter bibliographies: they may refer to sidenotes)
+\defbibenvironment{bookwide}
+  {\renewbibmacro*{finentry}{\finentry}%
+   \list{}{%
+     \setlength{\leftmargin}{1.5em}%
+     \setlength{\itemindent}{-\leftmargin}%
+     \setlength{\itemsep}{0.4\baselineskip}%
+     \setlength{\parsep}{0pt}}%
+   \raggedright}
+  {\endlist}
+  {\item}
+\makeatother
