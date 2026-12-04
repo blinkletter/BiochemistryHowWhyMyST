@@ -1,5 +1,6 @@
-# Biochemistry: How & Why — LaTeX textbook (textbook/) and MyST webbook (BiochemHowWhyWebbook/)
-# Each folder has its own .gitignore for its build products.
+# Biochemistry: How & Why — LaTeX textbook (textbook/) and MyST webbooks (BiochemHowWhyWebbook/, webbook-v2/)
+# Each folder has its own .gitignore for its build products; the MyST entries below
+# apply in every folder.
 .DS_Store
 
 # Conversion tools (tools/): node packages and the compiled helper (built from pdf2png.swift)
@@ -8,3 +9,9 @@ tools/pdf2png
 
 # Claude Code: personal settings stay local
 .claude/settings.local.json
+
+# MyST (mystmd): build output and cache, wherever `myst` is run
+# (rebuild with `myst build --html` / `--pdf`)
+_build/
+.myst/
+.ipynb_checkpoints/

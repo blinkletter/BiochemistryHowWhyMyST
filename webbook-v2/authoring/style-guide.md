@@ -244,3 +244,23 @@ A page can be a Jupyter notebook whose code cells make the plots, with the code 
 ## Key terms
 
 Mark key terms in bold (the LaTeX `\term{}`). A glossary and abbreviations can be added later (STRUCTURE.md §9).
+
+## Small text
+
+Inline: {span .bhw-small}`this text is smaller`, written ``{span .bhw-small}`this text is smaller` ``.
+
+A block:
+
+```markdown
+:::{div}
+:class: bhw-small
+A paragraph or more of smaller text.
+:::
+```
+
+:::{div}
+:class: bhw-small
+A paragraph or more of smaller text.
+:::
+
+HTML `<small>` does not work: MyST drops the tag and keeps the text at normal size. The PDF ignores the class and prints the text at normal size.

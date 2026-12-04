@@ -12,12 +12,14 @@ Published by the Department of Chemistry, University of Prince Edward Island
 
 Licensed under the Creative Commons BY-NC-ND licence, version 4.0: <https://creativecommons.org/licenses/by-nc-nd/4.0/>.
 
-TODO: migrate the front matter from textbook/front/frontmatter.tex.
+
 
 ## Contents
-
-- [](#ch-introduction)
-- [](#ch-foundations)
+- **Welcome**
+  - [](#ch-frontmatter)
+- **Getting Started**
+  - [](#ch-introduction)
+  - [](#ch-foundations)
 - **Molecules**
   - [](#ch-molecules)
   - [](#ch-water)
