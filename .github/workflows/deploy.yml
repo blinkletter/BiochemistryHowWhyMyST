@@ -51,6 +51,14 @@ jobs:
         run: npm install -g mystmd@1.15
       - name: Build HTML Assets
         run: myst build --html
+      - name: Add Ketcher
+        # [BHW] Ketcher (chemical structure editor) served from the same site at
+        # /ketcher/ so it can be shown in an iframe. Downloaded at build time
+        # (~116 MB unpacked) rather than committed. Change the version to update.
+        run: |
+          curl -sSL -o ketcher.zip https://github.com/epam/ketcher/releases/download/v3.18.0/ketcher-standalone-3.18.0.zip
+          mkdir -p _build/html/ketcher
+          unzip -q ketcher.zip -d _build/html/ketcher
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
