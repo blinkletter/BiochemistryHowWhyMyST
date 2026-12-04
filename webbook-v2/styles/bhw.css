@@ -1,0 +1,144 @@
+/* =====================================================================
+   Biochemistry: How & Why — webbook styles
+   Web only: none of this reaches the PDF (see STRUCTURE.md §7).
+   ===================================================================== */
+
+/* ---- Body type: Palatino, as in the Images Web Book and webbook v1 ---- */
+body,
+.font-sans,
+article {
+  font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+}
+
+/* ---- No reference list at the bottom of the page ----------------------
+   Citations stay in the text as links: hovering one shows the full entry,
+   clicking follows its DOI/URL. The PDF still gets a bibliography. */
+section.myst-bibliography {
+  display: none;
+}
+
+/* ---- Figures are drawn for white paper: keep them on white in dark mode */
+html.dark figure img {
+  background: #fff;
+}
+
+/* =====================================================================
+   Admonitions
+   Kinds   : {warning} (theme colours), and {admonition} with one of
+             .bhw-funfact (pink), .bhw-deeper (green), .bhw-aside (purple)
+   Flavours: standard; .dropdown (collapsed, built into MyST);
+             .bhw-right (a box in the right half of the text, inside a
+             {div} with class .bhw-wrap so the text can flow around it)
+   ===================================================================== */
+
+.myst-admonition.bhw-funfact { --bhw-accent: #db2777; --bhw-tint: #fdf2f8; --bhw-tint-dark: rgba(219, 39, 119, 0.18); }
+.myst-admonition.bhw-deeper  { --bhw-accent: #16a34a; --bhw-tint: #f0fdf4; --bhw-tint-dark: rgba(22, 163, 74, 0.18); }
+.myst-admonition.bhw-aside   { --bhw-accent: #7c3aed; --bhw-tint: #f5f3ff; --bhw-tint-dark: rgba(124, 58, 237, 0.20); }
+
+.myst-admonition.bhw-funfact,
+.myst-admonition.bhw-deeper,
+.myst-admonition.bhw-aside {
+  border-left-color: var(--bhw-accent) !important;
+}
+
+.myst-admonition.bhw-funfact > .myst-admonition-header,
+.myst-admonition.bhw-deeper > .myst-admonition-header,
+.myst-admonition.bhw-aside > .myst-admonition-header {
+  background-color: var(--bhw-tint) !important;
+}
+
+html.dark .myst-admonition.bhw-funfact > .myst-admonition-header,
+html.dark .myst-admonition.bhw-deeper > .myst-admonition-header,
+html.dark .myst-admonition.bhw-aside > .myst-admonition-header {
+  background-color: var(--bhw-tint-dark) !important;
+}
+
+.myst-admonition.bhw-funfact > .myst-admonition-header > .myst-admonition-header-icon,
+.myst-admonition.bhw-deeper > .myst-admonition-header > .myst-admonition-header-icon,
+.myst-admonition.bhw-aside > .myst-admonition-header > .myst-admonition-header-icon {
+  color: var(--bhw-accent) !important;
+}
+
+/* ---- Right-half flavour ------------------------------------------------
+   The theme lays the article out as a CSS grid, and a grid item cannot
+   float. The {div} with class bhw-wrap is an ordinary block, so a box
+   floated inside it lets the paragraphs that follow wrap around it. */
+.bhw-wrap {
+  display: flow-root; /* contain the float: the next block starts below it */
+}
+
+.bhw-wrap > .myst-admonition.bhw-right,
+.myst-admonition.bhw-right {
+  float: right;
+  width: 48%;
+  margin: 0.25rem 0 0.75rem 1.25rem !important;
+}
+
+.myst-admonition.bhw-right .myst-admonition-header {
+  font-size: 1rem;
+}
+
+.myst-admonition.bhw-right .myst-admonition-body {
+  font-size: 0.92em;
+}
+
+/* A figure can take the right half the same way (:class: bhw-right-figure) */
+.bhw-wrap > figure.bhw-right-figure {
+  float: right;
+  width: 45%;
+  margin: 0.25rem 0 0.75rem 1.25rem;
+}
+
+/* Narrow screens: no room beside the text, so the box goes full width */
+@media (max-width: 767px) {
+  .bhw-wrap > .myst-admonition.bhw-right,
+  .myst-admonition.bhw-right {
+    float: none;
+    width: auto;
+    margin: 1.25rem 0 !important;
+  }
+  .bhw-wrap > figure.bhw-right-figure {
+    float: none;
+    width: auto;
+    margin: 1.25rem 0;
+  }
+}
+
+/* ---- Equations inside a right-hand box: a narrower column, smaller math */
+.myst-admonition.bhw-right .katex-display {
+  font-size: 0.85em;
+}
+
+/* ---- "Open in Colab" link at the top of a notebook page ------------------
+   :::{div} with class bhw-colab around a paragraph whose first link goes to
+   Colab. The link is drawn as a button; the PDF prints an ordinary link. */
+.bhw-colab {
+  margin: 0.5rem 0 1.25rem;
+  font-size: 0.92em;
+  color: var(--myst-text-secondary, #6b7280);
+}
+
+.bhw-colab a:first-child {
+  display: inline-block;
+  margin-right: 0.6rem;
+  padding: 0.15rem 0.7rem 0.15rem 0.6rem;
+  border-radius: 0.3rem;
+  background: #fff7e0;
+  border: 1px solid #f9ab00;
+  color: #3c4043 !important;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+
+.bhw-colab a:first-child::before {
+  content: "▶";
+  margin-right: 0.4rem;
+  color: #e8710a;
+  font-size: 0.8em;
+}
+
+html.dark .bhw-colab a:first-child {
+  background: rgba(249, 171, 0, 0.15);
+  color: #f3f4f6 !important;
+}

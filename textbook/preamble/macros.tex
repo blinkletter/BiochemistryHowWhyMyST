@@ -45,3 +45,22 @@
 % caption or margin image (source, tools, licence).
 \NewDocumentCommand{\figcredit}{+m}
   {\par\medskip{\raggedright\tiny\noindent #1\par}}
+
+% ---- Figure pointer ----------------------------------------------------
+% \figpointer{left|right|up|down}: an arrow on its own line in a caption or
+% margin note, pointing from the text to its figure. Following text starts a
+% new line without indent.
+\makeatletter
+\newcommand*{\bhw@arrow@left}{$\longleftarrow$}
+\newcommand*{\bhw@arrow@right}{$\longrightarrow$}
+\newcommand*{\bhw@arrow@up}{$\uparrow$}
+\newcommand*{\bhw@arrow@down}{$\downarrow$}
+\NewDocumentCommand{\figpointer}{m}{%
+  \ifcsname bhw@arrow@#1\endcsname\else
+    \PackageError{BHW}{\string\figpointer{#1}: use left, right, up or down}{}%
+  \fi
+  \ifhmode\unskip\par\fi
+  {\noindent\csname bhw@arrow@#1\endcsname\par}%
+  % next paragraph (if any) starts without indent; local, unlike \@afterheading
+  \everypar{{\setbox\z@\lastbox}\everypar{}}}
+\makeatother

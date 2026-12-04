@@ -6,6 +6,15 @@ Part 1 lists what was already changed. Part 2 lists recommendations, most import
 Before: compiles with 9 duplicate labels, no index generated, 196 warnings, references typed by hand.
 After sections 1–5: 0 errors, 0 undefined or duplicate references, 0 "Marginpar moved" or float warnings, index built, references in BibTeX.
 
+**Still open (2026-12-03):**
+1. Chapter 4's *Lesson Plan* is still a copy of chapter 3's (`TODO` in `chapters/water.tex`).
+2. `\imageswebbook` links go to the Images Web Book's home page (0 of 21 have a page path);
+   waits on the web book having one page per figure.
+3. The index has 38 entries; `glossaries-extra` for acronyms (AO, MO, HAO, TS…) is not set up.
+4. Check by eye where marginfix placed notes lower than before; move a note's source
+   earlier where it reads badly.
+5. Check the four corrections made while converting references (Part 1, below).
+
 ---
 
 ## Part 1 — Already done
@@ -23,9 +32,9 @@ After sections 1–5: 0 errors, 0 undefined or duplicate references, 0 "Marginpa
 | Long DOIs/URLs may break anywhere in the margin column (overfull lines 19 → 15) | `front/00Bibliography.tex` |
 
 Corrections made while converting (please check): *J. Membrain Biol.* → *J. Membr. Biol.*; "Daniel Lane, M." → "Lane, M. Daniel"; *J. Chem. Ed.* → *J. Chem. Educ.*; macro `\refMurko` → key `Murcko1996`.
-Flagged but not changed: `Catling2020` is in *Sci. Adv.* (fully open access) but is marked "Subscription access".
+`Catling2020` (*Sci. Adv.*, fully open access) was marked "Subscription access": corrected to *Open access* in section 5.
 `Humbel2007` and `Carissan2008` were defined but never used; they are in the `.bib` with no keyword.
-The OpenStax entries in `bib/02-Foundations.bib` need given names and years filled in.
+The OpenStax entries (now `bib/foundations.bib`) were given full names and years in section 5.
 
 ---
 
@@ -95,8 +104,11 @@ Still yours to do:
 * ~~134 `\vspace` remain~~ Done (2026-12-03): all removed. Zero-width and trailing gaps
   (end of notes and figures) deleted; real gaps are `\smallskip`/`\medskip`; the gap between
   margin notes is one setting, `\marginparpush` (18pt) in `preamble/packages.tex`.
-* Captions use `\\ $\longleftarrow$ \\` / `$\uparrow$` by hand to point at the figure.
-  A `\figpointer` macro would make these consistent too.
+* ~~Hand-typed caption arrows~~ Done (2026-12-03): all 73 (`\\ $\longleftarrow$ \\`,
+  `$\uparrow$`, `$\downarrow$`) are now `\figpointer{left|right|up|down}`, an arrow on its
+  own line, defined in `preamble/macros.tex`. While doing this, the margin reservation was
+  extended to full-width figures (`figure*`), whose captions hang in the margin below the
+  image; a margin figure had been placed over one.
 * Some notes now sit lower than before, next to the following paragraph, because
   marginfix places them at their anchor. Where that reads badly, move the note's source
   earlier.
@@ -113,10 +125,6 @@ Still yours to do:
 | Access notes added where certain: `Catling2020` → Open access (*Sci. Adv.* is fully open access); Vaswani2017, Zhang2023 (MDPI), Darwent1970 (NIST PDF), Nobel pages, HuLiS → Open access; Harned1932 → Subscription access | `bib/*.bib` |
 | Keyword `unlisted` given to the 6 entries in the annotated reactions list and the 3 "kept for later" entries (Humbel2007, Carissan2008, Harned1932), which were never meant to be listed | `bib/molecules.bib`, `bib/water.bib` |
 
-Checker now reports 0 errors and 8 warnings, which need your decision:
-* `Doctorow2025` and `NobelPhysics2024` (appendix) are cited but have no keyword, so they
-  now print under *Other references* in Appendix A. Give each a keyword (and a
-  `\bibtopic`) or `unlisted`.
-* No access note: Doctorow2025, Canfield2014, Falkowski2015 (books: *Inter-library loan*?).
-* No year: OpenStaxAlgebra (College Algebra 2e with Corequisite Support),
-  SoderbergOChemBio and WikiNaClData (web pages: add `urldate`).
+Since then the 8 remaining warnings were resolved (keywords, access notes and years
+filled in), and latexmk runs the checker before every biber run, stopping the build on a
+broken entry. `tools/checkbib.py` now reports 0 errors and 0 warnings.

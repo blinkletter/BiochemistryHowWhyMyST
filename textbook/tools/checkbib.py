@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the chapter .bib files against the book's conventions.
+"""Check the chapter .bib files (../bibliography/) against the book's conventions.
 
 usage (from textbook/):   python3 tools/checkbib.py
 
@@ -9,6 +9,8 @@ Reports, per entry:
   WARN   text between entries (biber ignores it; often a field cut off by an extra "}")
   ERROR  duplicate key (keys must be unique across the whole book)
   ERROR  key cited in a chapter but not in any .bib file that chapter reads
+         (suggests the entry with the same first author and year, e.g. a Zotero key)
+  WARN   key in Zotero's default form (burnsModernAnalogues2009) instead of FirstauthorYEAR
   WARN   no `keywords`  -> not in a topical group (printed under "Other references");
          use `keywords = {unlisted}` to keep an entry out of the lists on purpose
   WARN   keyword that no \\bibtopic in the chapter prints -> also under "Other references"
@@ -24,6 +26,9 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
+# The .bib files are shared with the webbook, in the top-level bibliography/ folder.
+# Paths are written as the chapters write them in \begin{refsection}[...].
+BIBDIR = '../bibliography'
 
 ENTRY = re.compile(r'^@(\w+)\s*\{\s*([^,\s]+)\s*,', re.M)
 FIELD = re.compile(r'^\s*(\w+)\s*=\s*', re.M)
@@ -108,6 +113,19 @@ def parse_bib(path):
     return entries, errors, warns
 
 
+def book_key(fields):
+    """the FirstauthorYEAR key for an entry, or None (no author or no year)."""
+    names = fields.get('author') or fields.get('editor') or ''
+    first = re.split(r'\s+and\s+', names)[0].strip()
+    last = first.split(',')[0] if ',' in first else first.split(' ')[-1]
+    last = re.sub(r'[^A-Za-z]', '', last)
+    year = re.match(r'\d{4}', fields.get('year') or fields.get('date') or '')
+    return last[:1].upper() + last[1:] + year.group(0) if last and year else None
+
+
+ZOTERO_KEY = re.compile(r'^[a-z]+[A-Z][A-Za-z]*\d{4}[a-z]?$')  # Better BibTeX default formula
+
+
 def chapters():
     """yield (tex file, [bib files], set of \\bibtopic keywords, set of cited keys)."""
     for tex in sorted(glob.glob('chapters/[!_]*.tex') + glob.glob('appendix/*/*.tex')):
@@ -125,10 +143,13 @@ def main():
     errors, warns = [], []
     allkeys = {}
     bibdata = {}
-    for path in sorted(glob.glob('bib/[!_]*.bib')):
+    read = {b for _, bibs, _, _ in chapters() for b in bibs}  # files the book actually uses
+    for path in sorted(glob.glob(BIBDIR + '/[!_]*.bib')):
         bibdata[path], syntax, junk = parse_bib(path)
         errors.extend(syntax)
         warns.extend(junk)
+        if path not in read:
+            continue  # an old copy left beside a new export: reported below, not a duplicate
         for key, _, _, where in bibdata[path]:
             if key in allkeys:
                 errors.append(f'{where}: duplicate key {key} (also {allkeys[key]})')
@@ -145,9 +166,16 @@ def main():
             for key, etype, f, where in bibdata[b]:
                 keys[key] = (etype, f, where)
         for k in sorted(cited - set(keys)):
-            errors.append(f'{tex}: cites {k}, which is not in {", ".join(bibs)}')
+            alt = [key for key, (_, f, _) in keys.items() if book_key(f) == k]
+            hint = f' -- the entry is there as {alt[0]}' if alt else ''
+            errors.append(f'{tex}: cites {k}, which is not in {", ".join(bibs)}{hint}')
         own = bibs[0]  # the chapter's own database; other files are only borrowed from
         for key, etype, f, where in bibdata.get(own, []):
+            if ZOTERO_KEY.match(key):
+                want = book_key(f)
+                warns.append(f'{where}: key {key} is not FirstauthorYEAR'
+                             + (f' (expected {want})' if want else '')
+                             + ': set the Better BibTeX citation key formula to  auth + year')
             kw = [k.strip() for k in f.get('keywords', '').split(',') if k.strip()]
             if not kw:
                 warns.append(f'{where}: {key} has no keywords (listed under "Other references")')

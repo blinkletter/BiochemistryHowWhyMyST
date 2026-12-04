@@ -1,0 +1,97 @@
+# Biochemistry: How & Why — MyST webbook, version 2
+# Docs: https://mystmd.org/guide/frontmatter   Structure and conventions: STRUCTURE.md
+version: 1
+project:
+  title: "Biochemistry: How & Why"
+  short_title: How & Why
+  description: An open textbook of biochemistry seen through the lens of organic chemistry.
+  # Same licence as the LaTeX edition (textbook/front/frontmatter.tex)
+  license: CC-BY-NC-ND-4.0
+  authors:
+    - name: Barry Linkletter
+      affiliations:
+        - Department of Chemistry, University of Prince Edward Island
+
+  # ---- References -------------------------------------------------------
+  # One BibTeX database per chapter, shared with the LaTeX book: the files live
+  # in the top-level ../bibliography/ folder (see its README.md). MyST merges
+  # them into one pool, so keys must be unique across the whole book; the
+  # textbook's tools/checkbib.py enforces that. Add a line when you add a chapter.
+  bibliography:
+    - ../bibliography/introduction.bib   # chapters/introduction
+    - ../bibliography/foundations.bib    # chapters/foundations
+    - ../bibliography/molecules.bib      # chapters/molecules
+    - ../bibliography/water.bib          # chapters/water
+    - ../bibliography/tools.bib          # appendix/tools
+
+  # ---- Numbering ---------------------------------------------------------
+  # Chapters are numbered from their page titles (1, 2, ...), sections from
+  # the headings (2.1, 2.1.1). Figures, tables and equations get a chapter
+  # prefix ("Figure 3.4") from each page's frontmatter (see STRUCTURE.md §4);
+  # "continue" lets that count run on across the pages of a split chapter.
+  numbering:
+    title: true
+    headings: true
+    figure: { continue: true }
+    table: { continue: true }
+    equation: { continue: true }
+
+  exclude:
+    - _build
+    - _templates/**
+    - README.md
+    - STRUCTURE.md
+    - tools/**
+    - templates/**
+    - '**/.DS_Store'
+
+  # ---- PDF ---------------------------------------------------------------
+  # `myst build --pdf` makes the whole book with the toc below as its chapters.
+  # Web-only styling (colours, right-hand boxes, dropdowns) is dropped in the
+  # PDF: every admonition prints as an ordinary box. See STRUCTURE.md §7.
+  exports:
+    - id: book-pdf
+      format: pdf
+      template: templates/latex-book   # local copy of plain_latex_book + mhchem, siunitx
+      # The template prints the title raw, so a bare & breaks LaTeX
+      title: 'Biochemistry: How \& Why'
+      output: exports/biochemistry-how-why.pdf
+      # toc groups -> \part, pages -> \chapter, child pages -> \section
+      top_level: parts
+
+  # ---- Table of contents -------------------------------------------------
+  # Mirrors main.tex: parts are toc groups (`title:` + `children:`). A chapter
+  # is a folder; a long chapter is a landing page with child pages.
+  toc:
+    - file: index.md
+    - file: chapters/introduction/introduction.md
+    - file: chapters/foundations/foundations.md
+    - title: Molecules
+      children:
+        - file: chapters/molecules/molecules.md
+          children:
+            - file: chapters/molecules/elements.ipynb
+            - file: chapters/molecules/periodic-table.md
+            - file: chapters/molecules/redox.md
+            - file: chapters/molecules/bonds.md
+            - file: chapters/molecules/molecular-orbitals.md
+            - file: chapters/molecules/hybrid-orbitals.md
+            - file: chapters/molecules/functional-groups.md
+            - file: chapters/molecules/more-functional-groups.md
+            - file: chapters/molecules/conjugation.md
+            - file: chapters/molecules/reactions.md
+            - file: chapters/molecules/equilibrium.md
+            - file: chapters/molecules/kinetics.md
+            - file: chapters/molecules/resources.md
+        - file: chapters/water/water.md
+    - title: Appendices
+      children:
+        - file: appendix/tools/tools.md
+    - file: authoring/style-guide.md
+
+site:
+  template: book-theme
+  options:
+    style: ./styles/bhw.css
+    folders: true
+    logo_text: "Biochemistry: How & Why"

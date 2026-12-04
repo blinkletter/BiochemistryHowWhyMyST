@@ -36,8 +36,8 @@ that chapter. References into other chapters keep the values from the last full 
 | `front/frontmatter.tex` | Title page, copyright, contents, list of figures |
 | `chapters/<slug>.tex` | One file per chapter: `introduction`, `foundations`, `molecules`, `water` |
 | `appendix/tools/tools.tex` | Appendix A (and its downloadable resources) |
-| `chapters/_template.tex`, `bib/_template.bib` | Starting point for a new chapter |
-| `bib/<slug>.bib` | **One BibTeX database per chapter/appendix** |
+| `chapters/_template.tex`, `../bibliography/_template.bib` | Starting point for a new chapter |
+| `../bibliography/<slug>.bib` | **One BibTeX database per chapter/appendix**, shared with the webbook (outside this folder) |
 | `graphics/<slug>/` | Figures, one folder per chapter (paths are relative to `graphics/`) |
 | `back/bibliography.tex` | Book-wide alphabetical bibliography (back matter) |
 | `tools/checkbib.py` | Checks the `.bib` files (see *Checking the `.bib` files*) |
@@ -50,7 +50,7 @@ Parts and `\appendix` live in `main.tex`, so chapters can be reordered freely.
 ### Adding a chapter
 
 1. Pick a one-word slug, e.g. `enzymes`.
-2. Copy `chapters/_template.tex` → `chapters/enzymes.tex` and `bib/_template.bib` → `bib/enzymes.bib`;
+2. Copy `chapters/_template.tex` → `chapters/enzymes.tex` and `../bibliography/_template.bib` → `../bibliography/enzymes.bib`;
    replace `slug` with `enzymes` throughout.
 3. Add `\include{chapters/enzymes}` to `main.tex`; put figures in `graphics/enzymes/`.
 
@@ -105,6 +105,7 @@ If a note must sit lower, move it later in the source.
 | `\begin{activitynote} … \end{activitynote}` | Margin box headed "Activity Opportunity" |
 | `\begin{asidenote}{LLM confession} … \end{asidenote}` | Margin box with any heading |
 | `\figcredit{Image made using ChemDoodle.}` | Small-print credit under a figure, inside a caption, or in a margin note |
+| `\figpointer{left}` (`right`, `up`, `down`) | Arrow on its own line in a caption or note, pointing at the figure |
 
 The look of all of these is set once in `preamble/macros.tex`.
 
@@ -128,7 +129,7 @@ Each chapter is wrapped in its own reference section that reads only its own dat
 ```latex
 \chapter{Into Water}
 \label{ch:water}
-\begin{refsection}[bib/water.bib]
+\begin{refsection}[../bibliography/water.bib]
 \nocite{*}          % chapter bibliography lists entries in .bib-file order
 ...
 \end{refsection}
@@ -149,18 +150,14 @@ Each chapter is wrapped in its own reference section that reads only its own dat
 In the chapter bibliography each entry is labelled with the number of the sidenote that
 cited it (blank if it was not cited), and ends with linked "cited on page …" back-references.
 
-### `.bib` field conventions
+### Where the `.bib` files are
 
-| Field | Use |
-|---|---|
-| `keywords` | Topic group(s) for `\bibtopic`. An entry whose keywords match no `\bibtopic` in its chapter appears under *Other references*. Use `unlisted` to keep an entry out of the lists on purpose (kept for later, or printed inline with `\citefull`). |
-| `addendum` | Access note: `Open access`, `Subscription access`, `Inter-library loan` (may contain `\url`/`\href`). |
-| `annotation` | Your commentary. Printed only in the chapter bibliography, never in the sidenote. |
-| `journaltitle` | ISO/ACS abbreviation (`J. Chem. Educ.`), as the ACS style expects. |
-
-Keys are `FirstauthorYEAR` (`Partensky1999`) and must be unique across the whole book.
+The databases are in the top-level **`../bibliography/`** folder, shared with the MyST
+webbook (`../webbook-v2/`). Field conventions, the key format and the Zotero/JabRef setup
+are in [`../bibliography/README.md`](../bibliography/README.md). Keys are `FirstauthorYEAR`
+and must be unique across the whole book.
 To cite something from another chapter's database, list both files:
-`\begin{refsection}[bib/enzymes.bib,bib/molecules.bib]`.
+`\begin{refsection}[../bibliography/enzymes.bib,../bibliography/molecules.bib]`.
 
 The back matter has a book-wide **Bibliography**: every entry of every chapter,
 alphabetical, without annotations (`back/bibliography.tex`; delete its `\input` line in
@@ -173,43 +170,14 @@ python3 tools/checkbib.py
 ```
 
 Errors (exit status 1): a key used in two files, a cited key missing from the chapter's
-database. Warnings: no `keywords` or none that the chapter prints, no `addendum`, no
+database (with the key it has there, if Zotero named it differently). Warnings: a key in
+Zotero's default form instead of `FirstauthorYEAR`, no `keywords` or none that the chapter prints, no `addendum`, no
 year, an author without given names, a `.bib` missing from the book-wide list. latexmk runs
 it automatically before biber (see *Build*). Run it by hand after an export from your
 reference manager.
 
 ### Adding a reference
 
-1. Add the entry to the chapter's `.bib` (paste from Zotero/JabRef/BibDesk or the publisher's "export BibTeX"), adding `keywords` and `addendum`.
+1. Add the entry to the chapter's `../bibliography/<slug>.bib` (paste from Zotero/JabRef/BibDesk or the publisher's "export BibTeX"), adding `keywords` and `addendum`.
 2. Cite it with `\sidecite{Key}` (or `\citefull` + `\snlabel` in a composite note).
 3. If its topic group is new, add `\paragraph{…} … \bibtopic{newgroup}` to the chapter's Bibliography section.
-
-### Managing the `.bib` files with a reference manager
-
-The `.bib` files are plain text, so editing them by hand works. Using a reference manager is easier once a
-chapter has more than a few dozen entries. Two setups preserve this book's custom
-fields (`keywords`, `addendum`, `annotation`):
-
-**Zotero + Better BibTeX** (best if you collect papers in Zotero already)
-1. Install the Better BibTeX plugin. In its settings choose *biblatex* export, and under
-   *Citation keys* pin keys so they never change (keys are used in the text).
-2. Make one collection per chapter. Import the chapter's existing `.bib` into it
-   (*File → Import*, "place in a new collection"), so Zotero starts from the current entries.
-3. Store the custom fields in Zotero:
-   - `keywords` ← Zotero **tags** (export tags as keywords).
-   - `addendum`, `annotation` ← the **Extra** field, one per line:
-     `tex.addendum: Open access` and `tex.annotation: My comment…`
-   - Journal abbreviation (*J. Chem. Educ.*) ← Zotero's *Journal Abbr* field, with Better
-     BibTeX set to use it for `journaltitle`.
-4. Right-click the collection → *Export Collection…* → *Better BibLaTeX* with
-   **Keep updated**, saving over `bib/<chapter>.bib`. Edits in Zotero now update the file.
-5. The exported file is regenerated, so comments and entry order in it are not kept.
-   Topic groups are unaffected (they come from `keywords`). Within a group, entries
-   print in file order (`sorting=none`), which becomes Zotero's export order.
-6. After the first export, run `python3 tools/checkbib.py` and do a full build, and
-   compare a chapter bibliography with the previous PDF.
-
-**JabRef** (Windows/macOS/Linux) or **BibDesk** (macOS) edit the `.bib` files directly,
-keep any custom field and the entry order, and need no export step. In JabRef, open the
-file in *biblatex mode* and add `keywords`, `addendum` and `annotation` to the entry editor's
-custom tab.
