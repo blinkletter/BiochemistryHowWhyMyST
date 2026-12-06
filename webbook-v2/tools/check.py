@@ -11,6 +11,9 @@ import re
 import sys
 from pathlib import Path
 
+# Cell outputs that count as a figure: static images and interactive Plotly plots.
+FIGURE_MIMETYPES = ("image/png", "image/svg+xml", "application/vnd.plotly.v1+json")
+
 ROOT = Path(__file__).resolve().parent.parent
 errors, warnings = [], []
 
@@ -62,7 +65,7 @@ def page_source(path):
                 parts.append(f"({m.group(1)})=")
             if re.search(r"^#\|\s*(fig-cap|caption):", src, re.M):
                 alts = [o.get("data", {}).get("text/plain") for o in cell.get("outputs", [])
-                        if "image/png" in o.get("data", {}) or "image/svg+xml" in o.get("data", {})]
+                        if any(k in o.get("data", {}) for k in FIGURE_MIMETYPES)]
                 if not alts:
                     warn(path.relative_to(ROOT), f"figure cell {m and m.group(1)} has no stored image output (run the notebook)")
                 elif any("".join(a or "").startswith("<Figure") for a in alts):
@@ -114,8 +117,11 @@ for page in pages:
             err(f"{rel}:{line}", "figure without :alt:")
         if ":label:" not in opts:
             err(f"{rel}:{line}", "figure without :label: (it cannot be referred to)")
-    if re.search(r"^::::+\{figure\}", text, re.M):
-        warn(rel, "nested sub-figures break the PDF export: make one image with panels")
+    # a figure inside a figure (sub-figures); a figure around an {embed} is fine
+    for m in re.finditer(r"^(:{4,})\{figure\}(.*?)^\1[ \t]*$", text, re.M | re.S):
+        if "{figure}" in m.group(2):
+            warn(rel, "nested sub-figures break the PDF export: make one image with panels")
+            break
 
     # right-half boxes must sit inside a bhw-wrap div
     for m in re.finditer(r"^:class:[^\n]*\bbhw-right\b", text, re.M):

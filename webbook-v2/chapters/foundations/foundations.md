@@ -49,20 +49,6 @@ Biochemistry unites the fields of biology, chemistry, mathematics and physics to
 (sec-foundation-math)=
 ## A Review of Math
 
-You will use math every day as a biochemist, but you will never need calculus again. The math of enzyme kinetics, thermodynamics and experimental design requires only algebra. Others have already done the integrations that you may need. If you are in a biochemistry field that requires calculus, you are very likely someone who enjoys that subject; good for you. We will see derivatives and integration in this course, but only as expressions of rates and changing concentrations. The integrated first-order rate equation is well understood and you have already accomplished that feat of calculus. We have that equation in our hands now and don’t need to derive it again. Integrating more complex rate laws is beyond even advanced second-year calculus courses. The calculus that you need in cutting-edge experimental biochemistry will be handled by your collaborators in the Department of Mathematics.
-
-:::::{admonition} {sc}`Free math textbook`
-:class: bhw-funfact dropdown
-:::{image} images/college_algebra_with_corequisite_support_2e.png
-:alt: college algebra with corequisite support 2e
-:width: 200px
-:align: center
-:::
-The OpenStax organization provides free open-access textbooks for university courses (sadly, not biochemistry). For a useful review textbook for algebra consider “College Algebra 2e with Corequisite Support” by Abramson and North. It presents important algebra skills along with prerequisite information from previous high-school courses. It’s a good book for strengthening your algebra skills. It can be found at <https://openstax.org/details/books/college-algebra-corequisite-support-2e>
-:::::
-
-Later in this book, we will integrate the rate law for simple enzyme kinetics. We won’t actually integrate it ourselves, but we will use a computational tool to do it for us. Your knowledge of calculus will not be wasted; it will enable you to appreciate what the computer is doing for you and allow you to evaluate the results skeptically. That is why you suffered through your university calculus course. You won’t use it, but the mental muscle memory that you developed will be an essential foundation for the data analysis exercises in this course.
-
 ::::::{admonition} {sc}`Essential topics from your math background`
 :class: bhw-deeper dropdown
 
@@ -110,6 +96,17 @@ I used a large language model (LLM) to make this list (no intelligence is involv
 
 ::::::
 
+You will use math every day as a biochemist, but you will never need calculus again. The math of enzyme kinetics, thermodynamics and experimental design requires only algebra. Others have already done the integrations that you may need. If you are in a biochemistry field that requires calculus, you are very likely someone who enjoys that subject; good for you. We will see derivatives and integration in this course, but only as expressions of rates and changing concentrations. The integrated first-order rate equation is well understood and you have already accomplished that feat of calculus. We have that equation in our hands now and don’t need to derive it again. Integrating more complex rate laws is beyond even advanced second-year calculus courses. The calculus that you need in cutting-edge experimental biochemistry will be handled by your collaborators in the Department of Mathematics.
+
+:::::{admonition} {sc}`Free math textbook`
+:class: bhw-funfact dropdown
+:::{image} images/college_algebra_with_corequisite_support_2e.png
+:alt: college algebra with corequisite support 2e
+:width: 200px
+:align: center
+:::
+The OpenStax organization provides free open-access textbooks for university courses (sadly, not biochemistry). For a useful review textbook for algebra consider “College Algebra 2e with Corequisite Support” by Abramson and North. It presents important algebra skills along with prerequisite information from previous high-school courses. It’s a good book for strengthening your algebra skills. It can be found at <https://openstax.org/details/books/college-algebra-corequisite-support-2e>
+:::::
 :::::{admonition} {sc}`Free calculus textbook`
 :class: bhw-funfact dropdown
 
@@ -121,19 +118,13 @@ For a useful review textbook for calculus consider “Calculus, Vol. 1” by Str
 ::::
 :::::
 
+Later in this book, we will integrate the rate law for simple enzyme kinetics. We won’t actually integrate it ourselves, but we will use a computational tool to do it for us. Your knowledge of calculus will not be wasted; it will enable you to appreciate what the computer is doing for you and allow you to evaluate the results skeptically. That is why you suffered through your university calculus course. You won’t use it, but the mental muscle memory that you developed will be an essential foundation for the data analysis exercises in this course.
+
+
+
 
 (sec-foundation-chem)=
 ## A Review of Chemistry
-
-You spent a full year learning the basics of chemistry. You explored the whole periodic table, but we will only use the top layer of it in this course. The periodic table reveals trends in reactivity and chemical properties of the elements. These fundamental building blocks reveal everything about the world of biochemistry.
-
-For example, you learned that polar covalent bonds are a little stronger than non-polar bonds. Burning a hydrocarbon in oxygen will result in more of these polar covalent bonds. The reaction will be exothermic and if a living organism can capture that energy, it can grow and dominate the world. The energy released when oxygen burns methane is 820 kJ mol⁻¹. This chemical reaction has a powerful driving force[^fn2] and can be coupled with endothermic processes. [SpaceX](https://www.spacex.com/vehicles/starship/) uses this chemistry to make rockets go up. $$\ce{CH4 + 2O2 -> CO2 + 2H2O}$$ The energy released for burning glucose in air is 2900 kJ mol⁻¹ or 480 kJ mol⁻¹ for each carbon atom. Birds use this chemistry to go up. $$\ce{C6H12O6 + 6O2 -> 6CO2 + 6H2O}$$
-
-Another example is electrochemistry. The energy released when electrons are transferred from zinc to copper ions is 480 kJ mol⁻¹. This can also be expressed as the production of 1.1 V of electrical potential energy and is a famous example of the galvanic cell. We use energy like this to power computers in our phones. $$\ce{Zn(s) + Cu^{2+}(aq) -> Zn^{2+}(aq) + Cu(s)}$$ The energy difference for transferring electrons from the biological electron carrier NADH to oxygen is also about 1.1 V. We use this reaction to power the brain in our heads. 
-
- $$\ce{NADH + H+ + \tfrac{1}{2}O2 -> NAD+ + H2O}$$
-
-These examples involve concepts of stoichiometry and thermodynamics. The last example, where we need the $p$H to be 7, also requires consideration of the nature of buffer solutions. Biochemistry will require us to revisit those topics and more.
 
 ::::::{admonition} {sc}`Essential topics from your general chemistry background`
 :class: bhw-deeper dropdown
@@ -197,61 +188,19 @@ This list was also mostly generated by an LLM system. It offered to make review 
 OpenStax provides a good free university-level textbook for general organic chemistry. You might have used it in your chemistry course last year. If you need to review, check out “Chemistry: Atoms First” by Flowers et al. It can be found at <https://openstax.org/details/books/chemistry-atoms-first-2e> $\downarrow$
 :::::
 
+You spent a full year learning the basics of chemistry. You explored the whole periodic table, but we will only use the top layer of it in this course. The periodic table reveals trends in reactivity and chemical properties of the elements. These fundamental building blocks reveal everything about the world of biochemistry.
+
+For example, you learned that polar covalent bonds are a little stronger than non-polar bonds. Burning a hydrocarbon in oxygen will result in more of these polar covalent bonds. The reaction will be exothermic and if a living organism can capture that energy, it can grow and dominate the world. The energy released when oxygen burns methane is 820 kJ mol⁻¹. This chemical reaction has a powerful driving force[^fn2] and can be coupled with endothermic processes. [SpaceX](https://www.spacex.com/vehicles/starship/) uses this chemistry to make rockets go up. $$\ce{CH4 + 2O2 -> CO2 + 2H2O}$$ The energy released for burning glucose in air is 2900 kJ mol⁻¹ or 480 kJ mol⁻¹ for each carbon atom. Birds use this chemistry to go up. $$\ce{C6H12O6 + 6O2 -> 6CO2 + 6H2O}$$
+
+Another example is electrochemistry. The energy released when electrons are transferred from zinc to copper ions is 480 kJ mol⁻¹. This can also be expressed as the production of 1.1 V of electrical potential energy and is a famous example of the galvanic cell. We use energy like this to power computers in our phones. $$\ce{Zn(s) + Cu^{2+}(aq) -> Zn^{2+}(aq) + Cu(s)}$$ The energy difference for transferring electrons from the biological electron carrier NADH to oxygen is also about 1.1 V. We use this reaction to power the brain in our heads. 
+
+ $$\ce{NADH + H+ + \tfrac{1}{2}O2 -> NAD+ + H2O}$$
+
+These examples involve concepts of stoichiometry and thermodynamics. The last example, where we need the $p$H to be 7, also requires consideration of the nature of buffer solutions. Biochemistry will require us to revisit those topics and more.
+
+
 (sec-foundation-ochem)=
 ## A Review of Organic Chemistry
-
-Biochemistry is the true organic chemistry. The study of the molecules of life was once called “organic chemistry.” In the 1890s, organic chemistry took a turn toward the lucrative world of coal tar products and some chemists made more money than Queen Victoria. The impoverished chemists that were left behind studying living chemistry became biochemists. Don’t worry, once the massive brewing and wine industries realized what biochemistry could do, the money flowed.
-
-:::{admonition} {sc}`Chemistry and Money`
-:class: bhw-funfact dropdown
-Chemistry is how the world’s money is made. Consider reading this polemic written in 1971 that decries the power of chemistry and how it will enable humanity to consume the Earth in pursuit of wealth. Chemistry kept on going and we are wealthier than ever. Was it worth it?
-
-Deevey, E.S. (1971) The Chemistry of Wealth. *Bull. Ecological Soc. Am.*, *52*, 3–8. <http://www.jstor.org/stable/20165881>. Subscription access.
-:::
-
-(subsec-foundations-approach-chem)=
-### Chemical Instincts
-
-Biochemistry is a subject in the field of chemistry. You won’t need to master all of the reactions of organic chemistry to explore biochemistry, but you must embrace some of the basics and be able to use the vocabulary of organic chemistry.
-
-You will need to review organic chemistry to succeed in biochemistry. Don’t review it all at once—it took months for you to learn it the first time. Review it when you need it. Here, I have presented nomenclature and reactions that you have seen before. If the words are now unfamiliar, this is the time to look them up and review. Just review enough to understand the topic discussed here. When necessary, you will review more. By the end you will have been reminded of much of the chemistry, biology and math that you have previously mastered.
-
-:::{figure} images/02-reaction1A.png
-:label: fig-foundations-sn1substition
-:width: 100%
-:alt: SN1 Substitution of Alkyl Bromide
-**S{sub}`N`1 substitution** *of a tertiary alkyl bromide in cyclohexanol.* &#x2E3A; {span .bhw-small}`Scheme produced using *ChemDoodle* to draw the reaction. The image was transferred to *Affinity Designer* to add the curved arrows.`
-:::
-
-In Figure [{number}](#fig-foundations-sn1substition), I present a reaction that forms an ether link between two molecules to make a new, larger product. We start with 1-methyl-1-cyclohexanol and create an activated system by replacing the alcohol with bromine. We will then purify the new alkyl bromide and use it in the next step to make an ether link with another alcohol. Bromine is a good leaving group. When heated in cyclohexanol solvent, the 1-bromo-1-methylcyclohexane dissociates producing a tertiary carbocation intermediate. The high-energy carbocation intermediate is stabilized by the three alkyl substituents. This intermediate reacts quickly with the oxygen nucleophile of the cyclohexanol solvent. The immediate product is a strong acid that transfers the proton to the environment, represented in this scheme by the bromide ion side-product. This is an example of an $\rm S_N1$ reaction mechanism.
-
-(subsec-foundations-approach-vocab)=
-### Chemical Vocabulary
-
-The vocabulary used above should enable you to follow the reaction diagram in Figure [{number}](#fig-foundations-sn1substition). Being able to understand how chemical reactions are described is the essential skill. Many Canadians can understand French, they just can’t speak it. I hope you have, at the very least, achieved this relationship with organic chemistry. Let us use the vocabulary of organic chemistry to follow a reaction we will see in biochemistry: using ATP to create an ether between two molecules as shown in Figure [{number}](#fig-foundations-atpsubstition).
-
-:::{figure} images/02-reaction1B.png
-:label: fig-foundations-atpsubstition
-:alt: ATP-Activated Synthesis of a Acetal
-**ATP Activation of ether synthesis**. *Here we see ATP used to enable the formation of an acetal linkage. This is the same group as the glycosidic bond between sugar units in starch. The phosphate is a good enough leaving group to depart in the active site of the enzyme that catalyzes this specific reaction.*  &#x2E3A; {span .bhw-small}`Scheme produced using *ChemDoodle* to draw the reaction. The image was transferred to *Affinity Designer* to add the curved arrows.`
-:::
-
-Much of the purpose of ATP in biochemistry is to transfer of a phosphate to an alcohol group to make a good leaving group (compare this to the activation of the alcohol group in Figure [{number}](#fig-foundations-sn1substition)). In the example presented in Figure [{number}](#fig-foundations-atpsubstition), tetrahydropyranol accepts a phosphate from ATP to give an activated tetrahydropyranol phosphate ester. Under the right conditions, the phosphate group can depart to produce a carbocation. It is stabilized by resonance donation of the electron-pair on the adjacent oxygen within the ring. The cation then rapidly reacts with the alcohol nucleophile to give the ether product. In this example, it is imagined that the acidic proton is captured by the phosphate ion.
-
-In biochemistry, we don’t see reactions performed in organic solvent. The reaction presented in Figure [{number}](#fig-foundations-atpsubstition) would most likely see the water solvent act as the nucleophile. However, in a cell, this reaction is catalyzed by an {sc}`enzyme` that holds the tetrahydropyranyl phosphate ester and the alcohol nucleophile in a site that excludes water and assists in the departure of the phosphate group. This enzyme-catalyzed reaction is so fast that other possible fates for the reactant are unimportant. We will see this chemistry used in the synthesis of glycogen, for example. We will be exploring enzymes and how they direct and control living chemistry later. Enzymes, and the reactions that they enable, are the major topic of this course.
-
-Both of the reactions above (Figures [{number}](#fig-foundations-sn1substition) and [{number}](#fig-foundations-atpsubstition)) are the same, in spirit. I will always be trying to make connections between the organic chemistry reactions you have already mastered and the chemistry we see in living systems. The vocabulary of organic chemistry will be required; it will help you to understand biochemistry. You will see many reactions, details of mechanisms, arrow pushing, and transition-state structures. These are how organic chemistry is described. But, I want you to focus on the big picture. You don’t need to memorize the acid-catalyzed mechanism of acetal hydrolysis; you do need to understand that the sugar structure requires that the chemistry happens at the carbon that has two single bonds to oxygen. That carbon is an acetal, and acetal chemistry explains sugar chemistry.
-
-:::{admonition} {sc}`A bad analogy`
-:class: bhw-funfact dropdown
-I love bad analogies and this book will be full of them. Here is a bad analogy to reassure you that reviewing everything you have done before is not as big a mountain to climb as it seems. Let us relate out recollection of organic chemistry to the idea or going to the opera.  
-
-Opera can be appreciated even if you only know enough Italian to get the gist of the story. Yes, the full details are available to me if I master the language, but I don’t need to speak Italian to cry at the end of Verdi’s *Rigoletto*. You'll cry too. Rigoletto was a bigger idiot than Hamlet, Romeo and Jack Tripper combined.
-
-We need to understand the vocabulary of organic chemistry, not be able to produce a plane for the synthesis of a valuable drug molecule. Don't overthink it. Focus on how and why reactions happen. What allows them? What drives them? 
-:::
-
-You will be a better biochemist if you are able to follow along with the chemistry. At every stage of this journey, we will be reviewing the organic chemistry that is involved in biochemistry and will always add more vocabulary when it becomes necessary.
 
 ::::::{admonition} {sc}`Essential topics from your organic chemistry background`
 :class: bhw-deeper dropdown
@@ -337,6 +286,7 @@ Again, I turned to an LLM to make the list. This time it produced a very incompl
 ::::::
 :::::{admonition} {sc}`Free organic chemistry textbooks`
 :class: bhw-funfact dropdown
+:label: funfact-foundations-ochem-books
 
 :::{image} images/organic_chemistry_web_card.png
 :alt: organic chemistry web card
@@ -355,10 +305,71 @@ The LibreText project has many organic chemistry textbooks available. Many of th
 
 :::::
 
+Biochemistry is the true organic chemistry. The study of the molecules of life was once called “organic chemistry.” In the 1890s, organic chemistry took a turn toward the lucrative world of coal tar products and some chemists made more money than Queen Victoria. The impoverished chemists that were left behind studying living chemistry became biochemists. Don’t worry, once the massive brewing and wine industries realized what biochemistry could do, the money flowed.
+
+:::{admonition} {sc}`Chemistry and Money`
+:class: bhw-funfact dropdown
+Chemistry is how the world’s money is made. Consider reading this polemic written in 1971 that decries the power of chemistry and how it will enable humanity to consume the Earth in pursuit of wealth. Chemistry kept on going and we are wealthier than ever. Was it worth it?
+
+Deevey, E.S. (1971) The Chemistry of Wealth. *Bull. Ecological Soc. Am.*, *52*, 3–8. <http://www.jstor.org/stable/20165881>. Subscription access.
+:::
+
+As you continue in this course there will be many times that you should review organic chemistry. Just like any exercise, it shoukld be a regular routine. For example, the [](#ch-molecules) chapter explores the building blocks of biochemistry and there are many topics where review will be useful. Let us now discuss a class of reaction that is common in biochemistry and relate it to concepts from organic chemistry. Why is ATP the energy currency of the cell? the answer is in organic chemistry.
+
+(subsec-foundations-approach-chem)=
+### Chemical Instincts
+
+Biochemistry is a subject in the field of chemistry. You won’t need to master all of the reactions of organic chemistry to explore biochemistry, but you must embrace some of the basics and be able to use the vocabulary of organic chemistry.
+
+You will need to review organic chemistry to succeed in biochemistry. Don’t review it all at once—it took months for you to learn it the first time. Review it when you need it. Here, I have presented nomenclature and reactions that you have seen before. If the words are now unfamiliar, this is the time to look them up and review. Just review enough to understand the topic discussed here. When necessary, you will review more. By the end you will have been reminded of much of the chemistry, biology and math that you have previously mastered.
+
+:::{figure} images/02-reaction1A.png
+:label: fig-foundations-sn1substition
+:width: 100%
+:alt: SN1 Substitution of Alkyl Bromide
+**S{sub}`N`1 substitution** *of a tertiary alkyl bromide in cyclohexanol.* &#x2E3A; {span .bhw-small}`Scheme produced using *ChemDoodle* to draw the reaction. The image was transferred to *Affinity Designer* to add the curved arrows.`
+:::
+
+In [](#fig-foundations-sn1substition), I present a reaction that forms an ether link between two molecules to make a new, larger product. We start with 1-methyl-1-cyclohexanol and create an activated system by replacing the alcohol with bromine. We will then purify the new alkyl bromide and use it in the next step to make an ether link with another alcohol. Bromine is a good leaving group. When heated in cyclohexanol solvent, the 1-bromo-1-methylcyclohexane dissociates producing a tertiary carbocation intermediate. The high-energy carbocation intermediate is stabilized by the three alkyl substituents. This intermediate reacts quickly with the oxygen nucleophile of the cyclohexanol solvent. The immediate product is a strong acid that transfers the proton to the environment, represented in this scheme by the bromide ion side-product. This is an example of an $\rm S_N1$ reaction mechanism.
+
+:::{admonition} {sc}`A note for pedantic chemists`
+:class: bhw-aside dropdown
+:label: aside-foundations-ochem
+Yes, the goal of the reaction in [](#fig-foundations-sn1substition) could have been accomplished in a single pot. I am setting the scene for the discussion in [](#fig-foundations-atpsubstition), where we make an activated version of the initial alcohol, followed by the substitution. Consider how we used high-energy hydrobromic acid (manufactured using the power of coal and hydroelectric dams) to activate the molecule for the subsequent substitution. Where does the energy in ATP come from? That is a central idea of this course. Stay tuned!
+:::
+
+
+(subsec-foundations-approach-vocab)=
+### Chemical Vocabulary
+
+The vocabulary used above should enable you to follow the reaction diagram in [](#fig-foundations-sn1substition). Being able to understand how chemical reactions are described is the essential skill. Many Canadians can understand French, they just can’t speak it. I hope you have, at the very least, achieved this relationship with organic chemistry. Let us use the vocabulary of organic chemistry to follow a reaction we will see in biochemistry: using ATP to create an ether between two molecules as shown in [](#fig-foundations-atpsubstition).
+
+:::{figure} images/02-reaction1B.png
+:label: fig-foundations-atpsubstition
+:alt: ATP-Activated Synthesis of a Acetal
+**ATP Activation of ether synthesis**. *Here we see ATP used to enable the formation of an acetal linkage. This is the same group as the glycosidic bond between sugar units in starch. The phosphate is a good enough leaving group to depart in the active site of the enzyme that catalyzes this specific reaction.*  &#x2E3A; {span .bhw-small}`Scheme produced using *ChemDoodle* to draw the reaction. The image was transferred to *Affinity Designer* to add the curved arrows.`
+:::
+
+Much of the purpose of ATP in biochemistry is to transfer of a phosphate to an alcohol group to make a good leaving group (compare this to the activation of the alcohol group in [](#fig-foundations-sn1substition)). In the example presented in [](#fig-foundations-atpsubstition), tetrahydropyranol accepts a phosphate from ATP to give an activated tetrahydropyranol phosphate ester. Under the right conditions, the phosphate group can depart to produce a carbocation. It is stabilized by resonance donation of the electron-pair on the adjacent oxygen within the ring. The cation then rapidly reacts with the alcohol nucleophile to give the ether product. In this example, it is imagined that the acidic proton is captured by the phosphate ion.
+
+In biochemistry, we don’t see reactions performed in organic solvent. The reaction presented in [](#fig-foundations-atpsubstition) would most likely see the water solvent act as the nucleophile. However, in a cell, this reaction is catalyzed by an {sc}`enzyme` that holds the tetrahydropyranyl phosphate ester and the alcohol nucleophile in a site that excludes water and assists in the departure of the phosphate group. This enzyme-catalyzed reaction is so fast that other possible fates for the reactant are unimportant. We will see this chemistry used in the synthesis of glycogen, for example. We will be exploring enzymes and how they direct and control living chemistry later. Enzymes, and the reactions that they enable, are the major topic of this course.
+
+Both of the reactions above (Figures [{number}](#fig-foundations-sn1substition) and [{number}](#fig-foundations-atpsubstition)) are the same, in spirit. I will always be trying to make connections between the organic chemistry reactions you have already mastered and the chemistry we see in living systems. The vocabulary of organic chemistry will be required; it will help you to understand biochemistry. You will see many reactions, details of mechanisms, arrow pushing, and transition-state structures. These are how organic chemistry is described. But, I want you to focus on the big picture. You don’t need to memorize the acid-catalyzed mechanism of acetal hydrolysis; you do need to understand that the sugar structure requires that the chemistry happens at the carbon that has two single bonds to oxygen. That carbon is an acetal, and acetal chemistry explains sugar chemistry.
+
+:::{admonition} {sc}`A bad analogy`
+:class: bhw-funfact dropdown
+I love bad analogies and this book will be full of them. Here is a bad analogy to reassure you that reviewing everything you have done before is not as big a mountain to climb as it seems. Let us relate out recollection of organic chemistry to the idea or going to the opera.  
+
+Opera can be appreciated even if you only know enough Italian to get the gist of the story. Yes, the full details are available to me if I master the language, but I don’t need to speak Italian to cry at the end of Verdi’s *Rigoletto*. You'll cry too. Rigoletto was a worse tragic idiot than Hamlet, Romeo and Jack Tripper combined.
+
+We need to understand the vocabulary of organic chemistry, not be able to produce a plane for the synthesis of a valuable drug molecule. Don't overthink it. Focus on how and why reactions happen. What allows them? What drives them? 
+:::
+
+You will be a better biochemist if you are able to follow along with the chemistry. At every stage of this journey, we will be reviewing the organic chemistry that is involved in biochemistry and will always add more vocabulary when it becomes necessary.
+
+
 (sec-foundation-bio)=
 ## A Review of Biology
-
-Biology is the setting for biochemistry. The efforts of scientists to understand biology required an understanding of chemistry. What began as a project to investigate how sugar turned to alcohol in the lucrative beverage industry soon revealed that all life was linked by a shared chemical heritage. Biochemistry will reveal the deep truth of biology like no other course you have ever taken, This is why you took biology—so you could take biochemistry. Welcome home.
 
 ::::::{admonition} {sc}`Essential topics from your biology background`
 :class: bhw-deeper dropdown
@@ -416,6 +427,9 @@ Another experiment with an LLM system produced this list. Actually, it produced 
 
 OpenStax provides a textbook in introductory biology. If you need some review, consider“Biology” by Clark, Douglas and Choi. It can be found at <https://openstax.org/details/books/biology-2e> $\downarrow$
 :::::
+
+Biology is the setting for biochemistry. The efforts of scientists to understand biology required an understanding of chemistry. What began as a project to investigate how sugar turned to alcohol in the lucrative beverage industry soon revealed that all life was linked by a shared chemical heritage. Biochemistry will reveal the deep truth of biology like no other course you have ever taken, This is why you took biology—so you could take biochemistry. Welcome home.
+
 
 
 (sec-foundation-rev)=

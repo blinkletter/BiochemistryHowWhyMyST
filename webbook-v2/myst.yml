@@ -65,7 +65,14 @@ project:
   # is a folder; a long chapter is a landing page with child pages.
   toc:
     - file: index.md
-    - file: chapters/frontmatter/frontmatter.ipynb
+    - file: chapters/frontmatter/frontmatter.md
+      children:
+        - file: chapters/frontmatter/frontmatter-trypsin.ipynb
+          hidden: true
+        - file: chapters/frontmatter/frontmatter-enzymekinetics.ipynb
+          hidden: true
+        - file: chapters/frontmatter/frontmatter-ramachandran.ipynb
+          hidden: true
     - file: chapters/introduction/introduction.ipynb
     - file: chapters/foundations/foundations.md
     - title: Molecules
@@ -73,6 +80,9 @@ project:
         - file: chapters/molecules/molecules.md
           children:
             - file: chapters/molecules/elements.ipynb
+              children:
+                - file: chapters/molecules/elements-abundance.ipynb
+                  hidden: true
             - file: chapters/molecules/periodic-table.md
             - file: chapters/molecules/redox.md
             - file: chapters/molecules/bonds.md

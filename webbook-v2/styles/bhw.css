@@ -152,3 +152,27 @@ html.dark .bhw-colab a:first-child {
   margin-left: auto;
   margin-right: auto;
 }
+
+/* bhw-plot: show a notebook's PNG plot 450px wide (centred by the rule above;
+   it shrinks to fit narrow screens). Add the class where the plot appears:
+     in a figure (also one that embeds a cell):  :class: bhw-plot
+     in a notebook code cell:                    #| class: bhw-plot          */
+.bhw-plot-450 [data-name="safe-output-image"] img {
+  width: 450px;
+  max-width: 100%;
+  height: auto;
+}
+.bhw-plot-400 [data-name="safe-output-image"] img {
+  width: 400px;
+  max-width: 100%;
+  height: auto;
+}
+.bhw-plot-350 [data-name="safe-output-image"] img {
+  width: 350px;
+  max-width: 100%;
+  height: auto;
+}
+/* Hide the theme's "Source: <notebook>" line above notebook outputs embedded
+   in a markdown page; the figure legends link to the notebook pages instead.
+   (Targeted by data-name: the theme's own class on this line is malformed.) */
+[data-name="output-decoration-article"] > div:first-child { display: none; }

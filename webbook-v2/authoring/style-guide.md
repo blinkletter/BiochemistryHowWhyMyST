@@ -264,3 +264,7 @@ A paragraph or more of smaller text.
 :::
 
 HTML `<small>` does not work: MyST drops the tag and keeps the text at normal size. The PDF ignores the class and prints the text at normal size.
+
+
+
+&#x2E3A; {span .bhw-small}`
