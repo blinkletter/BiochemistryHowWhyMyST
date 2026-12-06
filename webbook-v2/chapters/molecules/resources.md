@@ -1,5 +1,5 @@
 ---
-title: Resources
+title: Resources 
 label: sec-molecules-res
 numbering:
   title:
@@ -17,17 +17,9 @@ numbering:
 % Images : chapters/molecules/images/
 % Labels : sec-molecules-*  fig-molecules-*  tab-molecules-*  eq-molecules-*
 
-(sec-maw-lastword)=
-## A Final Word
-
 This chapter was a review of a few selected topics from your previous chemistry and biology (and physics) courses. In the end, the key idea is that structure results in function. A $\ce{CH3}$ group adjacent to a carbonyl group is very different compared to the same next to an alcohol group. Placing acidic and basic groups in exactly the right location relative to a molecule can enable a reaction to happen much more easily compared to the when we rely only on random collisions. When we are thinking about this exact positioning, we are thinking about structure.
 
 Recalling your training in organic chemistry will allow you to interpret the structure and the reactivity of the molecules of biochemistry. Next, we will explore another subject that you already know; the chemistry of water. Water is the most important biomolecule and biochemistry is the most important subject that you will encounter in university. So try to contain your enthusiasm and consider the resources and notes below before you jump ahead into the water.
-
-(sec-maw-res)=
-## Resources
-
-Here, I will present resources to help you explore the topics in a chapter, should you be inspired to learn more.
 
 (subsec-maw-res-bib)=
 ### Bibliography
