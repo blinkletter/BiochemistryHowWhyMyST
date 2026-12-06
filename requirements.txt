@@ -1,0 +1,26 @@
+# Local Python environment for the MyST webbook (webbook-v2/).
+# Python 3.13, the version of the current Google Colab runtime (2026.10).
+# Set up / refresh with:  tools/setup-env.sh   (see ENV.md)
+
+# ---- MyST engine -------------------------------------------------------
+# The PyPI wrapper of the same mystmd the CI installs from npm (deploy.yml).
+# It runs on your Node.js (node >= 18 must be on PATH).
+mystmd>=1.15,<1.16
+
+# ---- Libraries the notebooks use, pinned to Colab's versions ------------
+# From https://github.com/googlecolab/backend-info/blob/main/pip-freeze.txt
+numpy==2.4.6
+pandas==2.2.3
+matplotlib==3.10.0
+plotly==5.24.1
+
+# ---- Installed by the notebooks themselves on Colab (%pip install) -------
+biopython
+py3Dmol
+
+# ---- Jupyter: to run the notebooks locally and let `myst` execute them ---
+# Not pinned to Colab's (older) kernel versions: Colab's front end is its own.
+ipykernel
+jupyter_server
+nbformat
+nbclient
