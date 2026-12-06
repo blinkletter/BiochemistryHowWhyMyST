@@ -1,0 +1,14 @@
+- Donald J. Cram – Biographical. (2026). Nobel Prize Outreach. <https://www.nobelprize.org/prizes/chemistry/1987/cram/biographical/>
+- Burns, B. P., Anitori, R., Butterworth, P., Henneberger, R., Goh, F., Allen, M. A., Ibañez-Peral, R., Bergquist, P. L., Walter, M. R., & Neilan, B. A. (2009). Modern Analogues and the Early History of Microbial Life. *Precambrian Res.*, *173*(1), 10–18. [10.1016/j.precamres.2009.05.006](https://doi.org/10.1016/j.precamres.2009.05.006)
+- Canfield, D. E. (2014). *Oxygen: A Four Billion Year History*. Princeton University Press. <https://press.princeton.edu/books/paperback/9780691270562/oxygen>
+- Catling, D. C., & Zahnle, K. J. (2020). The Archean Atmosphere. *Sci. Adv.*, *6*(9), eaax1420. [10.1126/sciadv.aax1420](https://doi.org/10.1126/sciadv.aax1420)
+- Davankov, V. A. (2020). Critical Review on the Origin of Atmospheric Oxygen: Where Is Organic Matter? *Planet. Space Sci.*, *190*, 105023. [10.1016/j.pss.2020.105023](https://doi.org/10.1016/j.pss.2020.105023)
+- Falkowski, P. G. (2015). *Life's Engines: How Microbes Made Earth Habitable*. Princeton University Press. <https://press.princeton.edu/books/hardcover/9780691155371/lifes-engines>
+- Fischer, W. W., Hemp, J., & Johnson, J. E. (2016). Evolution of Oxygenic Photosynthesis. *Annu. Rev. Earth Planet. Sci.*, *44*, 647–683. [10.1146/annurev-earth-060313-054810](https://doi.org/10.1146/annurev-earth-060313-054810)
+- Jensen, W. B. (2013). The Historical Origins of Stereochemical Line and Wedge Symbolism. *J. Chem. Educ.*, *90*(5), 676–677. [10.1021/ed200177u](https://doi.org/10.1021/ed200177u)
+- Lenton, T. M. (2003). The Coupled Evolution of Life and Atmospheric Oxygen. In Rothschild, L. J., & Lister, A. M. (Eds.), *Evolution on Planet Earth* (pp. 35–53). Academic Press. [10.1016/B978-012598655-7/50030-6](https://doi.org/10.1016/B978-012598655-7/50030-6)
+- Lyons, T. W., Tino, C. J., Fournier, G. P., Anderson, R. E., Leavitt, W. D., Konhauser, K. O., & Stüeken, E. E. (2024). Co‐evolution of Early Earth Environments and Microbial Life. *Nat. Rev. Microbiol.*, *22*(9), 572–586. [10.1038/s41579-024-01044-y](https://doi.org/10.1038/s41579-024-01044-y)
+- Partensky, F., Hess, W. R., & Vaulot, D. (1999). Prochlorococcus, a Marine Photosynthetic Prokaryote of Global Significance. *Microbiol. Mol. Biol. Rev.*, *63*, 106–127. [10.1128/mmbr.63.1.106-127.1999](https://doi.org/10.1128/mmbr.63.1.106-127.1999)
+- Pross, A. (2012). *What Is Life? How Chemistry Becomes Biology*. OUP Oxford.
+- Walton, C. R., Hao, J., Huang, F., Jenner, F. E., Williams, H., Zerkle, A. L., Lipp, A., Hazen, R. M., Peters, S. E., & Shorttle, O. (2023). Evolution of the Crustal Phosphorus Reservoir. *Sci. Adv.*, *9*(18), eade6923. [10.1126/sciadv.ade6923](https://doi.org/10.1126/sciadv.ade6923)
+- West, J. B. (2022). The Strange History of Atmospheric Oxygen. *Physiol. Rep.*, *10*, e15214. [10.14814/phy2.15214](https://doi.org/10.14814/phy2.15214)
