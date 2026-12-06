@@ -154,9 +154,10 @@ html.dark .bhw-colab a:first-child {
 }
 
 /* ---- Plotly plots: centre the plot in its output box. A Plotly figure has a
-   fixed width and otherwise sits at the left. (Plotly's own stylesheet sets
-   margin: 0 on every div in a plot, hence the long selector.) */
-.jp-RenderedPlotly .js-plotly-plot .plot-container .svg-container {
+   fixed width and otherwise sits at the left. The theme's output box is itself
+   the Plotly element (both classes on one div). Plotly's own stylesheet sets
+   margin: 0 on every div in a plot, hence the long selector. */
+.jp-RenderedPlotly.js-plotly-plot .plot-container .svg-container {
   margin-left: auto;
   margin-right: auto;
 }
