@@ -230,11 +230,11 @@ Label equations `eq-<chapter>-<name>` and refer to them with `[](#eq-style-gibbs
 
 ## Cross-references between pages
 
-Every label is global, so the same syntax works across pages: [](#ch-water), [](#sec-molecules-bonds-ionic), [](#fig-water-example). To link with your own words, write `[the bonds section](#sec-molecules-bonds)`: [the bonds section](#sec-molecules-bonds).
+Every label is global, so the same syntax works across pages: [](#ch-water), [](#sec-molecules-react), [](#sec-molecules-morefungroups). To link with your own words, write `[the bonds section](#sec-molecules-morefungroups)`: [the bonds section](#sec-molecules-morefungroups).
 
 ## Notebook pages
 
-A page can be a Jupyter notebook whose code cells make the plots, with the code hidden in the book and a Colab link at the top and in the captions. The example is `chapters/molecules/elements.ipynb` ([](#fig-molecules-elements-example)); how to do it is in STRUCTURE.md §10.
+A page can be a Jupyter notebook whose code cells make the plots, with the code hidden in the book and a Colab link at the top and in the captions. The example is `chapters/molecules/elements.ipynb` ([](#fig-03-water)); how to do it is in STRUCTURE.md §10.
 
 :::{div}
 :class: bhw-colab

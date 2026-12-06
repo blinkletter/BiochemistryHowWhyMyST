@@ -27,7 +27,7 @@ In biochemistry, we construct bonds using the valence bond model and visualize t
 (subsec-maw-bonds-ionic)=
 ### Ionic Bonding
 
-One observation in the periodic table is the trend in electronegativity. This is a measure of the affinity of an element for electrons. In general, electronegativity increase left-to-right and bottom-to-top on the table.[^WikiElectronegativity] Chlorine is much more electronegative than sodium and the electron will stay with the chloride anion. Nevertheless, rock salt is called “rock” for a reason. The formation of $\ce{NaCl}$ in the redox reaction presented in Section [](#sec-maw-ox) did not create any bonds. The chloride anion will not share any electrons with the sodium cation. The ions of $\ce{NaCl}$ can arrange in a crystal lattice of alternating charges. A separated ion is a very, very high-energy thing. There is a large preference for the oppositely charged ions to pair up in a crystal.
+One observation in the periodic table is the trend in electronegativity. This is a measure of the affinity of an element for electrons. In general, electronegativity increase left-to-right and bottom-to-top on the table.[^WikiElectronegativity] Chlorine is much more electronegative than sodium and the electron will stay with the chloride anion. Nevertheless, rock salt is called “rock” for a reason. The formation of $\ce{NaCl}$ in the redox reaction presented in Section [](#sec-molecules-redox) did not create any bonds. The chloride anion will not share any electrons with the sodium cation. The ions of $\ce{NaCl}$ can arrange in a crystal lattice of alternating charges. A separated ion is a very, very high-energy thing. There is a large preference for the oppositely charged ions to pair up in a crystal.
 
 :::{figure} images/AF-PaulingPlot.png
 :label: fig-03-electronegplot
@@ -114,7 +114,7 @@ Image was made using ChemDoodle.
 
 Polar bonds between hydrogen and oxygen or nitrogen can align dipoles to orient the weakly electropositive hydrogen toward the weakly electronegative heteroatom. This dipole-dipole interaction is weakly stabilizing. But these groups can have a further, stronger association—the {sc}`hydrogen bond`. A hydrogen bond results when the electron-dense oxygen or nitrogen of one group donates a small amount of electron density to the electron-poor hydrogen atom on the adjacent group. This relaxes the uneven electron density and results in lower energy because electrons hate each other.[^fn9] The energy required to separate the hydrogen bond is highly dependant on the situation, but can be ball-parked at about 20 kJ mol⁻¹.
 
-In water, we will see that ionic bonds have almost no importance. Ask the rock salt what happened to it in water. Hydrogen bonds, although weak, have an important role in enabling and organizing the associations of molecules in water. We will return to this subject in [](#sec-maw-water).
+In water, we will see that ionic bonds have almost no importance. Ask the rock salt what happened to it in water. Hydrogen bonds, although weak, have an important role in enabling and organizing the associations of molecules in water. We will return to this subject in [](#ch-water).
 
 (subsec-maw-bonds-activity)=
 ### Activity: Making Molecules

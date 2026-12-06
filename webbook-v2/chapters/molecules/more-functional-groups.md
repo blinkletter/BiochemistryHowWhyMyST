@@ -23,11 +23,11 @@ numbering:
 (sec-maw-morefungroups)=
 ## More Functional Groups
 
-In [](#sec-maw-hybridmo), we examined simple alkanes, which some would say have no functional groups. We drew the conclusion that the electrons in alkanes are in very low-energy $\sigma$-bonding molecular orbitals (MOs) and the anti-bonding MOs are very high in energy. They are out of the range of room temperature reactivity. Alkanes are considered to be nonreactive and make great solvents for chemistry.[^fn24]
+In [](#sec-molecules-hao), we examined simple alkanes, which some would say have no functional groups. We drew the conclusion that the electrons in alkanes are in very low-energy $\sigma$-bonding molecular orbitals (MOs) and the anti-bonding MOs are very high in energy. They are out of the range of room temperature reactivity. Alkanes are considered to be nonreactive and make great solvents for chemistry.[^fn24]
 
 We also explored the electronic structure to alkenes, our first functional group. They have a $\pi$-molecular orbital system. The bonding and anti-bonding MOs are at intermediate energies. Simple alkenes are at the limits of accessible reactivity, but can donate electrons into strong electrophiles such as activated molecular bromine or very strong acids. The structure of alkenes and alkanes could be predicted using VSEPR theory but the reason for their relative reactivity is best interpreted using MO theory.
 
-We then considered two more functional groups, alcohol groups and carbonyl groups, in [](#sec-maw-fungroups). The presence of the electronegative oxygen atoms lowers the energy level of the molecular orbitals and brings the $\pi$ anti-bonding MOs of the carbonyl group into the range of reactivity. Carbonyl groups are an electrophile that can accept electrons in bond-forming reactions. Oxygen atoms in molecules will have two lone pairs of electrons in non-bonding MOs that are near the midpoint in energy of the system and can be nucleophiles.
+We then considered two more functional groups, alcohol groups and carbonyl groups, in [](#sec-molecules-fungroups). The presence of the electronegative oxygen atoms lowers the energy level of the molecular orbitals and brings the $\pi$ anti-bonding MOs of the carbonyl group into the range of reactivity. Carbonyl groups are an electrophile that can accept electrons in bond-forming reactions. Oxygen atoms in molecules will have two lone pairs of electrons in non-bonding MOs that are near the midpoint in energy of the system and can be nucleophiles.
 
 We will discuss other functional groups as we move forward. Rather than explore each in this chapter, we will discuss each as we need them. To whet your appetite, here is an incomplete list of functional groups that you will encounter in biochemistry.
 
@@ -51,6 +51,6 @@ Image produced using Chemdoodle and edited with Affinity Publisher, see the [Ima
 - **Carboxylic Acid** A carbonyl group bonded to a hydroxyl group and another carbon group. The hydroxyl group is a much stronger acid in carboxylic acids compared to alcohols. In neutral water, carboxylic acids will have given up their proton to a base and will be negatively charged.
 - **Amine** A nitrogen atom connected to three other carbon or hydrogen atoms. The lone pair of the nitrogen atom is a stronger nucleophile than an alcohol group. It is also a base and can accept a proton from an acid. In neutral water, most amines will have accepted a proton from an acid and will be positively charged.
 
-There are many more functional groups to come. We will list more functional groups after discussing some reactions in [](#sec-maw-react). We can combine the functional groups above to make new groups like esters and amides, which we’ll see soon.
+There are many more functional groups to come. We will list more functional groups after discussing some reactions in [](#sec-molecules-react). We can combine the functional groups above to make new groups like esters and amides, which we’ll see soon.
 
 

@@ -20,7 +20,7 @@ numbering:
 % are its \subsections. Figure/table/equation numbers continue from the
 % previous page; only the chapter landing page sets `start: 1`.
 
-In [](#sec-maw-hybridmo) we were introduced to our first functional group, the alkene group. In [](#sec-maw-fungroups), we were introduced to two functional groups, alcohols and carbonyl groups and examined our first reaction, the addition of an alcohol nucleophile to a carbonyl group. In [](#sec-maw-morefungroups) we defined more functional groups. In [](#sec-maw-conjugation) we explored consequences of conjugation on molecular structure and reactivity. Now let us review reactions from your previous organic chemistry training that will enable us to combine the functional groups that we know to make new molecules containing new functional groups.
+In [](#sec-molecules-hao) we were introduced to our first functional group, the alkene group. In [](#sec-molecules-fungroups), we were introduced to two functional groups, alcohols and carbonyl groups and examined our first reaction, the addition of an alcohol nucleophile to a carbonyl group. In [](#sec-molecules-morefungroups) we defined more functional groups. In [](#sec-molecules-conjugation) we explored consequences of conjugation on molecular structure and reactivity. Now let us review reactions from your previous organic chemistry training that will enable us to combine the functional groups that we know to make new molecules containing new functional groups.
 
 ::::{aside}
 {sc}`Organic Chemistry Review`
