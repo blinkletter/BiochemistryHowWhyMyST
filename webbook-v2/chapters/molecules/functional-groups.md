@@ -152,7 +152,7 @@ By physically aligning everything with the electronic structure of the eventual 
 As we move forward in biochemistry, we will see many more reactions that you have seen already, and none that you have not. We will always pause to recall an example from your organic chemistry experience when we encounter a similar reaction in biochemistry. We will see the example that we just explored again when we discuss the chemistry of sugars.
 
 
-
+ 
 % Source : textbook/chapters/molecules.tex
 % Refs   : bibliography/molecules.bib (listed in myst.yml)
 % Images : chapters/molecules/images/

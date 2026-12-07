@@ -1,5 +1,5 @@
 ---
-title: Frontmatter
+title: Introduction
 label: ch-frontmatter
 numbering:
   title:
@@ -36,7 +36,7 @@ This book will be given to students as a free and open educational resource. How
 :label: fig-00-textbooks
 :width: 50%
 :alt: Biochemistry Textbook Covers
-**Better and much more famous textbooks for biochemistry.** *Here are the first editions of Lehninger (1970) and Stryer (1975). Keep your eye out in used bookstores for these classics.* &#x2E3A; {span .bhw-small}`Image of the covers of the first editions of Lehninger and Stryer are the [Open Library](https://openlibrary.org/books/OL58598508M/Biochemistry) and from [Abe Books](https://www.abebooks.com/9780716701743/Biochemistry-Stryer-Lubert-071670174X/plp). Both images were used without permission.`
+**Better and much more famous textbooks for biochemistry.** Here are the first editions of Lehninger (1970) and Stryer (1975). Keep your eye out in used bookstores for these classics. &#x2E3A; {span .bhw-small}`Image of the covers of the first editions of Lehninger and Stryer are the [Open Library](https://openlibrary.org/books/OL58598508M/Biochemistry) and from [Abe Books](https://www.abebooks.com/9780716701743/Biochemistry-Stryer-Lubert-071670174X/plp). Both images were used without permission.`
 :::
 
 **Lehninger**: 
@@ -55,7 +55,7 @@ The [LibreText project](https://commons.libretexts.org) has collected open educa
 :label: fig-00-librebooks
 :width: 50%
 :alt: LibreBooks options for textbooks
-**The LibreBooks project** *strives to provide open educational resources for university courses.*  &#x2E3A; {span .bhw-small}`Image obtained from the LibreBooks website on April 30, 2026. Used without permission, but ‘libre’ is in their name so I’m guessing they’re OK with it.`
+**The LibreBooks project** strives to provide open educational resources for university courses.  &#x2E3A; {span .bhw-small}`Image obtained from the LibreBooks website on April 30, 2026. Used without permission, but ‘libre’ is in their name so I’m guessing they’re OK with it.`
 :::
 
 One [collection of LibreText modules titled “Principles of Biochemistry”](https://bio.libretexts.org/Courses/Wheaton_College_Massachusetts/Principles_of_Biochemistry) is close to the scope I am aiming for with this book. I would have added a few select topics; to each his own.
@@ -100,7 +100,7 @@ As you progress through this course, you will notice that I use an approach that
 :label: fig-frontmatter-fig1sugars
 :width: 30%
 :alt: Visual representations of glucose
-**Visual representations of glucose**. *Glucose is shown in a dash-and-wedge, chair and Haworth projection notation. These three representations provide structural and chemical information.*  &#x2E3A; {span .bhw-small}`Scheme produced using *ChemDoodle*`
+**Visual representations of glucose**. Glucose is shown in a dash-and-wedge, chair and Haworth projection notation. These three representations provide structural and chemical information.  &#x2E3A; {span .bhw-small}`Scheme produced using *ChemDoodle*`
 :::
 
 To express chemical structures as Lewis diagrams, we will need software that can conveniently draw them. There are many free options available to students. The molecular diagrams in [](#fig-frontmatter-fig1sugars) were made using a program called [*Chemdoodle*](https://www.chemdoodle.com). It costs money. I suggest a free web tool called [*Ketcher*](https://lifescience.opensource.epam.com/KetcherDemoSA/index.html) for students. You can try it out in [](#fig-frontmatter-ketcher). Now that's interactive!
@@ -122,7 +122,7 @@ How could be express the structure of enormously large molecules such a proteins
 :label: fig-frontmatter-geis
 :width: 60%
 :alt: Trypsin by Irving Geis
-***Trypsin* by Irving Geis**. *Irving Geis’ 1974 drawing of the structure of* trypsin. *Scientists and artists have been making visualizations of biomolecules for more than half a century.* &#x2E3A; {span .bhw-small}`Modified from the original obtained from the [RCSB Irving Geis archives](https://pdb101.rcsb.org/sci-art/geis-archive/about).`
+***Trypsin* by Irving Geis**. Irving Geis’ 1974 drawing of the structure of* trypsin. *Scientists and artists have been making visualizations of biomolecules for more than half a century. &#x2E3A; {span .bhw-small}`Modified from the original obtained from the [RCSB Irving Geis archives](https://pdb101.rcsb.org/sci-art/geis-archive/about).`
 :::
 
 To visualize the 3-dimensional structure of larger molecules and investigate interactions between enzymes and their substrates, we will need to use molecular visualization tools designed for this purpose. Again, there are many free options available. See [Appendix A](#sec-tools-chemdraw) for more on free tools for representing molecules. The example image of *trypsin* in [](#fig-frontmatter-trypsin1) was made using a free tool called [UCSF Chimera](https://www.cgl.ucsf.edu/chimerax/).
@@ -131,7 +131,7 @@ To visualize the 3-dimensional structure of larger molecules and investigate int
 :label: fig-frontmatter-trypsin1
 :width: 50%
 :alt: Trypsin using ChimeraX
-**A visualization of *trypsin*** *made with UCSF ChimeraX in the style of Irving Geis.* &#x2E3A; {span .bhw-small}`Image produced using [*UCSF ChimeraX*](https://www.cgl.ucsf.edu/chimerax/).`
+**A visualization of *trypsin*** made with UCSF ChimeraX in the style of Irving Geis. &#x2E3A; {span .bhw-small}`Image produced using [*UCSF ChimeraX*](https://www.cgl.ucsf.edu/chimerax/).`
 :::
 
 
@@ -143,7 +143,7 @@ We can use computational tools to interpret these protein structures interactive
 :::{embed} #frontmatter-trypsin-viewer
 :remove-input: true
 :::
-**A visualization of *trypsin*.** *Using data from the [Protein Data Bank](https://www.rcsb.org/), we can use* Python *tools to visulaize datasets for protein structures.* *See the code that made this plot on [its notebook page](#sec-frontmatter-trypsin), or [open it in Colab](https://colab.research.google.com/github/blinkletter/BiochemistryHowWhyMyST/blob/main/webbook-v2/chapters/frontmatter/frontmatter-trypsin.ipynb) to change it.*
+**A visualization of *trypsin***. Using data from the [Protein Data Bank](https://www.rcsb.org/), we can use* Python *tools to visualize datasets for protein structures. See the code that made this plot on [its notebook page](#sec-frontmatter-trypsin), or [open it in Colab](https://colab.research.google.com/github/blinkletter/BiochemistryHowWhyMyST/blob/main/webbook-v2/chapters/frontmatter/frontmatter-trypsin.ipynb) to change it.
 ::::
 
 This web book will use mostly *py3Dmol* to present basic visualizations. When more sophisticated imagery is needed I will use *Chimera* to make the image and will include detailed instructions for those who want to follow along.
@@ -165,6 +165,7 @@ In [](#fig-frontmatter-plotly-example) shows an interactive plot demonstrating e
 ::::{figure}
 :label: fig-frontmatter-plotly-example
 :alt: Interactive plot of reaction rate against substrate concentration for an enzyme with a competitive inhibitor, with a slider for the inhibitor concentration
+:align: center
 :::{embed} #frontmatter-enzymekinetics-plot
 :remove-input: true
 :::

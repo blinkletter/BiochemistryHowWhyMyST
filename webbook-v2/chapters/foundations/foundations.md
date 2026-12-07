@@ -35,7 +35,7 @@ This course is not your first rodeo. You actually already have all the tools nee
 :width: 200px
 
 
-**Atlas never shrugged.** *With a proper foundation, you can accomplish mighty things. The titan Atlas bears the celestial sphere on his shoulders. Atlas stood at the western edge of the World (the straights of Gibraltar) and held up the sky to keep it from crashing down onto the Earth. He eventually became the Atlas Mountains of Morocco. The Atlantic Ocean is named after him. Don’t read too much Greek mythology, though. It is totally nsfw.* &#x2E3A; {span .bhw-small}`“Crouching Figure of Atlas” by Baldassarre Tommaso Peruzzi (1481-1536). Image from the Met Museum, New York. <https://www.metmuseum.org/art/collection/search/340471>, accessed April 30, 2026. Public domain.`
+**Atlas never shrugged.** With a proper foundation, you can accomplish mighty things. The titan Atlas bears the celestial sphere on his shoulders. Atlas stood at the western edge of the World (the straights of Gibraltar) and held up the sky to keep it from crashing down onto the Earth. He eventually became the Atlas Mountains of Morocco. The Atlantic Ocean is named after him. Don’t read too much Greek mythology, though. It is totally nsfw. &#x2E3A; {span .bhw-small}`“Crouching Figure of Atlas” by Baldassarre Tommaso Peruzzi (1481-1536). Image from the [Met Museum, New York.](https://www.metmuseum.org/art/collection/search/340471), accessed April 30, 2026. Public domain.`
 :::
 
 
@@ -327,7 +327,7 @@ You will need to review organic chemistry to succeed in biochemistry. Don’t re
 :label: fig-foundations-sn1substition
 :width: 100%
 :alt: SN1 Substitution of Alkyl Bromide
-**S{sub}`N`1 substitution** *of a tertiary alkyl bromide in cyclohexanol.* &#x2E3A; {span .bhw-small}`Scheme produced using *ChemDoodle* to draw the reaction. The image was transferred to *Affinity Designer* to add the curved arrows.`
+**S{sub}`N`1 substitution** of a tertiary alkyl bromide in cyclohexanol. &#x2E3A; {span .bhw-small}`Scheme produced using *ChemDoodle* to draw the reaction. The image was transferred to *Affinity Designer* to add the curved arrows.`
 :::
 
 In [](#fig-foundations-sn1substition), I present a reaction that forms an ether link between two molecules to make a new, larger product. We start with 1-methyl-1-cyclohexanol and create an activated system by replacing the alcohol with bromine. We will then purify the new alkyl bromide and use it in the next step to make an ether link with another alcohol. Bromine is a good leaving group. When heated in cyclohexanol solvent, the 1-bromo-1-methylcyclohexane dissociates producing a tertiary carbocation intermediate. The high-energy carbocation intermediate is stabilized by the three alkyl substituents. This intermediate reacts quickly with the oxygen nucleophile of the cyclohexanol solvent. The immediate product is a strong acid that transfers the proton to the environment, represented in this scheme by the bromide ion side-product. This is an example of an $\rm S_N1$ reaction mechanism.
@@ -347,7 +347,7 @@ The vocabulary used above should enable you to follow the reaction diagram in []
 :::{figure} images/02-reaction1B.png
 :label: fig-foundations-atpsubstition
 :alt: ATP-Activated Synthesis of a Acetal
-**ATP Activation of ether synthesis**. *Here we see ATP used to enable the formation of an acetal linkage. This is the same group as the glycosidic bond between sugar units in starch. The phosphate is a good enough leaving group to depart in the active site of the enzyme that catalyzes this specific reaction.*  &#x2E3A; {span .bhw-small}`Scheme produced using *ChemDoodle* to draw the reaction. The image was transferred to *Affinity Designer* to add the curved arrows.`
+**ATP Activation of ether synthesis**. Here we see ATP used to enable the formation of an acetal linkage. This is the same group as the glycosidic bond between sugar units in starch. The phosphate is a good enough leaving group to depart in the active site of the enzyme that catalyzes this specific reaction.  &#x2E3A; {span .bhw-small}`Scheme produced using *ChemDoodle* to draw the reaction. The image was transferred to *Affinity Designer* to add the curved arrows.`
 :::
 
 Much of the purpose of ATP in biochemistry is to transfer of a phosphate to an alcohol group to make a good leaving group (compare this to the activation of the alcohol group in [](#fig-foundations-sn1substition)). In the example presented in [](#fig-foundations-atpsubstition), tetrahydropyranol accepts a phosphate from ATP to give an activated tetrahydropyranol phosphate ester. Under the right conditions, the phosphate group can depart to produce a carbocation. It is stabilized by resonance donation of the electron-pair on the adjacent oxygen within the ring. The cation then rapidly reacts with the alcohol nucleophile to give the ether product. In this example, it is imagined that the acidic proton is captured by the phosphate ion.

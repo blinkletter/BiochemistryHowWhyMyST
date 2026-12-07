@@ -1,6 +1,7 @@
 ---
-title: From Atoms to Molecules to Reactions
-short_title: Molecules
+title: Organic Chemistry
+subtitle: From Atoms to Molecules to Reactions
+short_title: Organic Chemistry
 label: ch-molecules
 numbering:
   title:
@@ -52,13 +53,13 @@ You will find that the topics presented in the pages of this chapter are mostly 
 (sec-molecules-plan)=
 ## Lesson Plan
 
-Atoms can be combined into molecules and these stable arrangements of nuclei and electrons can change. The energies of each arrangement and the path for changes define how chemistry works. In many ways, biochemistry is a simpler subset of the general and organic chemistry that you have already mastered. Almost everything in this course is from the top two rows of the periodic table and all the reactions must happen in water. We will begin with atoms and end with simplest biomolecule, water.
+Atoms can be combined into molecules and these stable arrangements of nuclei and electrons can change. The energies of each arrangement and the path for changes define how chemistry works. In many ways, biochemistry is a simpler subset of the general and organic chemistry that you have already mastered. Almost everything in this course is from the top two rows of the periodic table and all the reactions must happen in water. We will begin with atoms and end with the simplest biomolecule, water.
 
 :::{figure} images/AA-visualization-of-water.png
 :label: fig-03-water
 :alt: Water in water
 :width: 200px
-**A visualization of water as a liquid**. *Water is the defining biomolecule of life on Earth. It is the solvent for all biochemical reactions, and a participant in many.* &#x2E3A; {span .bhw-small}`Image produced using *UCSF ChimeraX*.
+**A visualization of water as a liquid**. Water is the defining biomolecule of life on Earth. It is the solvent for all biochemical reactions, and a participant in many. &#x2E3A; {span .bhw-small}`Image produced using *UCSF ChimeraX*.`
 :::
 
 

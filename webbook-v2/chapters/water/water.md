@@ -1,6 +1,7 @@
 ---
-title: Into Water
-short_title: Water
+title: Water
+subtitle: The Most Important Molecule
+short_title: Water TBA
 label: ch-water
 numbering:
   title:

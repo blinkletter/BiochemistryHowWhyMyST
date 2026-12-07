@@ -24,7 +24,7 @@ project:
     - ../bibliography/molecules.bib      # chapters/molecules
     - ../bibliography/water.bib          # chapters/water
     - ../bibliography/tools.bib          # appendix/tools
-
+    - ../bibliography/_template.bib
   # ---- Numbering ---------------------------------------------------------
   # Chapters are numbered from their page titles (1, 2, ...), sections from
   # the headings (2.1, 2.1.1). Figures, tables and equations get a chapter
@@ -65,16 +65,18 @@ project:
   # is a folder; a long chapter is a landing page with child pages.
   toc:
     - file: index.md
-    - file: chapters/frontmatter/frontmatter.md
+    - title: Getting Started
       children:
-        - file: chapters/frontmatter/frontmatter-trypsin.ipynb
-          hidden: true
-        - file: chapters/frontmatter/frontmatter-enzymekinetics.ipynb
-          hidden: true
-        - file: chapters/frontmatter/frontmatter-ramachandran.ipynb
-          hidden: true
-    - file: chapters/introduction/introduction.ipynb
-    - file: chapters/foundations/foundations.md
+        - file: chapters/frontmatter/frontmatter.md
+          children:
+            - file: chapters/frontmatter/frontmatter-trypsin.ipynb
+              hidden: true
+            - file: chapters/frontmatter/frontmatter-enzymekinetics.ipynb
+              hidden: true
+            - file: chapters/frontmatter/frontmatter-ramachandran.ipynb
+              hidden: true
+        - file: chapters/introduction/introduction.md
+        - file: chapters/foundations/foundations.md
     - title: Molecules
       children:
         - file: chapters/molecules/molecules.md
@@ -97,6 +99,25 @@ project:
             - file: chapters/molecules/kinetics.md
             - file: chapters/molecules/resources.md
         - file: chapters/water/water.md
+        - file: chapters/sugars/sugars.md
+        - file: chapters/lipids/lipids.md
+        - file: chapters/aminoacids/aminoacids.md
+        - file: chapters/nucleotides/nucleotides.md
+        - file: chapters/combinations/combinations.md
+    - title: Materials
+      children:
+        - file: chapters/polysaccharides/polysaccharides.md
+        - file: chapters/proteins/proteins.md
+        - file: chapters/membranes/membranes.md
+        - file: chapters/dnarna/dnarna.md
+        - file: chapters/hybrid/hybrid.md
+    - title: Machinery
+      children:
+        - file: chapters/enzymes/enzymes.md
+        - file: chapters/bioenergetics/bioenergetics.md
+        - file: chapters/regulation/regulation.md
+        - file: chapters/signaling/signaling.md
+        - file: chapters/motion/motion.md
     - title: Appendices
       children:
         - file: appendix/tools/tools.md
