@@ -20,27 +20,27 @@ numbering:
 % are its \subsections. Figure/table/equation numbers continue from the
 % previous page; only the chapter landing page sets `start: 1`.
 
-TODO
+> In biochemistry, we construct bonds using the valence bond model and visualize the electrons around elements with Lewis structure diagrams. A simple set of rules explains most structures and reactions in biochemistry. 
 
-In biochemistry, we construct bonds using the valence bond model and visualize the electrons around elements with Lewis structure diagrams. A simple set of rules explains most structures and reactions in biochemistry. But first, we will consider a connection that is not a bond—the ionic bond (it’s not a bond).
+First, we will consider a connection that is not a bond—the ionic bond (it’s not a bond).
 
 (subsec-maw-bonds-ionic)=
 ### Ionic Bonding
 
 One observation in the periodic table is the trend in electronegativity. This is a measure of the affinity of an element for electrons. In general, electronegativity increase left-to-right and bottom-to-top on the table.[^WikiElectronegativity] Chlorine is much more electronegative than sodium and the electron will stay with the chloride anion. Nevertheless, rock salt is called “rock” for a reason. The formation of $\ce{NaCl}$ in the redox reaction presented in Section [](#sec-molecules-redox) did not create any bonds. The chloride anion will not share any electrons with the sodium cation. The ions of $\ce{NaCl}$ can arrange in a crystal lattice of alternating charges. A separated ion is a very, very high-energy thing. There is a large preference for the oppositely charged ions to pair up in a crystal.
 
-:::{figure} images/AF-PaulingPlot.png
+::::{figure}
 :label: fig-03-electronegplot
 :alt: Electronegativity Trends in the Periodic table
-{sc}`Electronegativity trends` across the rows of the periodic table.
-
-A plot of Pauling electronegativity values along the periodic table. The common elements found in biomolecules are highlighted in green; the essential trace elements in red; and important salt ions in blue.
-
-Pauling electronegativity values were sourced from Wikipedia.[^WikiElectronegativity] and are also available in [Chapter 4.2](https://openstax.org/books/chemistry-atoms-first-2e/pages/4-2-covalent-bonding) of “[Chemistry: Atoms First](https://openstax.org/details/books/chemistry-atoms-first-2e)” by Flowers et al. at OpenStax. I created this image using *MatPlotLib* and edited it in Affinity Publisher. For instructions creating this plot, see the [Images Web Book](https://blinkletter.github.io/BiochemistryHowWhyImages/).
+:align: center
+:::{embed} #fig-molecules-bonds-electroneg-interactive
+:remove-input: true
 :::
+**Electronegativity trends across the rows of the periodic table**. A plot of Pauling electronegativity values along the periodic table. The common elements found in biomolecules are highlighted in green; the essential trace elements in red; and important salt ions in blue. Hover over an element to see its name and its Pauling and Allen electronegativities. See the code that made this plot on [its notebook page](#sec-molecules-bonds-electronegativity), or [open it in Colab](https://colab.research.google.com/github/blinkletter/BiochemistryHowWhyMyST/blob/main/webbook-v2/chapters/molecules/bonds-electronegativity.ipynb) to change it.
+::::
 
-::::{aside}
-{sc}`General Chemistry Review`
+::::{admonition} {sc}`Review of general chemistry`
+:class: bhw-deeper dropdown
 
 The subjects of [ionic bonds](https://openstax.org/books/chemistry-atoms-first-2e/pages/4-1-ionic-bonding) and [covalent bonds](https://openstax.org/books/chemistry-atoms-first-2e/pages/4-2-covalent-bonding) are discussed in [chapter 4](https://openstax.org/books/chemistry-atoms-first-2e/pages/4-introduction) of “[Chemistry: Atoms First](https://openstax.org/details/books/chemistry-atoms-first-2e)” by Flowers et al. at OpenStax.
 ::::
@@ -50,12 +50,11 @@ The energy to break up the ions in a salt crystal, the {sc}`lattice energy`, is 
 :::{figure} images/AG-Ionicbonds.png
 :label: fig-03-sodiumchlorineboom
 :alt: Ionic Bonding in NaCl
-{sc}`Ionic bonding in` $\ce{NaCl}$.
-
-Separating a pair of ions in gas phase take a large amount of energy. It takes even more energy to separate ions from a crystal lattice. Water is highly polar and can provide similar electrostatic stabilization compared to the crystal lattice and many ionic solids easily dissociate in water. In organic solvent, separating the ions takes a large amount of energy. We will see that effect in the non-polar environment present in the centre of many proteins.
-
-Image was made using ChemDoodle and then edited the image with Affinity Publisher.
+:width: 550px
+**Ionic bonding in $\ce{NaCl}$**. Separating a pair of ions in gas phase take a large amount of energy. It takes even more energy to separate ions from a crystal lattice. Water is highly polar and can provide similar electrostatic stabilization compared to the crystal lattice and many ionic solids easily dissociate in water. In organic solvent, separating the ions takes a large amount of energy. We will see that effect in the non-polar environment present in the centre of many proteins. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and then edited the image with Affinity Publisher.`
 :::
+
+
 
 (subsec-maw-bonds-covalent)=
 ### Covalent Bonding
@@ -65,11 +64,8 @@ A bond can be imagined as a pair of electrons that is being shared between the a
 :::{figure} images/AH-methanecovalent2.png
 :label: fig-03-covalentmethane
 :alt: Covalent Bonds in Methane
-{sc}`Covalent bonds in methane`
-
-The valence electrons of hydrogen and carbon pair up perfectly in $\ce{CH4}$.
-
-Image was made using ChemDoodle and then edited the image with Affinity Publisher.
+:width: 500px
+**Covalent bonds in methane**. The valence electrons of hydrogen and carbon pair up perfectly in $\ce{CH4}$. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and then edited the image with Affinity Publisher.`
 :::
 
 In Figure [{number}](#fig-03-covalentmethane), the structure of methane is shown in the classic Lewis dot structure as well as other versions of the Lewis structure. The Kekulé style is named after August Kekulé, who first drew atoms connected by lines long before electrons were discovered. Donald Cram popularized the “dash and wedge” style that denotes relative positions of atoms in 3D space. The tetrahedron reveals the tetrahedral structure of methane.
@@ -77,8 +73,8 @@ In Figure [{number}](#fig-03-covalentmethane), the structure of methane is show
 (subsec-maw-bonds-polar)=
 ### Polar Covalent Bonding
 
-::::{aside}
-{sc}`General Chemistry Review`
+::::{admonition} {sc}`Review of general chemistry`
+:class: bhw-deeper dropdown
 
 The subject of [polar bonds](https://openstax.org/books/chemistry-atoms-first-2e/pages/4-6-molecular-structure-and-polarity) and the net polarity of a molecule is discussed in [chapter 4](https://openstax.org/books/chemistry-atoms-first-2e/pages/4-introduction) of “[Chemistry: Atoms First](https://openstax.org/details/books/chemistry-atoms-first-2e)” by Flowers et al. at OpenStax. [Intermolecular forces](https://openstax.org/books/chemistry-atoms-first-2e/pages/10-1-intermolecular-forces) in solution, such as van der Waals, dipole-dipole, ion interactions and hydrogen-bonding forces are discussed in [chapter 10](https://openstax.org/books/chemistry-atoms-first-2e/pages/10-introduction).
 ::::
@@ -88,13 +84,8 @@ Oxygen can share electrons with hydrogen or carbon and make a covalent bond. Oxy
 :::{figure} images/AI-waterpolarbond2.png
 :label: fig-03-polarcovalentbonds
 :alt: Polar Covalent Bonds
-{sc}`Polar Covalent Bonds`
-
-Oxygen is more electronegative than hydrogen and the $\ce{O-H}$ bonds of water are highly polar.
-
-Observe that in the Kekulé style we often do not show the lone pairs.
-
-Image was made using ChemDoodle and then edited the image with Affinity Publisher.
+:width: 500px
+**Polar Covalent Bonds**. Oxygen is more electronegative than hydrogen and the $\ce{O-H}$ bonds of water are highly polar. Observe that in the Kekulé style we often do not show the lone pairs. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and then edited the image with Affinity Publisher.`
 :::
 
 The slight difference in charge means that the bond generates a weak electric field called a {sc}`dipole`. The dipoles of several polar bonds in a molecule will add up to a {sc}`net dipole` for a molecule. Assuming that the dipoles do not cancel out, the molecule will have a net electric field that will result in weak attractive forces between other dipoles, just like a bag of magnets might all stick together.[^fn8] The dissociation energies for the $\ce{C-O}$ and $\ce{O-H}$ polar bonds in methanol are 385 kJ mol⁻¹ and 440 kJ mol⁻¹, respectively. The $\ce{O-H}$ bond is slightly stronger than the $\ce{C-H}$ bond. This has been interpreted as the weak opposite charges adding some extra attractive force between the atoms, but the real answer is more complicated.
@@ -102,15 +93,12 @@ The slight difference in charge means that the bond generates a weak electric fi
 (subsec-maw-bonds-dipoles)=
 ### Dipoles and Hydrogen Bonds
 
-::::{aside}
 :::{figure} images/AJ-waterHbonds.png
 :label: fig-03-hydrogenbondswater
 :alt: Hydrogen Bonding
-{sc}`Hydrogen bonding in water`. Each molecule has two lone pairs that can accept H-bonds and two $\ce{O-H}$ bonds that can donate H-bonds. An extensive network of H-bonds defines the physical properties of water.
-
-Image was made using ChemDoodle.
+:width: 175px
+**Hydrogen bonding in water**. Each molecule has two lone pairs that can accept H-bonds and two $\ce{O-H}$ bonds that can donate H-bonds. An extensive network of H-bonds defines the physical properties of water. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle.`
 :::
-::::
 
 Polar bonds between hydrogen and oxygen or nitrogen can align dipoles to orient the weakly electropositive hydrogen toward the weakly electronegative heteroatom. This dipole-dipole interaction is weakly stabilizing. But these groups can have a further, stronger association—the {sc}`hydrogen bond`. A hydrogen bond results when the electron-dense oxygen or nitrogen of one group donates a small amount of electron density to the electron-poor hydrogen atom on the adjacent group. This relaxes the uneven electron density and results in lower energy because electrons hate each other.[^fn9] The energy required to separate the hydrogen bond is highly dependant on the situation, but can be ball-parked at about 20 kJ mol⁻¹.
 
@@ -123,8 +111,8 @@ This activity will review the rules of valence bond theory, Lewis structure diag
 
 You will recall that covalent bonds can be predicted using valence bond theory. Every atom needs four pairs of electrons around it (the octet rule) and hydrogen needs a single pair.
 
-::::{aside}
-{sc}`Organic Chemistry Review`
+::::{admonition} {sc}`Review of organic chemistry`
+:class: bhw-deeper dropdown
 
 The subjects of [bonds in molecules](https://openstax.org/books/organic-chemistry/pages/1-4-development-of-chemical-bonding-theory), [polar covalent bonds](https://openstax.org/books/organic-chemistry/pages/2-1-polar-covalent-bonds-and-electronegativity), and [dipoles](https://openstax.org/books/organic-chemistry/pages/2-2-polar-covalent-bonds-and-dipole-moments) are discussed in [chapter 1](https://openstax.org/books/organic-chemistry/pages/1-why-this-chapter) and [chapter 2](https://openstax.org/books/organic-chemistry/pages/2-why-this-chapter) of “[Organic Chemistry](https://openstax.org/details/books/organic-chemistry)” by McMurry at OpenStax.
 ::::
@@ -133,18 +121,15 @@ In this activity, we will consider ammonia ($\ce{NH3}$). Nitrogen has five valen
 
 :::{figure} images/AK-ammoniabonds.png
 :label: fig-03-activitylewisstructure
+:width: 400px
 :alt: Activity: Lewis Structure
-{sc}`Making molecules`.
-
-A nitrogen atom and three hydrogen atoms are combined to make ammonia. The Lewis structure and VSEPR theory reveal the electronic structure and shape of the molecule. By applying electronegativity, we can identify polar bonds and the dipole moment of the molecule. Hydrogen bonding acceptors and donors are identified.
-
-Image was made using ChemDoodle and then edited the image with Affinity Publisher.
+**Making molecules**. A nitrogen atom and three hydrogen atoms are combined to make ammonia. The Lewis structure and VSEPR theory reveal the electronic structure and shape of the molecule. By applying electronegativity, we can identify polar bonds and the dipole moment of the molecule. Hydrogen bonding acceptors and donors are identified. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and then edited the image with Affinity Publisher.`
 :::
 
 Important features have been revealed. Ammonia is polar. We know the relative positions of the atoms. Ammonia has a lone pair; you will recall that a lone pair could push toward the nucleus of another atom to make a new bond (we would say that it is a nucleophile). The lone pair could also participate in a hydrogen bond with a $\ce{N-H}$ or $\ce{O-H}$ hydrogen bond donor, and we would call it a hydrogen bond acceptor. Speaking of H-bonds, ammonia has three $\ce{N-H}$ bonds that can be H-bond donors.
 
-::::{aside}
-{sc}`General Chemistry Review`
+::::{admonition} {sc}`Review of general chemistry`
+:class: bhw-deeper dropdown
 
 The subjects of [valence bond theory](https://openstax.org/books/chemistry-atoms-first-2e/pages/5-1-valence-bond-theory), [hybrid atomic orbitals](https://openstax.org/books/chemistry-atoms-first-2e/pages/5-2-hybrid-atomic-orbitals), [double & triple bonds](https://openstax.org/books/chemistry-atoms-first-2e/pages/5-3-multiple-bonds), and [molecular orbitals](https://openstax.org/books/chemistry-atoms-first-2e/pages/5-4-molecular-orbital-theory), are discussed in [chapter 5](https://openstax.org/books/chemistry-atoms-first-2e/pages/5-introduction) of “[Chemistry: Atoms First](https://openstax.org/details/books/chemistry-atoms-first-2e)” by Flowers et al. at OpenStax. The treatment of these topics is a general one, suitable for both organic and inorganic chemistry. An organic chemistry textbook would have a view focussed more on the second row elements.
 ::::

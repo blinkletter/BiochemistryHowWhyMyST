@@ -34,8 +34,6 @@ You have explored everything in this chapter before, but I want to express these
 This chapter is divided into the following sections:
 
 - [](#sec-molecules-elements)
-- [](#sec-molecules-periodic)
-- [](#sec-molecules-redox)
 - [](#sec-molecules-bonds)
 - [](#sec-molecules-mo)
 - [](#sec-molecules-hao)
