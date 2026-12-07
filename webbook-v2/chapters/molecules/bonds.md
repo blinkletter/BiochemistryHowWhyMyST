@@ -45,13 +45,13 @@ One observation in the periodic table is the trend in electronegativity. This is
 The subjects of [ionic bonds](https://openstax.org/books/chemistry-atoms-first-2e/pages/4-1-ionic-bonding) and [covalent bonds](https://openstax.org/books/chemistry-atoms-first-2e/pages/4-2-covalent-bonding) are discussed in [chapter 4](https://openstax.org/books/chemistry-atoms-first-2e/pages/4-introduction) of “[Chemistry: Atoms First](https://openstax.org/details/books/chemistry-atoms-first-2e)” by Flowers et al. at OpenStax.
 ::::
 
-The energy to break up the ions in a salt crystal, the {sc}`lattice energy`, is 788 kJ mol⁻¹. The energy to separate a $\ce{NaCl}$ pair in gas phase is 590 kJ mol⁻¹. This is a very strong connection and is sometimes called an {sc}`ionic bond`. It’s not a bond though; it is a favourable association that can be out-competed by a better offer. We will soon see that water can provide similar interaction energies for the ions and allow them to separate into aqueous solution.
+The energy to break up the ions in a salt crystal, the {sc}`lattice energy`, is 788 kJ mol⁻¹. The energy to separate a $\ce{NaCl}$ pair in gas phase is 590 kJ mol⁻¹ (see [](#fig-03-sodiumchlorineboom)). This is a very strong connection and is sometimes called an {sc}`ionic bond`. It’s not a bond though; it is a favourable association that can be out-competed by a better offer. We will soon see that water can provide similar interaction energies for the ions and allow them to separate into aqueous solution. Water is highly polar and can provide similar electrostatic stabilization compared to the crystal lattice, and many ionic solids easily dissociate in water. Organic solvent is generally much less polar compared to water and separating the ions takes a large amount of energy. We will see that effect in the non-polar environment present in the centre of many proteins.
 
 :::{figure} images/AG-Ionicbonds.png
 :label: fig-03-sodiumchlorineboom
 :alt: Ionic Bonding in NaCl
-:width: 550px
-**Ionic bonding in $\ce{NaCl}$**. Separating a pair of ions in gas phase take a large amount of energy. It takes even more energy to separate ions from a crystal lattice. Water is highly polar and can provide similar electrostatic stabilization compared to the crystal lattice and many ionic solids easily dissociate in water. In organic solvent, separating the ions takes a large amount of energy. We will see that effect in the non-polar environment present in the centre of many proteins. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and then edited the image with Affinity Publisher.`
+:width: 60%
+**Ionic bonding in $\ce{NaCl}$**. Separating a pair of ions in gas phase take a large amount of energy. It takes even more energy to separate ions into gas phase from a crystal lattice.  &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and then edited with Affinity Publisher.`
 :::
 
 
@@ -64,8 +64,8 @@ A bond can be imagined as a pair of electrons that is being shared between the a
 :::{figure} images/AH-methanecovalent2.png
 :label: fig-03-covalentmethane
 :alt: Covalent Bonds in Methane
-:width: 500px
-**Covalent bonds in methane**. The valence electrons of hydrogen and carbon pair up perfectly in $\ce{CH4}$. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and then edited the image with Affinity Publisher.`
+:width: 85%
+**Covalent bonds in methane**. The valence electrons of hydrogen and carbon pair up perfectly in $\ce{CH4}$. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and then edited with Affinity Publisher.`
 :::
 
 In Figure [{number}](#fig-03-covalentmethane), the structure of methane is shown in the classic Lewis dot structure as well as other versions of the Lewis structure. The Kekulé style is named after August Kekulé, who first drew atoms connected by lines long before electrons were discovered. Donald Cram popularized the “dash and wedge” style that denotes relative positions of atoms in 3D space. The tetrahedron reveals the tetrahedral structure of methane.
@@ -84,8 +84,8 @@ Oxygen can share electrons with hydrogen or carbon and make a covalent bond. Oxy
 :::{figure} images/AI-waterpolarbond2.png
 :label: fig-03-polarcovalentbonds
 :alt: Polar Covalent Bonds
-:width: 500px
-**Polar Covalent Bonds**. Oxygen is more electronegative than hydrogen and the $\ce{O-H}$ bonds of water are highly polar. Observe that in the Kekulé style we often do not show the lone pairs. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and then edited the image with Affinity Publisher.`
+:width: 85%
+**Polar Covalent Bonds**. Oxygen is more electronegative than hydrogen and the $\ce{O-H}$ bonds of water are highly polar. Observe that in the Kekulé style we often do not show the lone pairs. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and then edited with Affinity Publisher.`
 :::
 
 The slight difference in charge means that the bond generates a weak electric field called a {sc}`dipole`. The dipoles of several polar bonds in a molecule will add up to a {sc}`net dipole` for a molecule. Assuming that the dipoles do not cancel out, the molecule will have a net electric field that will result in weak attractive forces between other dipoles, just like a bag of magnets might all stick together.[^fn8] The dissociation energies for the $\ce{C-O}$ and $\ce{O-H}$ polar bonds in methanol are 385 kJ mol⁻¹ and 440 kJ mol⁻¹, respectively. The $\ce{O-H}$ bond is slightly stronger than the $\ce{C-H}$ bond. This has been interpreted as the weak opposite charges adding some extra attractive force between the atoms, but the real answer is more complicated.
@@ -121,10 +121,11 @@ In this activity, we will consider ammonia ($\ce{NH3}$). Nitrogen has five valen
 
 :::{figure} images/AK-ammoniabonds.png
 :label: fig-03-activitylewisstructure
-:width: 400px
+:width: 70%
 :alt: Activity: Lewis Structure
-**Making molecules**. A nitrogen atom and three hydrogen atoms are combined to make ammonia. The Lewis structure and VSEPR theory reveal the electronic structure and shape of the molecule. By applying electronegativity, we can identify polar bonds and the dipole moment of the molecule. Hydrogen bonding acceptors and donors are identified. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and then edited the image with Affinity Publisher.`
+**Making molecules**. A nitrogen atom and three hydrogen atoms are combined to make ammonia. The Lewis structure and VSEPR theory reveal the electronic structure and shape of the molecule. By applying electronegativity, we can identify polar bonds and the dipole moment of the molecule. Hydrogen bonding acceptors and donors are identified. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and then edited with Affinity Publisher.`
 :::
+
 
 Important features have been revealed. Ammonia is polar. We know the relative positions of the atoms. Ammonia has a lone pair; you will recall that a lone pair could push toward the nucleus of another atom to make a new bond (we would say that it is a nucleophile). The lone pair could also participate in a hydrogen bond with a $\ce{N-H}$ or $\ce{O-H}$ hydrogen bond donor, and we would call it a hydrogen bond acceptor. Speaking of H-bonds, ammonia has three $\ce{N-H}$ bonds that can be H-bond donors.
 

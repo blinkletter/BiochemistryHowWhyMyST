@@ -36,7 +36,7 @@ All living things rely on a surrounding environment that is far from equilibrium
 (subsec-intro-story-catastrophe)=
 ### The Oxygen Catastrophe
 
-What enabled the chemistry of life on Earth to progress past the single-cell stage and fundamentally altered the planet’s geology was the arrival of oxygenic photosynthesis. Three billion years ago, the ability to harness sunlight’s energy to rip electrons from water appeared. This process produced both the energy and the reducing power required to fix atmospheric carbon dioxide and nitrogen gas into the molecules and materials of life. The waste product is oxygen gas.[^refwest]
+What enabled the chemistry of life on Earth to progress past the single-cell stage and fundamentally altered the planet’s geology was the arrival of oxygenic photosynthesis. Three billion years ago, the ability to harness sunlight’s energy to rip electrons from water appeared. This process produced both the energy and the reducing power required to fix atmospheric carbon dioxide and nitrogen gas into the molecules and materials of life. The waste product is oxygen gas. {cite:p}`West2022`
 
 :::{figure}images/Prochlorococcus_marinus.jpg
 :label: fig-introduction-prochlorococcus
@@ -47,7 +47,7 @@ What enabled the chemistry of life on Earth to progress past the single-cell sta
 **Prochlorococcus marinus**: No living thing has influenced the Earth’s geological history more than cyanobacteria. Below is a micrograph of *prochlorococcus*, perhaps the most significant contributor to oxygen production in the present day. It’s so small that it was not discovered until 1980. {cite:p}`Partensky1999` &#x2E3A; {span .bhw-small}`Image of *prochlorococcus* accessed on April 2, 2026 from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Prochlorococcus_marinus.jpg). Licence: [CC-0](https://creativecommons.org/public-domain/cc0/)`
 :::
 
-It took more than two billion years for the waste oxygen to rust the iron out of the oceans and oxidize everything else on the surface of the Earth, such as the oxidation of hydrogen sulphide to make sulphates. Along the way, the environment was greatly altered, and the older forms of living chemistry had to adapt or die out. This change is often called the “Great Oxygen Catastrophe.” The old world was destroyed by toxic oxygen and remade. Simultaneously, atmospheric greenhouse gases were converted to biomass, which was deposited on the ocean floor. The Earth cooled and entered a period of global ice ages that lasted a hundred million years. Living chemistry froze the whole planet solid (perhaps more than once).[^refFischer]
+It took more than two billion years for the waste oxygen to rust the iron out of the oceans and oxidize everything else on the surface of the Earth, such as the oxidation of hydrogen sulphide to make sulphates. Along the way, the environment was greatly altered, and the older forms of living chemistry had to adapt or die out. This change is often called the “Great Oxygen Catastrophe.” The old world was destroyed by toxic oxygen and remade. Simultaneously, atmospheric greenhouse gases were converted to biomass, which was deposited on the ocean floor. The Earth cooled and entered a period of global ice ages that lasted a hundred million years. Living chemistry froze the whole planet solid (perhaps more than once). {cite:p}`Fischer2016`
 
 Early archaic life could only exist in places where the Earth served up chemical energy. Later, photosynthetic organisms, which could live anywhere the sun shines, spread across the surface of all the oceans and the world was covered in biological waste, including an oxygen atmosphere. The whole world wanted to burn, and aerobic life forms evolved to help make that happen. The power of oxidative metabolism produced enormous amounts of biological energy, enabling cells to combine into multicellular, mobile organisms. Life exploded and imploded several times along the way.
 
@@ -56,14 +56,20 @@ Early archaic life could only exist in places where the Earth served up chemical
 
 Oxygen should never have built up to the extent we see today. In photosynthesis, water is converted to oxygen and carbon dioxide is fixed to make biomolecules; aerobic organisms should quickly use that oxygen to consume the biomass and generate energy, returning the $\ce{CO2}$. We should see a closed loop where oxygen is produced and consumed at equal rates. Here we see the consequence of geology upon biochemistry. The biomass sank to the bottom of the oceans, where there was very little oxygen available. There it was eventually buried under continents as continental drift remade the surface of the Earth several times over between the start of photosynthesis and now. The carbon was permanently separated from the oxygen waste product of photosynthesis, and oxygen built up in the atmosphere.
 
+
+::::{admonition} {sc}`Book Selection`
+:class: bhw-aside dropdown
+The dropdown flavour.
+
 :::{figure} images/CanfieldBookCover2.png
+:label: fig-introduction-book-oxygen
 :alt: CanfieldBookCover2
 :align: center
 :width: 33%
-**Book selection**: This statement was presented as a fact, when it is better described as a hypothesis. There is not much evidence available about the Earth in the Archean and Proterozoic eons and what hints can be found are chemical traces, not fossils in organized strata. For a more detailed exploration of this topic, see {cite:t}`Canfield2014`. &#x2E3A; {span .bhw-small}`Image of book cover accessed on April 2, 2026 from [Princeton Press](https://press.princeton.edu/books/hardcover/9780691145020/oxygen). Used without permission.`
+In this chapter, the discussion about the appearance of oxygen in our biosphere was presented as a fact, when it is better described as a hypothesis. There is not much evidence available about the Earth in the Archean and Proterozoic eons and what hints can be found are chemical traces, not fossils in organized strata. For a more detailed exploration of this topic, see {cite:t}`Canfield2014`. &#x2E3A; {span .bhw-small}`Image of book cover accessed on April 2, 2026 from [Princeton Press](https://press.princeton.edu/books/hardcover/9780691145020/oxygen). Used without permission.`
 :::
-
-In turn, we see the effect of life on the geology of our planet. Oxygen chemically altered the surfaces of the igneous rocks that made up Earth’s crust. These weathered rocks crumbled more easily, and the rate of erosion increased enormously. The environment was fundamentally changed as essential minerals and nutrients became available where sediment flowed into the oceans. More food, more oxygen—more life.[^refWalton]
+::::
+In turn, we see the effect of life on the geology of our planet. Oxygen chemically altered the surfaces of the igneous rocks that made up Earth’s crust. These weathered rocks crumbled more easily, and the rate of erosion increased enormously. The environment was fundamentally changed as essential minerals and nutrients became available where sediment flowed into the oceans. More food, more oxygen—more life {cite:p}`Walton2023`.
 
 The carbon that was buried beneath the Earth’s crust has returned to the surface from time to time during epochs of volcanism and may have been responsible for many of the great extinction events. Life itself may have “gone too far” occasionally, and altered the world in ways that also produced mass extinctions (are we doing this now?). Sometimes, it was no one’s fault—asteroids happen.
 
@@ -92,7 +98,7 @@ the surface of the Earth was profoundly altered by living chemistry. Life can ch
 
 Every chapter will end with a set of problems and activities. Comments, hints and the occasional answer are provided in the accompanying student guide. Here are some questions to help you think about the tragic destruction of the biosphere two billion years ago. 
 
-**Sanity Check** A recent paper by Davankov throws some shade on several popular ideas for how oxygen came to dominate the chemistry of our planet.[^refDavankov] Let us explore the idea that the oxygen in the Earth’s atmosphere can be formed from the solar-powered transfer of electrons from water to $\ce{CO2}$, producing oxygen and biomass.
+**Sanity Check** A recent paper by Davankov throws some shade on several popular ideas for how oxygen came to dominate the chemistry of our planet. {cite:p}`Davankov2020` Let us explore the idea that the oxygen in the Earth’s atmosphere can be formed from the solar-powered transfer of electrons from water to $\ce{CO2}$, producing oxygen and biomass.
 
 1. Report the mass of oxygen in the Earth’s atmosphere, the mass of water in the hydrosphere, and the mass of biomass in the Earth’s biosphere. Document your sources and any calculations. Compare your answers with your peers. Adjudicate any significant discrepancies and reach consensus on these three values.
 2. Calculate the mass of water that had to be consumed to produce the oxygen in the atmosphere. Compare this value to the mass of the hydrosphere.

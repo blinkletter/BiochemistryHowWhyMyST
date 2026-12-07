@@ -25,34 +25,27 @@ Chemical reactions usually involve structural change in a molecule. As new bonds
 (subsec-maw-mech-ts)=
 ### The Transition State
 
-::::{aside}
-{sc}`Organic Chemistry Review`
-
+::::{admonition} {sc}`Organic chemistry review`
+:class: bhw-deeper dropdown
 The subject of [transition states and reaction coordinates](https://openstax.org/books/organic-chemistry/pages/6-9-describing-a-reaction-energy-diagrams-and-transition-states) is presented in [chapter 6](https://openstax.org/books/organic-chemistry/pages/6-why-this-chapter) of “[Organic Chemistry](https://openstax.org/details/books/organic-chemistry)” by McMurry at OpenStax.
 ::::
 
-Somewhere between the start and finish of a change will be the highest energy point. Before this point, the system would relax back to starting material; after this point it will fall forward to product; at this exact point, we don’t know which way it will go. This is the {sc}`transition state`.
+Somewhere between the start and finish of a change will be the highest energy point. Before this point, the system would relax back to starting material; after this point it will fall forward to product; at this exact point, we don’t know which way it will go. This is the *transition state*.
 
 Let us return to the concerted addition of an alcohol to an aldehyde that was presented in [](#subsec-maw-fungroups-reactmech) and Figure [{number}](#fig-03-nucadditioncarbonylmech02). I will present that reaction again using a reaction coordinate diagram in Figure [{number}](#fig-03-reaction-coord-concerted). The initial state and the final state are low in energy. The transition state is high in energy and has many partially formed and broken bonds. Observe that all the dotted lines in the transition state structure correspond to the curved arrows of the reaction mechanism. “Arrow pushing” in organic chemistry is just a way of showing what bonds are breaking or forming as the change occurs (and exactly where the electrons are coming from and going to).
 
 :::{figure} images/FA-coordinatediagramCK.png
 :label: fig-03-reaction-coord-concerted
 :alt: Reaction Coordinate for a Concerted Reaction
-{sc}`Reaction coordinate for a concerted reaction`.
-
-This addition reaction occurs in a single step. The diagram is based on the reaction scheme presented in [{number}](#fig-03-nucadditioncarbonylmech02), which imagines an enzyme catalyzing the addition. Observe that the structures of the initial and final states as well as the transition state are different. They are each located in distinct regions of the reaction coordinate.
-
-We will soon be discussing enzyme catalysis and will learn that enzymes are generally observed to interact most strongly with the transition state of a reaction. We can design inhibitors to interfere with enzyme activity by matching them to the structure of the transition state rather than the starting material.
-
-Image created in ChemDoodle and edited in Affinity Publisher.
+:width: 80%
+**Reaction coordinate for a concerted reaction**. This addition reaction occurs in a single step. The diagram is based on the reaction scheme presented in [](#fig-03-nucadditioncarbonylmech02), which imagines an enzyme catalyzing the addition. Observe that the structures of the initial and final states as well as the transition state are different. They are each located in distinct regions of the reaction coordinate. We will soon be discussing enzyme catalysis and will learn that enzymes are generally observed to interact most strongly with the transition state of a reaction. We can design inhibitors to interfere with enzyme activity by matching them to the structure of the transition state rather than the starting material. &#x2E3A; {span .bhw-small}`Image created in *ChemDoodle* and edited in *Affinity Publisher*.`
 :::
 
 (subsec-maw-mech-ts-b)=
 ### Reaction Rates
 
-::::{aside}
-{sc}`General Chemistry Review`
-
+::::{admonition} {sc}`General chemistry review`
+:class: bhw-deeper dropdown
 The subjects of [rate laws](https://openstax.org/books/chemistry-atoms-first-2e/pages/17-3-rate-laws) and the [Arrhenius equation](https://openstax.org/books/chemistry-atoms-first-2e/pages/17-5-collision-theory) are presented in [chapter 17](https://openstax.org/books/chemistry-atoms-first-2e/pages/17-introduction) of “[Chemistry: Atoms First](https://openstax.org/details/books/chemistry-atoms-first-2e)” by Flowers et al. at OpenStax.
 ::::
 
@@ -80,19 +73,14 @@ Most reactions in biochemistry are multi-step mechanisms. For example, the $\rm 
 :::{figure} images/FB-coordinatediagram.png
 :label: fig-03-reactions-sn1-coord
 :alt: Reaction Coordinate for a Two-Step Reaction
-{sc}`Reaction coordinate for a two-step reaction`.
-
-This is an example of an $\rm S_N1$-like mechanism. The departure of the leaving group to form a high-energy intermediate is the first step. We see a similar mechanism in enzymes that cut sugar polymers, like starch or cellulose. There are a large variety of these enzymes and they all have subtle differences to their mechanisms. But, thanks to the Hammond postulate, we can propose that the transition state resembles the cationic intermediate.
-
-Later in this course, when we are examining a few examples of enzyme mechanism in more detail, we will return to this topic.
-
-Image created in ChemDoodle and edited in Affinity Publisher.
+:width: 80%
+**Reaction coordinate for a two-step reaction**. This is an example of an $\rm S_N1$-like mechanism. The departure of the leaving group to form a high-energy intermediate is the first step. We see a similar mechanism in enzymes that cut sugar polymers, like starch or cellulose. There are a large variety of these enzymes and they all have subtle differences to their mechanisms. But, thanks to the Hammond postulate, we can propose that the transition state resembles the cationic intermediate. Later in this course, when we are examining a few examples of enzyme mechanism in more detail, we will return to this topic. &#x2E3A; {span .bhw-small}`Image created in *ChemDoodle* and edited in *Affinity Publisher*.`
 :::
 
-There are two transition states in the diagram, but which is the most important? the answer is that the highest energy point in the diagram controls the rate of the reaction. The transition state that represents this point is the TS for the {sc}`rate-determining step`. In the case of $\rm S_N1$ substitution involving a stabilized carbocation intermediate, the formation of the carbocation is the rate-determining step. The subsequent addition of a nucleophile is generally very rapid.
+There are two transition states in the diagram, but which is the most important? the answer is that the highest energy point in the diagram controls the rate of the reaction. The transition state that represents this point is the TS for the *rate-determining step*. In the case of $\rm S_N1$ substitution involving a stabilized carbocation intermediate, the formation of the carbocation is the rate-determining step. The subsequent addition of a nucleophile is generally very rapid.
 
-::::{aside}
-{sc}`Organic Chemistry Review`
+::::{admonition} {sc}`Organic chemistry review`
+:class: bhw-deeper dropdown
 
 A discussion of the [Hammond postulate](https://openstax.org/books/organic-chemistry/pages/7-10-the-hammond-postulate) is presented in [chapter 7](https://openstax.org/books/organic-chemistry/pages/7-why-this-chapter) of “[Organic Chemistry](https://openstax.org/details/books/organic-chemistry)” by McMurry at OpenStax. An [interpretation of the $\rm S_N1$ mechanism](https://openstax.org/books/organic-chemistry/pages/11-5-characteristics-of-the-sn1-reaction) using the Hammond Postulate is presented in [chapter 11](https://openstax.org/books/organic-chemistry/pages/11-why-this-chapter)
 ::::

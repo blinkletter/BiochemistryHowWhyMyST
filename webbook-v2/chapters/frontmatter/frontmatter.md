@@ -98,7 +98,7 @@ As you progress through this course, you will notice that I use an approach that
 
 :::{figure} images/Fig1-sugars.png
 :label: fig-frontmatter-fig1sugars
-:width: 30%
+:width: 40%
 :alt: Visual representations of glucose
 **Visual representations of glucose**. Glucose is shown in a dash-and-wedge, chair and Haworth projection notation. These three representations provide structural and chemical information.  &#x2E3A; {span .bhw-small}`Scheme produced using *ChemDoodle*`
 :::
@@ -143,7 +143,7 @@ We can use computational tools to interpret these protein structures interactive
 :::{embed} #frontmatter-trypsin-viewer
 :remove-input: true
 :::
-**A visualization of *trypsin***. Using data from the [Protein Data Bank](https://www.rcsb.org/), we can use* Python *tools to visualize datasets for protein structures. See the code that made this plot on [its notebook page](#sec-frontmatter-trypsin), or [open it in Colab](https://colab.research.google.com/github/blinkletter/BiochemistryHowWhyMyST/blob/main/webbook-v2/chapters/frontmatter/frontmatter-trypsin.ipynb) to change it.
+**An interactive visualization of *trypsin***. Using data from the [Protein Data Bank](https://www.rcsb.org/), we can use *Python* tools to visualize datasets for protein structures. See the code that made this plot on [its notebook page](#sec-frontmatter-trypsin), or [open it in Colab](https://colab.research.google.com/github/blinkletter/BiochemistryHowWhyMyST/blob/main/webbook-v2/chapters/frontmatter/frontmatter-trypsin.ipynb) to change it.
 ::::
 
 This web book will use mostly *py3Dmol* to present basic visualizations. When more sophisticated imagery is needed I will use *Chimera* to make the image and will include detailed instructions for those who want to follow along.
@@ -169,8 +169,9 @@ In [](#fig-frontmatter-plotly-example) shows an interactive plot demonstrating e
 :::{embed} #frontmatter-enzymekinetics-plot
 :remove-input: true
 :::
-**A visualization of enzyme chemistry.** This interactive plot shows the effect of a competitive inhibitor on the Michaelis-Menten kinetics of an enzyme. Use the slider to change the inhibitor concentration and observe how the apparent $K_\mathrm{m}$ changes while $V_\mathrm{max}$ remains constant. See the code that made this plot on [its notebook page](#sec-frontmatter-enzymekinetics), or [open it in Colab](https://colab.research.google.com/github/blinkletter/BiochemistryHowWhyMyST/blob/main/webbook-v2/chapters/frontmatter/frontmatter-enzymekinetics.ipynb) to change it.
+**An interactive visualization of enzyme chemistry.** This plot shows the effect of a competitive inhibitor on the Michaelis-Menten kinetics of an enzyme. Use the slider to change the inhibitor concentration and observe how the apparent $K_\mathrm{m}$ changes while $V_\mathrm{max}$ remains constant. See the code that made this plot on [its notebook page](#sec-frontmatter-enzymekinetics), or [open it in Colab](https://colab.research.google.com/github/blinkletter/BiochemistryHowWhyMyST/blob/main/webbook-v2/chapters/frontmatter/frontmatter-enzymekinetics.ipynb) to change it.
 ::::
+
 
 (subsec-frontmatter-approach-data)=
 ### Data and Data Analysis
