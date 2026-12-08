@@ -20,7 +20,7 @@ numbering:
 % are its \subsections. Figure/table/equation numbers continue from the
 % previous page; only the chapter landing page sets `start: 1`.
 
-Imagine a river that flows slowly down a gentle valley and kayakers can paddle downstream and upstream.[^fn32] There will likely be more paddlers downstream because that is the easier direction to go, but kayakers like room around themselves, so there will be lots upstream as well. When we have a large number of kayakers, we might observe that the ratio of downstream to upstream eventually stabilizes at 10 to 1. The two groups could be considered to be in equilibrium if the ratio is not changing over time. Chemical reactions that do not have large differences in energy between reactants and products can also reach a final state where concentrations are not changing but measurable amounts of both are observed. Reactions that reach equilibrium like this are reversible in biochemistry.
+Imagine a river that flows slowly down a gentle valley and kayakers can paddle downstream and upstream. There will likely be more paddlers downstream because that is the easier direction to go, but kayakers like room around themselves, so there will be lots upstream as well. When we have a large number of kayakers, we might observe that the ratio of downstream to upstream eventually stabilizes at 10 to 1. The two groups could be considered to be in equilibrium if the ratio is not changing over time. Chemical reactions that do not have large differences in energy between reactants and products can also reach a final state where concentrations are not changing but measurable amounts of both are observed. Reactions that reach equilibrium like this are reversible in biochemistry.
 
 ::::{admonition} {sc}`General chemistry review`
 :class: bhw-deeper dropdown
@@ -72,7 +72,12 @@ If we measure the ratio of the two conformations of butane at standard temperatu
 (subsec-maw-equil-freeenergy)=
 ### Entropy and Free Energy
 
-The calculated enthalpy difference between the two stable conformers, *gauche* and *anti*, is about −3.8 kJ mol⁻¹ and the equilibrium constant disagrees with this value[^fn34] and indicates that the difference in energy is −3.4 kJ mol⁻¹.
+The calculated enthalpy difference between the two stable conformers, *gauche* and *anti*, is about −3.8 kJ mol⁻¹ and the equilibrium constant disagrees with this value and indicates that the difference in energy is −3.4 kJ mol⁻¹.
+
+:::{admonition} {sc}`Don't trust the meachines`
+The computational methods that I used to determine the energy difference between the two stable conformers calculate only electronic energy, not the whole system. I am missing vibrational and rotational components to the total energy, although these are usually very small. Most importantly, a single molecule has no concept of entropy. The universe cannot perform statistics with a sample of one. Entropy arises from populations of molecules. There are ways to calculate the entropy within the molecule using vibrational analysis, but we will always be missing the effects of interactions with other molecules in a condensed phase. The value given here represents enthalpy only. 
+:::
+
 
 Remember that the equilibrium constant is not defined by enthalpy only. It is related to a combination of enthalpy (real energy of the change) and entropy (statistical likelihood for the change) and this combination is called *free energy*. The standard free energy, $\Delta G^\circ$, for a change is related to equilibrium constant, $K_{eq}$, by the following equation… where R is the gas constant and T is the absolute temperature.
 

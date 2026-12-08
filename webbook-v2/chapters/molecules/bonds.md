@@ -100,7 +100,13 @@ The slight difference in charge means that the bond generates a weak electric fi
 **Hydrogen bonding in water**. Each molecule has two lone pairs that can accept H-bonds and two $\ce{O-H}$ bonds that can donate H-bonds. An extensive network of H-bonds defines the physical properties of water. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle.`
 :::
 
-Polar bonds between hydrogen and oxygen or nitrogen can align dipoles to orient the weakly electropositive hydrogen toward the weakly electronegative heteroatom. This dipole-dipole interaction is weakly stabilizing. But these groups can have a further, stronger association—the {sc}`hydrogen bond`. A hydrogen bond results when the electron-dense oxygen or nitrogen of one group donates a small amount of electron density to the electron-poor hydrogen atom on the adjacent group. This relaxes the uneven electron density and results in lower energy because electrons hate each other.[^fn9] The energy required to separate the hydrogen bond is highly dependant on the situation, but can be ball-parked at about 20 kJ mol⁻¹.
+Polar bonds between hydrogen and oxygen or nitrogen can align dipoles to orient the weakly electropositive hydrogen toward the weakly electronegative heteroatom. This dipole-dipole interaction is weakly stabilizing. But these groups can have a further, stronger association—the {sc}`hydrogen bond`. A hydrogen bond results when the electron-dense oxygen or nitrogen of one group donates a small amount of electron density to the electron-poor hydrogen atom on the adjacent group. This relaxes the uneven electron density and results in lower energy because electrons hate each other. The energy required to separate the hydrogen bond is highly dependant on the situation, but can be ball-parked at about 20 kJ mol⁻¹.
+
+:::{admonition} {sc}`So many bad analogies`
+Stating that electrons hate each other was another bad analogy. Electrons are lower in energy if they can find a way to be farther apart. Spreading out along a hydrogen bond is one way to do this. Electrons do not feel love or hate. They are the uncaring automatons that power our AI overlords.
+
+There are five other bad analogies in this chapter. Can you find them all? 
+:::
 
 In water, we will see that ionic bonds have almost no importance. Ask the rock salt what happened to it in water. Hydrogen bonds, although weak, have an important role in enabling and organizing the associations of molecules in water. We will return to this subject in [](#ch-water).
 
@@ -117,7 +123,13 @@ You will recall that covalent bonds can be predicted using valence bond theory. 
 The subjects of [bonds in molecules](https://openstax.org/books/organic-chemistry/pages/1-4-development-of-chemical-bonding-theory), [polar covalent bonds](https://openstax.org/books/organic-chemistry/pages/2-1-polar-covalent-bonds-and-electronegativity), and [dipoles](https://openstax.org/books/organic-chemistry/pages/2-2-polar-covalent-bonds-and-dipole-moments) are discussed in [chapter 1](https://openstax.org/books/organic-chemistry/pages/1-why-this-chapter) and [chapter 2](https://openstax.org/books/organic-chemistry/pages/2-why-this-chapter) of “[Organic Chemistry](https://openstax.org/details/books/organic-chemistry)” by McMurry at OpenStax.
 ::::
 
-In this activity, we will consider ammonia ($\ce{NH3}$). Nitrogen has five valence electrons. We place them in four groups spaced around the nitrogen atom. We see that we have one pair and three single electrons. Hydrogen has a single valence electron. Let us match the three hydrogens, each with a single valence electron, to the three single electrons of nitrogen. We now have ammonia. It has three covalent bonds between nitrogen and hydrogen. There are four clouds of electrons around the nitrogen centre: three pairs of electrons in bonds, and the lone pair of electrons. VSEPR theory states that these electron clouds need to be as-far-apart-as-possible.[^fn10] The geometry that accomplishes that goal is the corners of a tetrahedron. The $\ce{N-H}$ bonds are polar. The three dipoles of these bonds add up to a net dipole moment aligned with the main axis of rotation (the symmetry axis where you could spin the ammonia molecule one third of a full turn and it would look the same). Figure [{number}](#fig-03-activitylewisstructure) shows the results.
+In this activity, we will consider ammonia ($\ce{NH3}$). Nitrogen has five valence electrons. We place them in four groups spaced around the nitrogen atom. We see that we have one pair and three single electrons. Hydrogen has a single valence electron. Let us match the three hydrogens, each with a single valence electron, to the three single electrons of nitrogen. We now have ammonia. It has three covalent bonds between nitrogen and hydrogen. There are four clouds of electrons around the nitrogen centre: three pairs of electrons in bonds, and the lone pair of electrons. VSEPR theory states that these electron clouds need to be as-far-apart-as-possible. The geometry that accomplishes that goal is the corners of a tetrahedron. The $\ce{N-H}$ bonds are polar. The three dipoles of these bonds add up to a net dipole moment aligned with the main axis of rotation (the symmetry axis where you could spin the ammonia molecule one third of a full turn and it would look the same). Figure [{number}](#fig-03-activitylewisstructure) shows the results.
+
+::::{admonition} {sc}`Let's rename VSEPR`
+:class: bhw-funfact dropdown
+I want to rename VSEPR theory to be AFAAP (as-far-apart-as-possible). Are you on board? We’ll stick with VSEPR for now, until IUPAC gets back to me.
+::::
+
 
 :::{figure} images/AK-ammoniabonds.png
 :label: fig-03-activitylewisstructure

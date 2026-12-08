@@ -27,7 +27,14 @@ In [](#sec-molecules-hao) we were introduced to our first functional group, the 
 An introduction to [reactions in organic chemistry](https://openstax.org/books/organic-chemistry/pages/6-1-kinds-of-organic-reactions) is presented in [chapter 6](https://openstax.org/books/organic-chemistry/pages/6-why-this-chapter) of “[Organic Chemistry](https://openstax.org/details/books/organic-chemistry)” by McMurry at OpenStax.
 ::::
 
-It is a key concept in organic chemistry and biochemistry that covalent bonds can be rearranged in reactions to produce products with lower net energy. Rearranging glucose to make two molecules of lactic acid does not change the atoms or the number of electrons, yet this conversion releases energy that is captured in two molecules of ATP.[^fn27] The reactions of biochemistry extract energy and use that energy to build the structures essential for living chemistry to continue. To understand how life can capture energy from the environment to grow, fight, and reproduce, we must use the tools of organic chemistry.
+It is a key concept in organic chemistry and biochemistry that covalent bonds can be rearranged in reactions to produce products with lower net energy. Rearranging glucose to make two molecules of lactic acid does not change the atoms or the number of electrons, yet this conversion releases energy that is captured in two molecules of ATP. The reactions of biochemistry extract energy and use that energy to build the structures essential for living chemistry to continue. To understand how life can capture energy from the environment to grow, fight, and reproduce, we must use the tools of organic chemistry.
+
+::::{admonition} {sc}`Glycolysis is in your future`
+:class: bhw-deeper dropdown
+You will recall from your biology classes that the famous glycolysis pathway performs the highly endothermic conversion of two ADP molecules to make two ATP. The rearrangement of glucose into two molecules of lactate is very exothermic. These reactions occur as part of the eleven steps of the glycolysis pathway and the total energy change is negative. Everything in biochemistry goes downhill.
+
+We will examine the chemistry and driving forces of glycolysis later in this book
+::::
 
 We will now embark on an incomplete survey of reactions that you have learned and that we will see again in this course.
 
@@ -36,7 +43,12 @@ We will now embark on an incomplete survey of reactions that you have learned an
 
 The following chapter on the chemistry of water explores the concept of acids and bases more deeply, but here we will present it as a simple reaction. A base is something with a pair of electrons that can be donated into something else. An acid is something that can accept that pair of electrons. In water, the proton is that something. The Brønsted-Lowry concept of acids and bases uses the proton as the thing transferred between acids and bases.
 
-Consider the dissociation of hydrochloric acid in water. The hydrogen in $\ce{HCl}$ participates in a covalent bond with the chlorine. In water, the lone pair on a water molecule can donate to that proton[^fn28] and the $\ce{H-Cl}$ bond breaks to give a solvated chloride ion and the famous hydronium ion. As you know, the equilibrium constant for this reaction is very large and we generally consider this to be a one-way reaction that proceeds completely to the dissociated products.
+Consider the dissociation of hydrochloric acid in water. The hydrogen in $\ce{HCl}$ participates in a covalent bond with the chlorine. In water, the lone pair on a water molecule can donate to that proton and the $\ce{H-Cl}$ bond breaks to give a solvated chloride ion and the famous hydronium ion. As you know, the equilibrium constant for this reaction is very large and we generally consider this to be a one-way reaction that proceeds completely to the dissociated products.
+
+:::{admonition} {sc}`Hydrogen atom or proton?`
+:class: bhw-deeper dropdown
+The proton moves and makes a bond with the lone pair from the base. It leaves behind the two electrons of the former bond. So the hydrogen atom moves as a proton, from one pair of electrons to another. That is why the Brønsted-Lowry model speaks of proton transfer in acid-base reactions.
+:::
 
 :::{figure} images/EB-Acid_Dissociation.png
 :label: fig-03-reactions-acidbase1
@@ -58,7 +70,12 @@ We will discuss many more acid-base reactions in the next chapter.
 A review of [$\rm S_N2$](https://openstax.org/books/organic-chemistry/pages/11-2-the-sn2-reaction) and [$\rm S_N1$](https://openstax.org/books/organic-chemistry/pages/11-4-the-sn1-reaction) reactions for alkyl halides can be found in [chapter 11](https://openstax.org/books/organic-chemistry/pages/11-why-this-chapter) of “[Organic Chemistry](https://openstax.org/details/books/organic-chemistry)” by McMurry at OpenStax.
 ::::
 
-In organic chemistry, you became familiar with substitution reactions where one group attached to a given atom was replaced by another group. The incoming group is the nucleophile and will donate electrons into the atom at the centre of the substitution to make a new covalent bond. The bond to the departing group will break and we will refer to the group that leaves as the leaving group (LG). The nucleophile substitutes the leaving group. For this to happen, the leaving group must be a “good” leaving group; it must be a low-energy group in water after it leaves. There are only a handful of good leaving groups and, in organic chemistry, the leaving groups that you encountered were likely the halogen groups: chloride, bromide and iodide.[^fn29]
+In organic chemistry, you became familiar with substitution reactions where one group attached to a given atom was replaced by another group. The incoming group is the nucleophile and will donate electrons into the atom at the centre of the substitution to make a new covalent bond. The bond to the departing group will break and we will refer to the group that leaves as the leaving group (LG). The nucleophile substitutes the leaving group. For this to happen, the leaving group must be a “good” leaving group; it must be a low-energy group in water after it leaves. There are only a handful of good leaving groups and, in organic chemistry, the leaving groups that you encountered were likely the halogen groups: chloride, bromide and iodide.
+
+:::{admonition} {sc}`What is a group?`
+:class: bhw-deeper dropdown
+A halogen atoms is a group? How can a single atom be a group? A group can be any number and you can have a group of one. I dare you to dine alone at a fancy restaurant once in your life. A reservation of a lone diner might get you the VIP treatment reserved for food critics.
+:::
 
 The process for the substitution can be stepwise, with the leaving group departing, followed by the nucleophile adding, or it can be in a concerted single step where the nucleophile adds while the leaving group is leaving. Recall that the first case is the $\rm S_N1$ mechanism, and the second is the $\rm S_N2$ mechanism.
 
@@ -242,7 +259,15 @@ The synthesis of [acyl chlorides](https://openstax.org/books/organic-chemistry/p
 
 An acyl substitution reaction is the exchange of a group attached to a carbonyl group with another group. The condensation reactions in [](#fig-03-reactions-examplecond) are examples of acyl substitution: the hydroxyl group of the carboxylic acid is exchanged for some other group. The hydrolysis reactions of esters, amides and anhydrides presented in [](#fig-03-reactions-examplehydrolysis) are also acyl substitutions: in hydrolysis, a group is exchanged for a hydroxyl group from water.
 
-Organic chemists crave control, and so do biochemists; biochemists do it better. In organic chemistry, we prefer to synthesize condensation products in unidirectional reactions using high-energy intermediates. You will recall the example of acyl chlorides that you learned previously. We can use a high-energy thionyl chloride ($\ce{SOCl2}$)[^fn30] to convert a carboxylic acid to a high-energy acyl chloride. Acid chlorides undergo acyl substitution easily with even weak nucleophiles. Alcohols, amides and carboxylic acids can replace the chloride group to make esters, amides and anhydrides.[^fn31] Observe that the $\ce{SOCl2}$ incorporates the oxygen of the hydroxyl group of the carboxylic acid. Instead of leaving as water in a condensation reaction, the hydroxide group departs as part of the sulphur dioxide product. You could consider that the $\ce{SOCl2}$ acted as a dehydration agent in the condensation reaction of a carboxylic acid and an alcohol to make an ester (and similarly for amides and anhydrides). We will see later how ATP is nature’s dehydrating agent that drives these condensation reactions forward. An example of ester synthesis using thionyl chloride is presented in [](#fig-03-reactions-thionylchloride).
+Organic chemists crave control, and so do biochemists; biochemists do it better. In organic chemistry, we prefer to synthesize condensation products in unidirectional reactions using high-energy intermediates. You will recall the example of acyl chlorides that you learned previously. We can use a high-energy thionyl chloride ($\ce{SOCl2}$) to convert a carboxylic acid to a high-energy acyl chloride. Acid chlorides undergo acyl substitution easily with even weak nucleophiles. Alcohols, amides and carboxylic acids can replace the chloride group to make esters, amides and anhydrides. Observe that the $\ce{SOCl2}$ incorporates the oxygen of the hydroxyl group of the carboxylic acid. Instead of leaving as water in a condensation reaction, the hydroxide group departs as part of the sulphur dioxide product. 
+::::{admonition} {sc}`Thionyl chloride vs ATP. Which would you rather?`
+:class: bhw-deeper dropdown
+Thionyl chloride is very high in energy and is classified as a chemical weapon. In organic chemistry, we buy the energy that drives our reactions forward from chemical suppliers. In biochemistry, we will see that ATP takes on the role of high-energy reactants like thionyl chloride for driving reactions forward.
+
+There are much better methods for coupling derivatives of carboxylic acids to make esters and amides. I hope you will take more advanced organic chemistry courses and see how we can make anything, including sequences of proteins, DNA and RNA using the full power of organic chemistry.
+::::
+You could consider that the $\ce{SOCl2}$ acted as a dehydration agent in the condensation reaction of a carboxylic acid and an alcohol to make an ester (and similarly for amides and anhydrides). We will see later how ATP is nature’s dehydrating agent that drives these condensation reactions forward. An example of ester synthesis using thionyl chloride is presented in [](#fig-03-reactions-thionylchloride).
+
 
 :::{figure} images/EN.png
 :label: fig-03-reactions-thionylchloride
