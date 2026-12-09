@@ -342,7 +342,7 @@ Yes, the goal of the reaction in [](#fig-foundations-sn1substition) could have b
 (subsec-foundations-approach-vocab)=
 ### Chemical Vocabulary
 
-The vocabulary used above should enable you to follow the reaction diagram in [](#fig-foundations-sn1substition). Being able to understand how chemical reactions are described is the essential skill. Many Canadians can understand French, they just can’t speak it. I hope you have, at the very least, achieved this relationship with organic chemistry. Let us use the vocabulary of organic chemistry to follow a reaction we will see in biochemistry: using ATP to create an ether between two molecules as shown in [](#fig-foundations-atpsubstition).
+The vocabulary used above should enable you to follow the reaction diagram in [](#fig-foundations-sn1substition). Being able to understand how chemical reactions are described is the essential skill. Many Canadians can understand French, they just can’t speak it. I hope you have, at the very least, achieved this relationship with organic chemistry. Let us use the vocabulary of organic chemistry to follow a reaction we will see in biochemistry: using ATP to create an ether linkage between two molecules as shown in [](#fig-foundations-atpsubstition).
 
 :::{figure} images/02-reaction1B.png
 :label: fig-foundations-atpsubstition
@@ -358,14 +358,16 @@ Both of the reactions above (Figures [{number}](#fig-foundations-sn1substition)
 
 :::{admonition} {sc}`A bad analogy`
 :class: bhw-funfact dropdown
-I love bad analogies and this book will be full of them. Here is a bad analogy to reassure you that reviewing everything you have done before is not as big a mountain to climb as it seems. Let us relate out recollection of organic chemistry to the idea or going to the opera.  
+I love bad analogies and this book will be full of them. Here is a bad analogy to reassure you that reviewing everything you have done before is not as big a mountain to climb as it seems. Let us relate our recollection of organic chemistry to the idea of going to the opera.  
 
-Opera can be appreciated even if you only know enough Italian to get the gist of the story. Yes, the full details are available to me if I master the language, but I don’t need to speak Italian to cry at the end of Verdi’s *Rigoletto*. You'll cry too. Rigoletto was a worse tragic idiot than Hamlet, Romeo and Jack Tripper combined.
+Opera can be appreciated even if you only know enough Italian to get the gist of the story. Yes, the full details are available to me if I master the language, but I don’t need to speak Italian to cry at the end of Verdi’s *Rigoletto*. You'll cry too; Rigoletto was a worse tragic idiot than Hamlet, Romeo and Jack Tripper combined.
 
-We need to understand the vocabulary of organic chemistry, not be able to produce a plane for the synthesis of a valuable drug molecule. Don't overthink it. Focus on how and why reactions happen. What allows them? What drives them? 
+We need to understand the vocabulary of organic chemistry, not be able to produce a detailed plan for the synthesis of a valuable drug molecule. Don't overthink it. Focus on how and why reactions happen. What allows them? What drives them? 
 :::
 
 You will be a better biochemist if you are able to follow along with the chemistry. At every stage of this journey, we will be reviewing the organic chemistry that is involved in biochemistry and will always add more vocabulary when it becomes necessary.
+
+The [](#ch-molecules) chapter presents a review of chemistry to start this course, and there will be more review as we proceed. Always seek to maintain and shore up your foundation of knowledge. The purpose of a university education is not to present you with answers, but to prepare you to answer the questions that you will encounter in the future. 
 
 
 (sec-foundation-bio)=

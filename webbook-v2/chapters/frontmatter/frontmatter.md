@@ -36,11 +36,13 @@ This book will be given to students as a free and open educational resource. How
 :label: fig-00-textbooks
 :width: 50%
 :alt: Biochemistry Textbook Covers
-**Better and much more famous textbooks for biochemistry.** Here are the first editions of Lehninger (1970) and Stryer (1975). Keep your eye out in used bookstores for these classics. &#x2E3A; {span .bhw-small}`Image of the covers of the first editions of Lehninger and Stryer are the [Open Library](https://openlibrary.org/books/OL58598508M/Biochemistry) and from [Abe Books](https://www.abebooks.com/9780716701743/Biochemistry-Stryer-Lubert-071670174X/plp). Both images were used without permission.`
+**Better and much more famous textbooks for biochemistry.** Here are the first editions of Lehninger (1970) and Stryer (1975). Keep your eye out in used bookstores for these classics. ([sources](#sec-images-frontmatter-books))
 :::
 
+
+
 **Lehninger**: 
-- Albert Lehninger (1917-1986) was a giant in biochemistry. {cite:p}`Lane1986` He was a founding member of the Enzyme Commission that decided the names and classification of the enzymes in 1956. Fourteen years later, he published the first edition of what is perhaps the greatest biochemistry textbook ever written. It is available today in the $\rm 8^{th}$ edition as “Biochemistry” by Nelson and Cox (I note they no longer credit Lehninger—did they write a whole new book? I don’t think so). It is readily available [from the publisher](https://store.macmillanlearning.com/ca/search?text=biochemistry) and on the used textbook market. Any version from the last ten years would be a good resource for this course. You can find the $\rm 7^{th}$ and the current $\rm 8^{th}$ on many used book platforms. I’m still looking for a mint condition first edition.
+- Albert Lehninger (1917-1986) was a giant in biochemistry {cite:p}`Lane1986`. He was a founding member of the Enzyme Commission that decided the names and classification of the enzymes in 1956. Fourteen years later, he published the first edition of what is perhaps the greatest biochemistry textbook ever written. It is available today in the $\rm 8^{th}$ edition as “Biochemistry” by Nelson and Cox (I note they no longer credit Lehninger—did they write a whole new book? I don’t think so). It is readily available [from the publisher](https://store.macmillanlearning.com/ca/search?text=biochemistry) and on the used textbook market. Any version from the last ten years would be a good resource for this course. You can find the $\rm 7^{th}$ and the current $\rm 8^{th}$ on many used book platforms. I’m still looking for a mint condition first edition.
 
 **Stryer**:
 - In 1975, Lubert Stryer {cite:p}`Berg2024` produced a game-changing textbook for introductory biochemistry. It was aimed at medical students and is still popular with that crowd. The textbook is available today in a $\rm 10^{th}$ edition as “Biochemistry” by Berg, Gatto Jr., Hines, Tymoczko and Stryer. It can be obtained [from the publisher](https://store.macmillanlearning.com/ca/search?text=biochemistry) or found used in many places. Any version from the last ten years would be a good resource for this course. You can find the $\rm 8^{th}$ and $\rm 9^{th}$ editions pretty cheap.
@@ -55,7 +57,7 @@ The [LibreText project](https://commons.libretexts.org) has collected open educa
 :label: fig-00-librebooks
 :width: 50%
 :alt: LibreBooks options for textbooks
-**The LibreBooks project** strives to provide open educational resources for university courses.  &#x2E3A; {span .bhw-small}`Image obtained from the LibreBooks website on April 30, 2026. Used without permission, but ‘libre’ is in their name so I’m guessing they’re OK with it.`
+**The LibreBooks project** strives to provide open educational resources for university courses. ([source](#sec-images-frontmatter-libretext))
 :::
 
 One [collection of LibreText modules titled “Principles of Biochemistry”](https://bio.libretexts.org/Courses/Wheaton_College_Massachusetts/Principles_of_Biochemistry) is close to the scope I am aiming for with this book. I would have added a few select topics; to each his own.
@@ -100,7 +102,7 @@ As you progress through this course, you will notice that I use an approach that
 :label: fig-frontmatter-fig1sugars
 :width: 40%
 :alt: Visual representations of glucose
-**Visual representations of glucose**. Glucose is shown in a dash-and-wedge, chair and Haworth projection notation. These three representations provide structural and chemical information.  &#x2E3A; {span .bhw-small}`Scheme produced using *ChemDoodle*`
+**Visual representations of glucose**. Glucose is shown in a dash-and-wedge, chair and Haworth projection notation. These three representations provide structural and chemical information. [CC BY-NC-SA](#sec-images-frontmatter-byauthor)
 :::
 
 To express chemical structures as Lewis diagrams, we will need software that can conveniently draw them. There are many free options available to students. The molecular diagrams in [](#fig-frontmatter-fig1sugars) were made using a program called [*Chemdoodle*](https://www.chemdoodle.com). It costs money. I suggest a free web tool called [*Ketcher*](https://lifescience.opensource.epam.com/KetcherDemoSA/index.html) for students. You can try it out in [](#fig-frontmatter-ketcher). Now that's interactive!
@@ -110,8 +112,7 @@ To express chemical structures as Lewis diagrams, we will need software that can
 :align: center
 :label: fig-frontmatter-ketcher
 :title: Ketcher chemical structure editor
-
-Draw a structure with Ketcher. Click on the atom "C" and then start drawing an alkane. Try buttons and see what they do. 
+**An interactive chemical drawing tool.** Draw a structure with [*Ketcher*](https://lifescience.opensource.epam.com/KetcherDemoSA/index.html). Click on the atom "C" and then start drawing an alkane. Try buttons and see what they do. 
 :::
 
 Almost all of the organic chemistry in biology is stereospecific. We see only *cis* double bonds in natural fatty acids, never the *trans* stereoisomer. Of the two possible identical mirror-image versions for an amino acid, we see only one used in proteins. Using the dashes and wedges championed by Donald Cram {cite:p}`NobelCram, Jensen2013`, we can show the 3-dimensional arrangement of a molecule and interpret how these stereospecific results are achieved in biochemistry. Flip one wedge in glucose above to a dash. You have not changed the molecular formula; you have not changed the bond connectivity; and yet you now have a different molecule with a different name. That is why stereochemistry matters and it is best interpretted with diagrams like [](#fig-frontmatter-fig1sugars)
@@ -122,7 +123,7 @@ How could be express the structure of enormously large molecules such a proteins
 :label: fig-frontmatter-geis
 :width: 60%
 :alt: Trypsin by Irving Geis
-***Trypsin* by Irving Geis**. Irving Geis’ 1974 drawing of the structure of* trypsin. *Scientists and artists have been making visualizations of biomolecules for more than half a century. &#x2E3A; {span .bhw-small}`Modified from the original obtained from the [RCSB Irving Geis archives](https://pdb101.rcsb.org/sci-art/geis-archive/about).`
+***Trypsin* by Irving Geis**. Irving Geis’ 1974 drawing of the structure of* trypsin. *Scientists and artists have been making visualizations of biomolecules for more than half a century. [source](#sec-images-frontmatter-geis)
 :::
 
 To visualize the 3-dimensional structure of larger molecules and investigate interactions between enzymes and their substrates, we will need to use molecular visualization tools designed for this purpose. Again, there are many free options available. See [Appendix A](#sec-tools-chemdraw) for more on free tools for representing molecules. The example image of *trypsin* in [](#fig-frontmatter-trypsin1) was made using a free tool called [UCSF Chimera](https://www.cgl.ucsf.edu/chimerax/).
@@ -131,7 +132,7 @@ To visualize the 3-dimensional structure of larger molecules and investigate int
 :label: fig-frontmatter-trypsin1
 :width: 50%
 :alt: Trypsin using ChimeraX
-**A visualization of *trypsin*** made with UCSF ChimeraX in the style of Irving Geis. &#x2E3A; {span .bhw-small}`Image produced using [*UCSF ChimeraX*](https://www.cgl.ucsf.edu/chimerax/).`
+**A visualization of *trypsin*** made with UCSF ChimeraX in the style of Irving Geis. [CC BY-NC-SA](#sec-images-frontmatter-proteinchimeraX)
 :::
 
 
@@ -143,7 +144,7 @@ We can use computational tools to interpret these protein structures interactive
 :::{embed} #frontmatter-trypsin-viewer
 :remove-input: true
 :::
-**An interactive visualization of *trypsin***. Using data from the [Protein Data Bank](https://www.rcsb.org/), we can use *Python* tools to visualize datasets for protein structures. See the code that made this plot on [its notebook page](#sec-frontmatter-trypsin), or [open it in Colab](https://colab.research.google.com/github/blinkletter/BiochemistryHowWhyMyST/blob/main/webbook-v2/chapters/frontmatter/frontmatter-trypsin.ipynb) to change it.
+**An interactive visualization of *trypsin***. Using data from the [Protein Data Bank](https://www.rcsb.org/), we can use *Python* tools to visualize datasets for protein structures. See the code that made this plot on [its notebook page](#sec-frontmatter-trypsin).
 ::::
 
 This web book will use mostly *py3Dmol* to present basic visualizations. When more sophisticated imagery is needed I will use *Chimera* to make the image and will include detailed instructions for those who want to follow along.
@@ -169,7 +170,7 @@ In [](#fig-frontmatter-plotly-example) shows an interactive plot demonstrating e
 :::{embed} #frontmatter-enzymekinetics-plot
 :remove-input: true
 :::
-**An interactive visualization of enzyme chemistry.** This plot shows the effect of a competitive inhibitor on the Michaelis-Menten kinetics of an enzyme. Use the slider to change the inhibitor concentration and observe how the apparent $K_\mathrm{m}$ changes while $V_\mathrm{max}$ remains constant. See the code that made this plot on [its notebook page](#sec-frontmatter-enzymekinetics), or [open it in Colab](https://colab.research.google.com/github/blinkletter/BiochemistryHowWhyMyST/blob/main/webbook-v2/chapters/frontmatter/frontmatter-enzymekinetics.ipynb) to change it.
+**An interactive visualization of enzyme chemistry.** This plot shows the effect of a competitive inhibitor on the Michaelis-Menten kinetics of an enzyme. Use the slider to change the inhibitor concentration and observe how the apparent $K_\mathrm{m}$ changes while $V_\mathrm{max}$ remains constant. See the code that made this plot on [its notebook page](#sec-frontmatter-enzymekinetics).
 ::::
 
 
@@ -187,31 +188,28 @@ As described above, data analysis can help you to understand the nature of bioch
 :::{embed} #frontmatter-ramachandran-plot
 :remove-input: true
 :::
-**A Ramachandran plot** for analyzing protein structure. We can see that the paired torsion angles associated with the central carbon atom of each amino acid gather in two distinct groupings: the α-helix and the β-sheet. Data analysis can reveal interesting things about biomolecules. See the code that made this plot on [its notebook page](#sec-frontmatter-ramachandran), or [open it in Colab](https://colab.research.google.com/github/blinkletter/BiochemistryHowWhyMyST/blob/main/webbook-v2/chapters/frontmatter/frontmatter-ramachandran.ipynb) to change it.
+**A Ramachandran plot** for analyzing protein structure. We can see that the paired torsion angles associated with the central carbon atom of each amino acid gather in two distinct groupings: the α-helix and the β-sheet. Data analysis can reveal interesting things about biomolecules. See the code that made this plot on [its notebook page](#sec-frontmatter-ramachandran).
 ::::
 
 As I write, this may turn out to be a case-based textbook. There isn’t the time or space to analyze every experiment that revealed the facts of biochemistry, so we’ll have to take most of the statements in the book on faith. But I hope to present enough cases to make our class meetings fun.
 
 Visualization of the structure of biomolecules and biomaterials also requires data describing the positions of atoms in these molecules. To use the software that allows you to present the three-dimensional structure of a biomolecule in different graphical paradigms, we need to access these data sets. We will mostly use freely accessible databases provided by the Protein Data Bank. [](#fig-frontmatter-trypsin-example) presents a modern way to express the structure of a protein.
 
-(subsec-frontmatter-res-style)=
-### A Note on Style
+(subsec-frontmatter-res-bioorganic)=
+### Bio-organic Chemistry
 
-Everyone’s brain works a different way and we all have different learning styles. I have a learning style that works best for me and this textbook is written using my mind and learning style. If there is a mismatch, please let me know and I will do my best to point you to other resources. But I can’t change; I’m too old.
+Everything in biochemistry is actually merely organic chemistry in action. The field of bio-organic chemistry delves into the reaction of biochemistry and seeks to understand the underlying mechanisms and driving forces using simpler models. You will see tha language of organic chemistry being applied directly to living chemistry and will observe the consequences of chemical structure on the pathways available to living things for producing energy and making more molecules.  
 
-You will find that my writing style is casual and in active voice. I prefer to put myself into the text. You will see heavy use of “I” and “you.” I feel that this gives the text energy and a sense of immediacy. I hope that you agree. In a world where all text will soon have the same boring “AI” voice, we should all try to put our humanity into our own writing.
+Despite my focus on organic chemistry, this is not a course in that subject. You already know organic chemistry and here we will use it to better understand the processes of life. Whenever you observe me dive deep into organic chemistry, I am just showing you the gears of a clock. You can appreciate the complex arrangement of gears as they are shown to you by a wise clockmaker, but you don’t have to memorize the exact mechanism. I will show you organic chemistry and we will use it as a language to explain the processes of biochemistry, but you don’t have to start memorizing it all now. You will review as we go along—and you will see that you know it already.
 
-I use the [Grammarly](https://grammarly.com) system to check grammar and organization in my writing. It certainly helps to place commas and semicolons properly. Increasingly, I am using a LLM system (*Claude*, at the moment) and asking it to analyze my writing for clarity. Both complain to me about style issues (*Claude* is especially savage), but I ain’t changing how I write to suit the machine. Don’t let these modern writing system replace your voice. Let you be you. Please let me know if you find my writing unclear. I'd rather hear that from you than a mindless think-bot.
-
-I like to make images and diagrams that have a crisp graphical appearance. I sometime add annotations in a font that resembles handwriting to give a feel of notes added by a person. I believe that this makes it clear what is part of the diagram and what is extra commentary.
+I hope that by the end of this course you will have gained confidence in your knowledge of organic chemistry and how it applies to the world around you. Sometimes you have to apply knowledge to know its purpose. You will better appreciate you organic chemistry knowledge as you see it in every corner of biochemistry.
 
 
 (sec-frontmatter-howwhy)=
 ## How and Why
 
-As we explore the chemistry of life, the focus will be on the big questions: how and why? The carbon where a sugar ring closes is the key site in sugar chemistry for connecting and breaking down polymers of these sugar units. We will see how the chemistry of the acetal group at this location provides an opportunity for ATP activation in the biosynthesis of sugar polymers, and also an Achilles’ heel that enables the polymers to be rapidly chopped up.
+As we explore the chemistry of life, the focus will be on the big questions: how and why? The carbon where a sugar ring closes is the key site in sugar chemistry for connecting and breaking down polymers of these sugar units. We will see how the chemistry of the acetal group at this location provides an opportunity for ATP activation in the biosynthesis of sugar polymers, and also an Achilles’ heel that enables the polymers to be rapidly chopped up. the chemical structure of glucose informs its function in biochemistry. Using the language of organic chemistry, we will be better able to answer the question of how and why living chemistry has come to dominate the surface of the Earth. 
 
-Whenever you observe me dive deep into organic chemistry, I am just showing you the gears of a clock. You can appreciate the complex arrangement of gears as they are shown to you by a wise clockmaker, but you don’t have to memorize the exact mechanism. I will show you organic chemistry and we will use it as a language to explain the processes of biochemistry, but you don’t have to start memorizing it all now. You will review as we go along—and you will see that you know it already.
 
 (sec-frontmatter-open-computers)=
 ## Open Resources
@@ -235,17 +233,26 @@ Free and open is important. Artists and writers deserve copyright protection, bu
 **Self-portrait of a monkey** obtained from the [Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Macaca_nigra_self-portrait_(rotated_and_cropped).jpg>). Used without permission; but I don’t need permission. The monkey won the lawsuit.
 :::
 
-When creating many of the visualizations in this book, I will likely grab images from the web that suit my needs. I will always try to use images with permissive licences, such as [Creative Commons licences](https://creativecommons.org). However, sometimes I grab something that I like and run with it. Every image and visualization in this textbook will include information on the sources and the licensing. Occasionally, the licence will be "used without permission." I’ll have to sit down with the university library and obtain permissions or replace these images if I ever make this book publicly available. However, for non-commercial use in my own course, I will claim “fair use” for educational purposes.
+When creating many of the visualizations in this book, I will likely grab images from the web that suit my needs. I will always try to use images with permissive licences, such as [Creative Commons licences](https://creativecommons.org). However, sometimes I grab something that I like and run with it. Every image and visualization in this textbook will include information on the sources and the licensing. Occasionally, an image is used without permission. I’ll have to sit down with the university library and obtain permissions or replace these images if I ever make this book publicly available. 
 
 I am contradicting myself, and we are all hypocrits in the end. I do respect copyright, and so should you. Someday, you may be an author and I hope you’ll want to get paid for your work. For non-commercial educational purposes, there is the legal concept of “[fair dealing](https://cmec.ca/297/Search-results/index.html?q=fair%20dealing).” While I occasionally use images without permission, I claim this exception and declare that my use falls within the common-law boundaries of acceptable use of copyright materials. Sue me (please don’t).
 
 
 :::{admonition} {sc}`Why this book is free`
 :class: bhw-funfact dropdown
-I am a professor at a university and I am paid to teach and expand knowledge in my field. Feel free to steal everything in this textbook; I have already been paid.
+I am a professor at a university and I am paid to teach and expand knowledge in my field. Feel free to steal all of my original work in this textbook; I have already been paid.
 :::
 
+(subsec-frontmatter-res-style)=
+### A Note on Style
 
+Everyone’s brain works a different way and we all have different learning styles. I have a learning style that works best for me and this textbook is written using my mind and learning style. If there is a mismatch, please let me know and I will do my best to point you to other resources. But I can’t change; I’m too old.
+
+You will find that my writing style is casual and in active voice. I prefer to put myself into the text. You will see heavy use of “I” and “you.” I feel that this gives the text energy and a sense of immediacy. I hope that you agree. In a world where all text will soon have the same boring “AI” voice, we should all try to put our humanity into our own writing.
+
+I use the [Grammarly](https://grammarly.com) system to check grammar and organization in my writing. It certainly helps to place commas and semicolons properly. Increasingly, I am using a LLM system (*Claude*, at the moment) and asking it to analyze my writing for clarity. Both complain to me about style issues (*Claude* is especially savage), but I ain’t changing how I write to suit the machine. Don’t let these modern writing system replace your voice. Let you be you. Please let me know if you find my writing unclear. I'd rather hear that from you than a mindless think-bot.
+
+I like to make images and diagrams that have a crisp graphical appearance. I sometime add annotations in a font that resembles handwriting to give a feel of notes added by a person. I believe that this makes it clear what is part of the diagram and what is extra commentary.
 
 
 (sec-frontmatter-res)=

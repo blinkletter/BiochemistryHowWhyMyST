@@ -98,7 +98,7 @@ The activated, protonated carbonyl now has much lower-energy MOs (the positive c
 **Addition to a carbonyl group** by an alcohol nucleophile. As in [](#fig-03-nucadditioncarbonyl01), we observe how MO theory predicts the physical arrangement of the starting materials as they begin the reaction. &#x2E3A; {span .bhw-small}`Image was made using *ChemDoodle* and *Affinity Publisher*.`
 :::
 
-These positional issues are unimportant in a bulk solvent, where everything is random collisions. Eventually, something will align with the best route to reaction as molecules bang around. We could accelerate the reaction if everything were aligned in advance, and that is one way enzymes can speed up reactions in biochemistry. One could easily imagine that an enzyme might have a pocket that holds the alcohol with the oxygen group positioned above and slightly to the back of the carbonyl group. {cite:p}`bruiceViewMillenniumEfficiency03`
+These positional issues are unimportant in a bulk solvent, where everything is random collisions. Eventually, something will align with the best route to reaction as molecules bang around. We could accelerate the reaction if everything were aligned in advance, and that is one way enzymes can speed up reactions in biochemistry. One could easily imagine that an enzyme might have a pocket that holds the alcohol with the oxygen group positioned above and slightly to the back of the carbonyl group {cite:p}`bruiceViewMillenniumEfficiency03`.
 
 :::{admonition} {sc}`The near attack conformation`
 :class: bhw-deeper dropdown
