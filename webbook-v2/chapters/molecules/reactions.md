@@ -54,7 +54,7 @@ The proton moves and makes a bond with the lone pair from the base. It leaves be
 :label: fig-03-reactions-acidbase1
 :alt: Example Acid-Base Reaction
 :width: 80%
-**An example acid-base reaction**. Dissociation of $\ce{HCl}$ in water. &#x2E3A; {span .bhw-small}`Image created in *ChemDoodle* and edited in *Affinity Publisher*.`
+**An example acid-base reaction**. Dissociation of $\ce{HCl}$ in water. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 [](#fig-03-reactions-acidbase1) presents the dissociation of $\ce{HCl}$ in water. Take note of the electron flow described using the curved arrows. The lone pair of the oxygen atom in water pushes into the proton and forms a new $\ce{O-H}$ covalent bond. The bond to the chlorine atom breaks and becomes a lone pair on that atom.
@@ -82,12 +82,8 @@ The process for the substitution can be stepwise, with the leaving group departi
 :::{figure} images/EC-SN1.png
 :label: fig-03-reactions-sn1
 :alt: Example of an SN1 Substitution Reaction
-:width: 75%
-An $\rm S_N1$ substitution reaction.
-
-A good leaving group can depart if the cationic intermediate is relatively low in energy. The cationic intermediate is very reactive and poor nucleophiles can easily add to make a new bond.
-
-Observe that the comments about arrow pushing are the same as in [](#fig-03-reactions-acidbase1) &#x2E3A; {span .bhw-small}`Image created in *ChemDoodle* and edited in *Affinity Publisher*.`
+:width: 80%
+**An $\rm S_N1$ substitution reaction**. A good leaving group can depart if the cationic intermediate is relatively low in energy. The cationic intermediate is very reactive and poor nucleophiles can easily add to make a new bond. Observe that the comments about arrow pushing are the same as in [](#fig-03-reactions-acidbase1). The rules of arrow pushing are simple and always the same in every case. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 In [](#fig-03-reactions-sn1), I present an example $\rm S_N1$ mechanism. The bromide ion is a good leaving group and can depart if the high-energy cationic intermediate is relatively low in energy. A highly substituted carbon group, like the tertiary butyl group in this case, is stable enough to form the cation. It is also too bulky to allow for the $\rm S_N2$ option and the slow $\rm S_N1$ mechanism is the only possible path for substitution. Poor nucleophiles can add to the cation, which is a very strong electrophile. A neutral alcohol group is an example of a poor nucleophile. We have connected two molecules together and the product is an ether functional group.
@@ -95,12 +91,8 @@ In [](#fig-03-reactions-sn1), I present an example $\rm S_N1$ mechanism. The bro
 :::{figure} images/EC-SN2.png
 :label: fig-03-reactions-sn2
 :alt: Example of an SN2 Substitution Reaction
-:width: 75%
-An $\rm S_N2$ substitution reaction.
-
-A good leaving group can pushed out be a strong nucleophile.
-
-Observe that the comments about arrow pushing are the same as in [](#fig-03-reactions-acidbase1) and [](#fig-03-reactions-sn1). The rules of arrow pushing are simple and always the same in every case. &#x2E3A; {span .bhw-small}`Image created in *ChemDoodle* and edited in *Affinity Publisher*.`
+:width:80%
+**An $\rm S_N2$ substitution reaction**. A good leaving group can pushed out be a strong nucleophile. Observe that the comments about arrow pushing are the same as in [](#fig-03-reactions-acidbase1) and [](#fig-03-reactions-sn1). The rules of arrow pushing are simple and always the same in every case. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 An example of an $\rm S_N2$ substitution reaction is presented in [](#fig-03-reactions-sn2). A strong nucleophile can push out a good leaving group. The primary alkyl bromide presented here cannot form a cationic intermediate because less substituted cationic carbon atoms are extremely high in energy. The $\rm S_N2$ mechanism is the only possible path for substitution in this case. Amines are stronger nucleophiles than alcohol groups and in this example we connect two molecules together and make a product that contains a secondary amine functional group.
@@ -122,27 +114,21 @@ If the reactant also contains a carbonyl group there is the possibility of an $\
 :label: fig-03-reactions-e2
 :alt: Example of an E2 Elimination Reaction
 :width: 70%
-An $\rm E2$ elimination reaction.
-
-A strong base can accept the proton simultaneously as the leaving group is departing. &#x2E3A; {span .bhw-small}`Image created in *ChemDoodle* and edited in *Affinity Publisher*.`
+**An $\rm E2$ elimination reaction**. A strong base can accept the proton simultaneously as the leaving group is departing. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 :::{figure} images/EF-E1.png
 :label: fig-03-reactions-e1
 :alt: Example of an E1 Elimination Reaction
 :width: 65%
-An $\rm E1$ elimination reaction.
-
-If the cationic intermediate is stabilized, a good leaving group can depart in an initial step, followed by a base accepting the proton. &#x2E3A; {span .bhw-small}`Image created in *ChemDoodle* and edited in *Affinity Publisher*.`
+**An $\rm E1$ elimination reaction**. If the cationic intermediate is stabilized, a good leaving group can depart in an initial step, followed by a base accepting the proton. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 :::{figure} images/EG-E1cb.png
 :label: fig-03-reactions-e1cb
 :alt: Example of an E1cb Elimination Reaction
-:width: 85%
-An $\rm E1cb$ substitution reaction.
-
-This mechanism can eliminate a poor leaving group if the anionic intermediate can be formed by a base accepting the proton. An adjacent carbonyl group can make that proton acidic enough to be transferred to a strong base. &#x2E3A; {span .bhw-small}`Image created in *ChemDoodle* and edited in *Affinity Publisher*.`
+:width: 95%
+**An $\rm E1cb$ substitution reaction**. This mechanism can eliminate a poor leaving group if the anionic intermediate can be formed by a base accepting the proton. An adjacent carbonyl group can make that proton acidic enough to be transferred to a strong base. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 (subsec-maw-react-elimorsub)=
@@ -165,7 +151,7 @@ Aldehydes and ketones can undergo addition reactions. We have already discussed 
 :label: fig-03-reactions-cyclicglc
 :alt: Example of a Hemiacetal Formation
 :width: 100%
-**Formation of a hemiacetal**. An alcohol adds to an aldehyde group to form a cyclic version of glucose. This is actually the most stable form of glucose and is the major reason why glucose does not kill you quickly. I hope you are looking forward to an explanation of that statement. &#x2E3A; {span .bhw-small}`Image created in *ChemDoodle* and edited in *Affinity Publisher*.`
+**Formation of a hemiacetal**. An alcohol adds to an aldehyde group to form a cyclic version of glucose. This is actually the most stable form of glucose and is the major reason why glucose does not kill you quickly. I hope you are looking forward to an explanation of that statement. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 (subsec-maw-react-redox)=
@@ -178,8 +164,8 @@ In organic chemistry, you would have seen a reaction where carbonyl groups are r
 :::{figure} images/EI.png
 :label: fig-03-reactions-lialh4
 :alt: Example of a Reduction Reaction
-:width: 85%
-**A reduction reaction**. The hydride group of $\ce{LiAlH4}$ is transferred to the carbonyl group to make an alcohol. &#x2E3A; {span .bhw-small}`Image created in *ChemDoodle* and edited in *Affinity Publisher*.`
+:width: 90%
+**A reduction reaction**. The hydride group of $\ce{LiAlH4}$ is transferred to the carbonyl group to make an alcohol. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 ::::{admonition} {sc}`Organic chemistry review`
@@ -196,7 +182,7 @@ This exact reaction is carried out in nature using molecules that can donate hyd
 :label: fig-03-reactions-oxidize
 :alt: Example of a Biological Reduction Reaction
 :width: 90%
-**A biological oxidation reaction**: the reduction of dihydroxyacetone to glycerol. The NADH donates a hydride as a nucleophile to a carbonyl group. This is only possible due to careful alignment of the frontier molecular orbitals, and an enzyme can do that for us. This is an example of a biological reduction catalyzed by the enzyme *glycerol dehydrogenase*. Take note that the enzyme was named for the reverse direction of this reversible reaction. &#x2E3A; {span .bhw-small}`Image created in *ChemDoodle* and edited in *Affinity Publisher*.`
+**A biological oxidation reaction**: the reduction of dihydroxyacetone to glycerol. The NADH donates a hydride as a nucleophile to a carbonyl group. This is only possible due to careful alignment of the frontier molecular orbitals, and an enzyme can do that for us. This is an example of a biological reduction catalyzed by the enzyme *glycerol dehydrogenase*. Take note that the enzyme was named for the reverse direction of this reversible reaction. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 ::::{admonition} {sc}`Biology review`
@@ -215,7 +201,7 @@ A condensation reaction is when two molecules combine to make a new bond and wat
 :label: fig-03-reactions-ethercond
 :alt: Synthesis of an Ether via a Condensation Reaction
 :width: 85%
-**Synthesis of an ether via a condensation reaction**. The protonated hydroxide is a good leaving group, and can be substituted by another alcohol to make the ether. This reaction is completely reversible and conditions will determine which side is prevalent. If we remove water, the reaction will proceed toward products as shown. &#x2E3A; {span .bhw-small}`Image created in *ChemDoodle* and edited in *Affinity Publisher*.`
+**Synthesis of an ether via a condensation reaction**. The protonated hydroxide is a good leaving group, and can be substituted by another alcohol to make the ether. This reaction is completely reversible and conditions will determine which side is prevalent. If we remove water, the reaction will proceed toward products as shown. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 ::::{admonition} {sc}`Organic chemistry review`
@@ -230,7 +216,7 @@ In [](#fig-03-reactions-examplecond), I present some other condensation reaction
 :label: fig-03-reactions-examplecond
 :alt: Examples of Condensation Reactions
 :width: 60%
-**Examples of condensation reactions**. a) Ether synthesis, b) ester synthesis, c) amide synthesis, d) anhydride synthesis, e) acetal synthesis. These are all important classes of functional groups in biochemistry and none of them are made using condensation reactions. Later in this course you will see how these are achieved by coupling these reactions with another reaction, e.g. phosphate transfer from ATP. &#x2E3A; {span .bhw-small}`Image created in *ChemDoodle* and edited in *Affinity Publisher*.`
+**Examples of condensation reactions**. a) Ether synthesis, b) ester synthesis, c) amide synthesis, d) anhydride synthesis, e) acetal synthesis. These are all important classes of functional groups in biochemistry and none of them are made using condensation reactions. Later in this course you will see how these are achieved by coupling these reactions with another reaction, e.g. phosphate transfer from ATP. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 ::::{admonition} {sc}`Organic chemistry review`
@@ -245,7 +231,7 @@ The above discussion of condensation reactions actually just introduced examples
 :label: fig-03-reactions-examplehydrolysis
 :alt: Examples of Hydrolysis Reactions
 :width: 60%
-**Examples of hydrolysis reactions**. a) Ether hydrolysis, b) ester hydrolysis, c) amide hydrolysis, d) anhydride hydrolysis, e) acetal hydrolysis. In water, all of these reactions proceed completely to product. They would require strongly acidic or basic conditions to occur with any measurable rate (except for the anhydride reaction, which would be fairly rapid in neutral water). Later in this course we will see how enzymes can vastly increase the rate of hydrolysis in neutral conditions. &#x2E3A; {span .bhw-small}`Image created in *ChemDoodle* and edited in *Affinity Publisher*.`
+**Examples of hydrolysis reactions**. a) Ether hydrolysis, b) ester hydrolysis, c) amide hydrolysis, d) anhydride hydrolysis, e) acetal hydrolysis. In water, all of these reactions proceed completely to product. They would require strongly acidic or basic conditions to occur with any measurable rate (except for the anhydride reaction, which would be fairly rapid in neutral water). Later in this course we will see how enzymes can vastly increase the rate of hydrolysis in neutral conditions. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 (subsec-maw-react-acylsubs)=
@@ -273,14 +259,14 @@ You could consider that the $\ce{SOCl2}$ acted as a dehydration agent in the con
 :label: fig-03-reactions-thionylchloride
 :alt: Thionyl Chloride in Acyl Substitution
 :width: 65%
-**Thionyl chloride in acyl substitution**. Thionyl chloride can convert carboxylic acids to acyl chlorides, which can react with an alcohol to make an ester. Both reactions are unidirectional and are pushed forward by the high-energy nature of the reactants. &#x2E3A; {span .bhw-small}`Image created in *ChemDoodle* and edited in *Affinity Publisher*.`
+**Thionyl chloride in acyl substitution**. Thionyl chloride can convert carboxylic acids to acyl chlorides, which can react with an alcohol to make an ester. Both reactions are unidirectional and are pushed forward by the high-energy nature of the reactants. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 :::{figure} images/EO.png
 :label: fig-03-reactions-thionylchloridebutatp
 :alt: Acyl Substitution in Biochemistry
-:width: 75%
-**Acyl substitution in biochemistry**. The same approach as [](#fig-03-reactions-thionylchloride) is used in ester synthesis in biochemistry. Enzymes involved in triglyceride synthesis make esters by activating a carboxylic acid and substituting the leaving group with an alcohol. Here we use ATP to create a highly activated mixed anhydride which is used to make a high-energy thioester group, which can be substituted by an alcohol to make an ester. &#x2E3A; {span .bhw-small}`Image created in *ChemDoodle* and edited in *Affinity Publisher*.`
+:width: 85%
+**Acyl substitution in biochemistry**. The same approach as [](#fig-03-reactions-thionylchloride) is used in ester synthesis in biochemistry. Enzymes involved in triglyceride synthesis make esters by activating a carboxylic acid and substituting the leaving group with an alcohol. Here we use ATP to create a highly activated mixed anhydride which is used to make a high-energy thioester group, which can be substituted by an alcohol to make an ester. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 (subsec-maw-react-kingcarbonyl)=
@@ -300,5 +286,5 @@ There is much more organic chemistry to explore as we journey through biochemist
 :label: fig-03-reactions-aldol
 :alt: Example of Aldol Reaction in Biochemistry
 :width: 85%
-**The aldol reaction in biochemistry**. In the biosynthesis of glucose, two small sugars are combined to make fructose using the aldol reaction. The enzyme that catalyzes this reaction is called *aldolase*. In the aldol reactions, the carbon next to a carbonyl group can be made into a nucleophile with acid-base chemistry. Then this nucleophile can add to an aldehyde to make the new carbon-carbon bond. many biosynthesis reactions involve using the carbon adjacent to a carbonyl group as a nucleophile. &#x2E3A; {span .bhw-small}`Image created in *ChemDoodle* and edited in *Affinity Publisher*.`
+**The aldol reaction in biochemistry**. In the biosynthesis of glucose, two small sugars are combined to make fructose using the aldol reaction. The enzyme that catalyzes this reaction is called *aldolase*. In the aldol reactions, the carbon next to a carbonyl group can be made into a nucleophile with acid-base chemistry. Then this nucleophile can add to an aldehyde to make the new carbon-carbon bond. many biosynthesis reactions involve using the carbon adjacent to a carbonyl group as a nucleophile. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::

@@ -78,3 +78,4 @@ The structure and chemistry of a short list of important functional groups will 
 Bonding in molecules can be changed in a chemical reaction and we will explore the idea of moving electrons around to change bonds ([](#sec-molecules-react)). The new arrangement will have a different energy and so we will discuss thermodynamics and equilibrium ([](#sec-molecules-equil)). The kinetics of these reactions and the pathways by which they occur are discussed with the first hints of how we can use that knowledge to understand the function of enzymes ([](#sec-molecules-mech)).
 
 You will have seen all of these topics in greater detail in your previous general chemistry and organic chemistry courses, so I will try to be a brief as possible. Please review these topics on your own as necessary.
+

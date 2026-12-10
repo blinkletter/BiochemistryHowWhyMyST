@@ -14,6 +14,14 @@ pandas==2.2.3
 matplotlib==3.10.0
 plotly==5.24.1
 
+# ---- Psi4 (quantum chemistry) -- NOT installed by pip -------------------
+# Psi4 is not on PyPI; tools/setup-env.sh installs it with conda before
+# running pip on this file:
+#   conda install -p ./.venv -c conda-forge --override-channels psi4=1.11 numpy=2.4.6
+# numpy is pinned in that same conda command so conda keeps Colab's version
+# (psi4 1.11 accepts numpy >=1.25,<3).
+# psi4==1.11
+
 # ---- Installed by the notebooks themselves on Colab (%pip install) -------
 biopython
 py3Dmol

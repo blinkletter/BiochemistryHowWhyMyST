@@ -58,7 +58,7 @@ Lewis structure is almost all we will need, but to understand the nuances of bio
 :label: fig-03-h2mo
 :alt: Molecular Orbital Diagram for H2
 :width: 60%
-**Molecular orbital diagram for $\ce{H2}$**. Two $1s$ atomic orbitals (AOs) from a pair of hydrogen atoms combine to make the molecular orbital (MO) system that describes the hydrogen molecule. &#x2E3A; {span .bhw-small}`Image was made using Affinity Publisher.`
+**Molecular orbital diagram for $\ce{H2}$**. Two $1s$ atomic orbitals (AOs) from a pair of hydrogen atoms combine to make the molecular orbital (MO) system that describes the hydrogen molecule. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 Let us consider the example of the hydrogen molecule, $\ce{H2}$, as presented in [](#fig-03-h2mo). If we take two hydrogen atoms and place them at a bond-distance from each other, the $s$-orbitals will overlap. In [](#fig-03-h2mo), the simple math of creating MOs is shown. We start with an $s$ AO on each of the two hydrogen atoms. The orbitals have the same symmetry along the bond axis: they are both circular along that axis. They are the same size and have the same energy. We expect a significant interaction energy.
@@ -94,7 +94,7 @@ Let us ignore this more complicated math and shapes of these orbitals for now, a
 :label: fig-03-methanemos
 :width: 85%
 :alt: The Molecular Orbital Diagram for Methane
-**Molecular orbital diagram for methane**. The four AOs of carbon do not align with the observed positions of the hydrogen atoms. We can combine the four AOs from carbon with the four separate AOs of the four hydrogens and, using real math, produce a set of molecular orbitals that describe the system. We won’t be doing that math. We will use a less accurate, but more instructive approximation: hybrid atomic orbitals that follow the bond angles. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and then edited the image with Affinity Publisher.`
+**Molecular orbital diagram for methane**. The four AOs of carbon do not align with the observed positions of the hydrogen atoms. We can combine the four AOs from carbon with the four separate AOs of the four hydrogens and, using real math, produce a set of molecular orbitals that describe the system. We won’t be doing that math. We will use a less accurate, but more instructive approximation: hybrid atomic orbitals that follow the bond angles. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
  
@@ -133,7 +133,7 @@ To construct a set of four $sp^3$ hybrid orbitals, we will consider how the set 
 :label: fig-03-carbon-aos
 :alt: Atomic Orbitals on a Carbon Atom
 :width: 70%
-**Atomic orbitals available for constructing molecular orbitals**. a) I have chosen to align one of the bonds along the $x$-axis; b) All of the AOs in placed. The H 1s AOs do not align with the C 2p orbitals; c) We can consider the MO for each bond separately using hybrid atomic orbitals for carbon and here we will consider the bond aligned with the $x$-axis. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and Affinity Publisher.`
+**Atomic orbitals available for constructing molecular orbitals**. a) I have chosen to align one of the bonds along the $x$-axis; b) All of the AOs in placed. The H 1s AOs do not align with the C 2p orbitals; c) We can consider the MO for each bond separately using hybrid atomic orbitals for carbon and here we will consider the bond aligned with the $x$-axis. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 [](#fig-03-carbon-haos) shows only the atomic orbitals on carbon that align with the $\ce{C-H}$ bond along the $x$-axis. Two of the $p$-orbitals are at 90 ° to the axis of the bond so only the $p_x$ and $s$-orbital on the carbon can contribute to the bond. If we add them together we get an $sp^3$ hybrid atomic orbital (HAO). It resembles a $p$-orbital mixed with an $s$-orbital, and that is exactly what it is. The proportion of s and p is 25 % s and 75 % p for the case of $sp^3$ HAO. All four will be identical in shape and aligned with each of the fours $\ce{C-H}$ in tetrahedral methane.
@@ -142,7 +142,7 @@ To construct a set of four $sp^3$ hybrid orbitals, we will consider how the set 
 :label: fig-03-carbon-haos
 :alt: sp3 Hybrid Orbital on a Carbon Atom
 :width: 85%
-**A single sp{sup}`3` hybrid orbital**. SP{sup}`3` Hybrid atomic orbital available for constructing molecular orbitals. in methane. We will have four of these HAOs. The set of four $sp^3$ HAOs required using all four AOs (s, p{sup}`x`, p{sup}`y`, and p{sup}`z`). We can use this set of HAOs to construct MOs in a tetrahedral system. &#x2E3A; {span .bhw-small}`Image was made using Affinity Publisher.`
+**A single sp{sup}`3` hybrid orbital**. SP{sup}`3` Hybrid atomic orbital available for constructing molecular orbitals. in methane. We will have four of these HAOs. The set of four $sp^3$ HAOs required using all four AOs (s, p{sup}`x`, p{sup}`y`, and p{sup}`z`). We can use this set of HAOs to construct MOs in a tetrahedral system. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 In the end, $sp^3$ means a tetrahedral atom. [](#fig-03-carbon-haos-all) shows how we combined four AOs into four HAO for tetrahedral carbon.
@@ -151,7 +151,7 @@ In the end, $sp^3$ means a tetrahedral atom. [](#fig-03-carbon-haos-all) shows h
 :label: fig-03-carbon-haos-all
 :alt: sp3 Hybrid Orbital basis Set a Carbon Atom
 :width: 70%
-**sp{sup}`3` hybrid orbitals**. All sp{sup}`3` hybrid atomic orbitals available for constructing molecular orbitals in tetrahedral carbon systems. We started with four AOs that each had a different relationship with each bonded atom: the 2s and the 3p orbitals. We mathematically combined them into imaginary hybrid orbitals that align with each bond. Each of these four new $sp^3$ HAOs is identical in energy and aligned with each of the four bonds. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and Affinity Publisher.`
+**sp{sup}`3` hybrid orbitals**. All sp{sup}`3` hybrid atomic orbitals available for constructing molecular orbitals in tetrahedral carbon systems. We started with four AOs that each had a different relationship with each bonded atom: the 2s and the 3p orbitals. We mathematically combined them into imaginary hybrid orbitals that align with each bond. Each of these four new $sp^3$ HAOs is identical in energy and aligned with each of the four bonds. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 (subsec-maw-mo-methanemos)=
@@ -163,7 +163,7 @@ The MOs that describe the bonds are imagined to be each one of the four hybrid $
 :label: fig-03-methanemosfromhoas
 :alt: MOs for Methane
 :width: 75%
-**MOs for methane**. If we use $sp^3$ HOAs for carbon and combine them with the corresponding $s$-orbital in each $\ce{C-H}$ bond, we can quickly create a set of MOs that approximate the bonding and antibonding MOs of methane. Compare this with the true MO system described in [](#fig-03-methanemos). &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and Affinity Publisher.`
+**MOs for methane**. If we use $sp^3$ HOAs for carbon and combine them with the corresponding $s$-orbital in each $\ce{C-H}$ bond, we can quickly create a set of MOs that approximate the bonding and antibonding MOs of methane. Compare this with the true MO system described in [](#fig-03-methanemos). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 All of these bonding MOs constructed from $sp^3$ hybrid orbitals have circular symmetry along the bond axis. If we rotate one atom in the bond, it’s still a circle; no difference. Bonds that have circular symmetry along their axis are called $\sigma$-bonds and can rotate freely.
@@ -178,7 +178,7 @@ Let us now interpret the structure of ethane using Lewis structure as shown in [
 :label: fig-03-ethane
 :alt: Lewis Structure of Ethane
 :width: 20%
-**Lewis structure of ethane**. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle.`
+**Lewis structure of ethane**. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 In ethane, each of the two carbons bond with three hydrogens, as discussed above. The difference is the $\ce{C-C}$ bond. Here, we imagine the fourth $sp^3$ AO on each carbon interacting with a matching $sp^3$ AO from the other carbon to make the $\sigma$-orbital that describes the $\ce{C-C}$ bond. [](#fig-03-ethanehaos) depicts constructing molecular orbitals for ethane using a set of $sp^3$ HAOs.
@@ -187,7 +187,7 @@ In ethane, each of the two carbons bond with three hydrogens, as discussed above
 :label: fig-03-ethanehaos
 :alt: Electronic Structure of Ethane
 :width: 80%
-**Electronic structure of ethane**. Each carbon is tetrahedral, so we are using $sp^3$ HAOs to construct the molecular orbitals. There are eight $sp^3$ HAOs in total (four from each carbon). Six will be used in constructing $\ce{C-H}$ bonds and two (one from each carbon) will be combined to construct the $\ce{C-C}$ bond. We will have six $sigma$-bonding MOs and six $\sigma^*$-antibonding MOs describing the six $\ce{C-H}$ bonds. There will be one $\sigma$-bonding MO and one $\sigma^*$-antibonding MO describing the $\ce{C-C}$ bond. Because the $\ce{C-C}$ $\sigma$-bonding MO has circular symmetry along the axis of the bond, the central bond in ethane can rotate. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and Affinity Publisher.`
+**Electronic structure of ethane**. Each carbon is tetrahedral, so we are using $sp^3$ HAOs to construct the molecular orbitals. There are eight $sp^3$ HAOs in total (four from each carbon). Six will be used in constructing $\ce{C-H}$ bonds and two (one from each carbon) will be combined to construct the $\ce{C-C}$ bond. We will have six $sigma$-bonding MOs and six $\sigma^*$-antibonding MOs describing the six $\ce{C-H}$ bonds. There will be one $\sigma$-bonding MO and one $\sigma^*$-antibonding MO describing the $\ce{C-C}$ bond. Because the $\ce{C-C}$ $\sigma$-bonding MO has circular symmetry along the axis of the bond, the central bond in ethane can rotate. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 ::::{admonition} {sc}`Review of general chemistry`
@@ -205,7 +205,7 @@ In the case of ethene, the molecular formula has two fewer hydrogen atoms. If we
 :label: fig-03-ethene
 :alt: Lewis Structure of Ethene
 :width: 75%
-**Lewis structure of ethene**. To satisfy the octet rule and other rules of Lewis structure, proposing the two pairs of electrons between the carbon atoms, the classic double bond, is the only option. &#x2E3A; {span .bhw-small}``Image was made using ChemDoodle and edited with Affinity Publisher.`
+**Lewis structure of ethene**. To satisfy the octet rule and other rules of Lewis structure, proposing the two pairs of electrons between the carbon atoms, the classic double bond, is the only option. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 There are three groups of electrons around each carbon atom: the two $\ce{C-H}$ bonds and the grouping of two electron pairs in the double bond. VSEPR theory states that the shape around each carbon will place these groups as-far-apart-as-possible and the location of the groups around the carbon will be described by a flat triangle. We were able to predict the electron arrangement and structure of ethene using only Lewis structure and VSEPR theory, but we cannot explain why the double bond between the carbon atoms will not rotate.
@@ -224,7 +224,7 @@ We model planar triangular carbon atoms as being $sp^2$-hybridized. If the three
 :label: fig-03-haosethene
 :alt: sp2 HAOs of Ethene
 :width: 85%
-**Hybrid Atomic Orbitals for planar carbon systems**. $sp^2$ HAOs are constructed by useing all the AOs that can interact with other atoms in the planar triangular system. Only orbitals aligned with the $xy$ plane are used in this system. The unused $p$-orbital aligned with the $z$-axis is unchanged. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and Affinity Publisher.`
+**Hybrid Atomic Orbitals for planar carbon systems**. $sp^2$ HAOs are constructed by useing all the AOs that can interact with other atoms in the planar triangular system. Only orbitals aligned with the $xy$ plane are used in this system. The unused $p$-orbital aligned with the $z$-axis is unchanged. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 The extra $p$-orbital will be the one perpendicular to the $xy$ plane and it is unchanged. The other triangular carbon in ethene will also have a spare $p$-orbital perpendicular to the plane. If the planes of each triangle line up, then the two $p$-orbitals will be parallel along their two-fold axes of symmetry. Orbitals can combine if they have the same symmetry along a bond. Circles match with circles and dumbbells can match with dumbbells. This combination of two $p$-orbitals will create the famous $\pi$-orbital. This molecular orbital is lower in energy than the two original $p$-orbitals. If I were to rotate the triangular planes by spinning the bond, I would be moving the $p$-orbitals out of alignment and breaking the $\pi$-bond. This is why double bonds cannot rotate; we must break the bond and reform it as the rotation completes. That is a very high energy barrier,
@@ -235,7 +235,7 @@ The extra $p$-orbital will be the one perpendicular to the $xy$ plane and it is 
 :width: 80%
 **Molecular orbitals of ethene**. VSEPR theory shows us that the carbon atoms are planar triangular. We will use the three AOs in the $xy$ plane to make $sp^2$ HAOs. Combining these HAOs along their corresponding bonds gives us the $\sigma$-AOs that describe the connectivity of the molecule. Two $p$-AOs remain; one on each carbon. If the two planar carbons are coplanar, the two $p$-AOs can combine along their two-fold axis of symmetry to make the famous $\pi$ molecular orbital system.
 
-The interaction energy for the $\pi$ MO system is less than for the $\sigma$ MO system, so the energies of the $\pi$ bonding and $\pi^*$ antibonding MOs can be estimated to be placed between the low energy $\sigma$ bonding MOs and the high-energy $\sigma^*$ antibonding MOs. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and Affinity Publisher.`
+The interaction energy for the $\pi$ MO system is less than for the $\sigma$ MO system, so the energies of the $\pi$ bonding and $\pi^*$ antibonding MOs can be estimated to be placed between the low energy $\sigma$ bonding MOs and the high-energy $\sigma^*$ antibonding MOs. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 In the end, all $sp^2$-hybridized means is a planar atom with a triangular set of three $\sigma$ bonds and a $\pi$-bond.
@@ -278,7 +278,7 @@ Observe how these rules are applied in the case of ethylene as presented in [](#
 :label: fig-03-mosethenesimple
 :alt: Molecular Orbitals of Ethene
 :width: 85%
-**Molecular orbitals of ethene**. This is a simplified version of [](#fig-03-mosethene). The $\sigma$ bonds are described by bonding and anti-bonding MOs that are usually very high or low in energy. MOs from a reactant that is approaching are usually too far away in energy to significantly interact. The MOs available for interaction are in the middle of most MO energy diagrams; here it is the $\pi$ MOs that are most likely to be involved in reactions. MOs at intermediate energy levels can interact better with incoming MOs of nucleophiles. The MOs in the middle of our diagram are usually the ones associated with functional groups. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and Affinity Publisher.`
+**Molecular orbitals of ethene**. This is a simplified version of [](#fig-03-mosethene). The $\sigma$ bonds are described by bonding and anti-bonding MOs that are usually very high or low in energy. MOs from a reactant that is approaching are usually too far away in energy to significantly interact. The MOs available for interaction are in the middle of most MO energy diagrams; here it is the $\pi$ MOs that are most likely to be involved in reactions. MOs at intermediate energy levels can interact better with incoming MOs of nucleophiles. The MOs in the middle of our diagram are usually the ones associated with functional groups. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 The $\pi$ MO system of the double bond defines the reactivity of ethylene. The $\sigma$ bonds are too far removed from energy levels that match up with likely reactants and we do not see them involved in reactions that occur in biochemistry. The alkene group was likely the first functional group that you explored in your previous organic chemistry education and it is also the first functional group that I chose to review in this course.
@@ -288,5 +288,5 @@ The $\pi$ MO system of the double bond defines the reactivity of ethylene. The $
 
 There is a whole field in chemistry dedicated to accessing these $\sigma$ bonds in chemical transformations using heavy metals and their freaky atomic orbitals to do amazing things. Some of these metals are used in biochemistry for similar purposes. I hope you are looking forward to our discussion vitamin B{sub}`12` and the role of cobalt later in the course.
 
-Many biochemists investigate these amazing reactions and the metal cofactors that enable them. Bio-inorganic chemists investigate nature and take inspiration from nature to develope new metal based chemistries to improve our world.
+Many biochemists investigate these amazing reactions and the metal cofactors that enable them. Bio-inorganic chemists investigate nature and take inspiration from it to develop new metal-based chemistry to improve our world.
 ::::

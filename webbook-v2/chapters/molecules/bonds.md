@@ -36,7 +36,7 @@ One observation in the periodic table is the trend in electronegativity. This is
 :::{embed} #fig-molecules-bonds-electroneg-interactive
 :remove-input: true
 :::
-**Electronegativity trends across the rows of the periodic table**. A plot of Pauling electronegativity values along the periodic table. The common elements found in biomolecules are highlighted in green; the essential trace elements in red; and important salt ions in blue. Hover over an element to see its name and its Pauling and Allen electronegativities. See the code that made this plot on [its notebook page](#sec-molecules-bonds-electronegativity), or [open it in Colab](https://colab.research.google.com/github/blinkletter/BiochemistryHowWhyMyST/blob/main/webbook-v2/chapters/molecules/bonds-electronegativity.ipynb) to change it.
+**Electronegativity trends across the rows of the periodic table**. A plot of Pauling electronegativity values along the periodic table. The common elements found in biomolecules are highlighted in green; the essential trace elements in red; and important salt ions in blue. Hover over an element to see its name and its Pauling and Allen electronegativities. See the code that made this plot on [its notebook page](#sec-molecules-bonds-electronegativity).
 ::::
 
 ::::{admonition} {sc}`Review of general chemistry`
@@ -51,7 +51,7 @@ The energy to break up the ions in a salt crystal, the {sc}`lattice energy`, is 
 :label: fig-03-sodiumchlorineboom
 :alt: Ionic Bonding in NaCl
 :width: 60%
-**Ionic bonding in $\ce{NaCl}$**. Separating a pair of ions in gas phase take a large amount of energy. It takes even more energy to separate ions into gas phase from a crystal lattice.  &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and then edited with Affinity Publisher.`
+**Ionic bonding in $\ce{NaCl}$**. Separating a pair of ions in gas phase take a large amount of energy. It takes even more energy to separate ions into gas phase from a crystal lattice. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 
@@ -65,7 +65,7 @@ A bond can be imagined as a pair of electrons that is being shared between the a
 :label: fig-03-covalentmethane
 :alt: Covalent Bonds in Methane
 :width: 85%
-**Covalent bonds in methane**. The valence electrons of hydrogen and carbon pair up perfectly in $\ce{CH4}$. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and then edited with Affinity Publisher.`
+**Covalent bonds in methane**. The valence electrons of hydrogen and carbon pair up perfectly in $\ce{CH4}$. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 In Figure [{number}](#fig-03-covalentmethane), the structure of methane is shown in the classic Lewis dot structure as well as other versions of the Lewis structure. The Kekulé style is named after August Kekulé, who first drew atoms connected by lines long before electrons were discovered. Donald Cram popularized the “dash and wedge” style that denotes relative positions of atoms in 3D space. The tetrahedron reveals the tetrahedral structure of methane.
@@ -85,7 +85,7 @@ Oxygen can share electrons with hydrogen or carbon and make a covalent bond. Oxy
 :label: fig-03-polarcovalentbonds
 :alt: Polar Covalent Bonds
 :width: 85%
-**Polar Covalent Bonds**. Oxygen is more electronegative than hydrogen and the $\ce{O-H}$ bonds of water are highly polar. Observe that in the Kekulé style we often do not show the lone pairs. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and then edited with Affinity Publisher.`
+**Polar Covalent Bonds**. Oxygen is more electronegative than hydrogen and the $\ce{O-H}$ bonds of water are highly polar. Observe that in the Kekulé style we often do not show the lone pairs. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 The slight difference in charge means that the bond generates a weak electric field called a {sc}`dipole`. The dipoles of several polar bonds in a molecule will add up to a {sc}`net dipole` for a molecule. Assuming that the dipoles do not cancel out, the molecule will have a net electric field that will result in weak attractive forces between other dipoles, just like a bag of magnets might all stick together.[^fn8] The dissociation energies for the $\ce{C-O}$ and $\ce{O-H}$ polar bonds in methanol are 385 kJ mol⁻¹ and 440 kJ mol⁻¹, respectively. The $\ce{O-H}$ bond is slightly stronger than the $\ce{C-H}$ bond. This has been interpreted as the weak opposite charges adding some extra attractive force between the atoms, but the real answer is more complicated.
@@ -97,7 +97,7 @@ The slight difference in charge means that the bond generates a weak electric fi
 :label: fig-03-hydrogenbondswater
 :alt: Hydrogen Bonding
 :width: 175px
-**Hydrogen bonding in water**. Each molecule has two lone pairs that can accept H-bonds and two $\ce{O-H}$ bonds that can donate H-bonds. An extensive network of H-bonds defines the physical properties of water. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle.`
+**Hydrogen bonding in water**. Each molecule has two lone pairs that can accept H-bonds and two $\ce{O-H}$ bonds that can donate H-bonds. An extensive network of H-bonds defines the physical properties of water. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 Polar bonds between hydrogen and oxygen or nitrogen can align dipoles to orient the weakly electropositive hydrogen toward the weakly electronegative heteroatom. This dipole-dipole interaction is weakly stabilizing. But these groups can have a further, stronger association—the {sc}`hydrogen bond`. A hydrogen bond results when the electron-dense oxygen or nitrogen of one group donates a small amount of electron density to the electron-poor hydrogen atom on the adjacent group. This relaxes the uneven electron density and results in lower energy because electrons hate each other. The energy required to separate the hydrogen bond is highly dependant on the situation, but can be ball-parked at about 20 kJ mol⁻¹.
@@ -108,7 +108,7 @@ Stating that electrons hate each other was another bad analogy. Electrons are lo
 There are five other bad analogies in this chapter. Can you find them all? 
 :::
 
-In water, we will see that ionic bonds have almost no importance. Ask the rock salt what happened to it in water. Hydrogen bonds, although weak, have an important role in enabling and organizing the associations of molecules in water. We will return to this subject in [](#ch-water).
+In water, we will see that ionic bonds have almost no importance. Ask the rock salt what happened to it in water. Hydrogen bonds, although weak, have an important role in enabling and organizing the associations of molecules in water. We will return to this subject in the [](#ch-water) chapter.
 
 (subsec-maw-bonds-activity)=
 ### Activity: Making Molecules
@@ -135,7 +135,7 @@ I want to rename VSEPR theory to be AFAAP (as-far-apart-as-possible). Are you on
 :label: fig-03-activitylewisstructure
 :width: 70%
 :alt: Activity: Lewis Structure
-**Making molecules**. A nitrogen atom and three hydrogen atoms are combined to make ammonia. The Lewis structure and VSEPR theory reveal the electronic structure and shape of the molecule. By applying electronegativity, we can identify polar bonds and the dipole moment of the molecule. Hydrogen bonding acceptors and donors are identified. &#x2E3A; {span .bhw-small}`Image was made using ChemDoodle and then edited with Affinity Publisher.`
+**Making molecules**. A nitrogen atom and three hydrogen atoms are combined to make ammonia. The Lewis structure and VSEPR theory reveal the electronic structure and shape of the molecule. By applying electronegativity, we can identify polar bonds and the dipole moment of the molecule. Hydrogen bonding acceptors and donors are identified. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 

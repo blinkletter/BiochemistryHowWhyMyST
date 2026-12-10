@@ -5,6 +5,7 @@ The repository has its own Python environment in `.venv/` (not committed). It gi
 - **Python 3.13**, the version of the current Google Colab runtime (2026.10)
 - **`myst`** (mystmd 1.15, the same version the GitHub deploy uses)
 - the notebooks' libraries, with **numpy, pandas, matplotlib and plotly pinned to Colab's versions**, plus biopython and py3Dmol
+- **Psi4 1.11** for quantum-chemistry calculations, installed with conda from conda-forge because it is not on PyPI
 - Jupyter (`ipykernel`, `jupyter_server`) so notebooks can run locally and `myst` can execute them
 
 The list is in `requirements.txt`. Node.js (18 or later) must be installed, because `myst` runs on it.
@@ -15,7 +16,7 @@ The list is in `requirements.txt`. Node.js (18 or later) must be installed, beca
 tools/setup-env.sh
 ```
 
-It uses conda to get Python 3.13 (first time only), then installs `requirements.txt` with pip. Run it again after you edit `requirements.txt`. To start over, delete `.venv/` and run it again.
+It uses conda to get Python 3.13 (first time only) and Psi4, then installs `requirements.txt` with pip. Run it again after you edit `requirements.txt`. To start over, delete `.venv/` and run it again.
 
 When Colab moves to a new runtime, check https://research.google.com/colaboratory/runtime-version-faq.html and
 https://github.com/googlecolab/backend-info/blob/main/pip-freeze.txt, then update the Python version in `tools/setup-env.sh` and the pins in `requirements.txt`.

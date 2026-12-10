@@ -66,7 +66,7 @@ If we measure the ratio of the two conformations of butane at standard temperatu
 :label: fig-03-butane-equilibrium
 :alt: Full Rotation in Butane with Components
 :width: 70%
-**Complete rotational energy profile for butane**. This is a version of [](#fig-03-butane-pes) in which I have extended the $x$-axis to include the full turn of the central bond of butane. There is one state (*anti*) that is the energy minimum and two equivalent states that represent a second stable conformation (*gauche*). The enthalpy difference between the two options is 3.8 kJ mol⁻¹. See the code that made this plot on [its notebook page](XXX), or [open it in Colab](XXX) to change it. &#x2E3A; {span .bhw-small}`I created this image using *MatPlotLib* and data produced from the calculation. I used *Psi4* at the $\rm HF/6\text{-}31^*$ level of theory. I then edited it in *Affinity Publisher* to add chemical structures made using *ChemDoodle*.` 
+**Complete rotational energy profile for butane**. This is a version of [](#fig-03-butane-pes) in which I have extended the $x$-axis to include the full turn of the central bond of butane. There is one state (*anti*) that is the energy minimum and two equivalent states that represent a second stable conformation (*gauche*). The enthalpy difference between the two options is 3.8 kJ mol⁻¹. See the code that made this plot on [its notebook page](XXX). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)` 
 :::
 
 (subsec-maw-equil-freeenergy)=

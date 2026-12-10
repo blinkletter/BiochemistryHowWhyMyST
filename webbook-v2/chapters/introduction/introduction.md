@@ -44,7 +44,7 @@ What enabled the chemistry of life on Earth to progress past the single-cell sta
 :width: 50%
 :align: center
 
-**Prochlorococcus marinus**: No living thing has influenced the Earth’s geological history more than cyanobacteria. Below is a micrograph of *prochlorococcus*, perhaps the most significant contributor to oxygen production in the present day. It’s so small that it was not discovered until 1980 {cite:p}`Partensky1999`. &#x2E3A; {span .bhw-small}`Image of *prochlorococcus* accessed on April 2, 2026 from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Prochlorococcus_marinus.jpg). Licence: [CC-0](https://creativecommons.org/public-domain/cc0/)`
+**Prochlorococcus marinus**: No living thing has influenced the Earth’s geological history more than cyanobacteria. This image is a micrograph of *prochlorococcus* ([source](#sec-images-powerofbiochem-prochlorococcus)), perhaps the most significant contributor to oxygen production in the present day. It’s so small that it was not discovered until 1980 {cite:p}`Partensky1999`.
 :::
 
 It took more than two billion years for the waste oxygen to rust the iron out of the oceans and oxidize everything else on the surface of the Earth, such as the oxidation of hydrogen sulphide to make sulphates. Along the way, the environment was greatly altered, and the older forms of living chemistry had to adapt or die out. This change is often called the “Great Oxygen Catastrophe.” The old world was destroyed by toxic oxygen and remade. Simultaneously, atmospheric greenhouse gases were converted to biomass, which was deposited on the ocean floor. The Earth cooled and entered a period of global ice ages that lasted a hundred million years. Living chemistry froze the whole planet solid (perhaps more than once) {cite:p}`Fischer2016`.
@@ -83,7 +83,7 @@ Consider the information presented in [](#fig-00-introearthrocks). I combined a 
 :alt: The history of the rocks and the atmosphere on Earth
 :width: 80%
 :align: center
-**The history of the rocks and the atmosphere on Earth.** The colored plot shows the composition of the Earth’s crust represented by four types of rock. The black line expresses the fraction of oxygen in the atmosphere. &#x2E3A; {span .bhw-small}`I created this figure by using a plot of crust composition extracted the literature [@Walton2023] and a [plot of atmospheric oxygen](https://commons.wikimedia.org/wiki/File:Oxygenation-atm.svg) obtained from the Wikimedia Commons. I combined the two images using *Affinity Designer*.`
+**The history of the rocks and the atmosphere on Earth.** The colored plot shows the composition of the Earth’s crust represented by four types of rock. The black line expresses the fraction of oxygen in the atmosphere. ([sources](#sec-images-powerofbiochem-earthrocks))
 :::
 
 The living chemistry of oxygenic photosynthesis likely arose around three billion years ago (bya). The Great Oxygen Catastrophe occurred between 2.4 and 2 bya as the chemistry of photosynthesis became more efficient and Earth’s conditions changed. The arrival of algae and changes in plate tectonics caused an explosion in oxygen levels around 700 mya. In [](#fig-00-introearthrocks), observe the large change in the composition of the crust at those points. Many of the oxygen-powered animals in the Cambrian explosion used shells. They laid down enormous amounts of limestone sediment—a product of living chemistry.

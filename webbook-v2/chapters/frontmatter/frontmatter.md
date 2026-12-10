@@ -102,10 +102,12 @@ As you progress through this course, you will notice that I use an approach that
 :label: fig-frontmatter-fig1sugars
 :width: 40%
 :alt: Visual representations of glucose
-**Visual representations of glucose**. Glucose is shown in a dash-and-wedge, chair and Haworth projection notation. These three representations provide structural and chemical information. [CC BY-NC-SA](#sec-images-frontmatter-byauthor)
+**Visual representations of glucose**. Glucose is shown in a dash-and-wedge, chair and Haworth projection notation. These three representations provide structural and chemical information. {sc}`[cc by-nc-sa](#sec-images-foundations-byauthor)`
 :::
 
-To express chemical structures as Lewis diagrams, we will need software that can conveniently draw them. There are many free options available to students. The molecular diagrams in [](#fig-frontmatter-fig1sugars) were made using a program called [*Chemdoodle*](https://www.chemdoodle.com). It costs money. I suggest a free web tool called [*Ketcher*](https://lifescience.opensource.epam.com/KetcherDemoSA/index.html) for students. You can try it out in [](#fig-frontmatter-ketcher). Now that's interactive!
+
+
+To express chemical structures as Lewis diagrams, we will need software that can conveniently draw them. There are many free options available to students. The molecular diagrams in [](#fig-frontmatter-fig1sugars) were made using a program called [*Chemdoodle*](https://www.chemdoodle.com). It costs money. I suggest a free web tool called [*Ketcher*](https://lifescience.opensource.epam.com/ketcher/index.html) for students. You can try it out in [](#fig-frontmatter-ketcher). Now that's interactive!
 
 :::{iframe} https://blinkletter.github.io/BiochemistryHowWhyMyST/ketcher/index.html
 :width: 100%
@@ -132,7 +134,7 @@ To visualize the 3-dimensional structure of larger molecules and investigate int
 :label: fig-frontmatter-trypsin1
 :width: 50%
 :alt: Trypsin using ChimeraX
-**A visualization of *trypsin*** made with UCSF ChimeraX in the style of Irving Geis. [CC BY-NC-SA](#sec-images-frontmatter-proteinchimeraX)
+**A visualization of *trypsin*** made with UCSF ChimeraX in the style of Irving Geis. {sc}`[cc by-nc-sa](#sec-images-frontmatter-proteinchimeraX)`
 :::
 
 

@@ -35,7 +35,7 @@ Is there something special about biochemistry? For one thing, we must embrace wa
 :::{embed} #fig-molecules-elements-crust-interactive
 :remove-input: true
 :::
-**The abundance of the elements in the crust of the Earth.** The plot above, made with *Plotly*. Hover over a highlighted element to see its name, atomic number and abundance. Data from the CRC Handbook of Chemistry and Physics. See the code that made this plot on [its notebook page](#sec-molecules-elements-abundance), or [open it in Colab](https://colab.research.google.com/github/blinkletter/BiochemistryHowWhyMyST/blob/main/webbook-v2/chapters/molecules/elements-abundance.ipynb) to change it.
+**The abundance of the elements in the crust of the Earth.** The plot above, made with *Plotly*. Hover over a highlighted element to see its name, atomic number and abundance. Data from the CRC Handbook of Chemistry and Physics. See the code that made this plot on [its notebook page](#sec-molecules-elements-abundance).
 ::::
 
 It seems that biochemistry favours the lighter elements. Is this simply because they are available? If biochemistry is selecting these elements for chemical reasons, then one might hypothesize that they would become concentrated in biomass relative to the surroundings.
@@ -54,7 +54,7 @@ For my contribution, I will plot the elemental abundance observed in humans comp
 :::{embed} #fig-molecules-elements-humanseawater-interactive
 :remove-input: true
 :::
-**Comparing elemental abundance in humans and seawater**. *A plot of elemental abundance expressed as mass fraction of an element in human beings against the mass fraction in seawater. The common elements found in biomolecules are highlighted in green; the essential trace elements in red; and important salt ions in blue. For contrast, the most important industrial catalysts are highlighted in orange. Other elements of interest are indicated in black. See the code that made this plot on [its notebook page](#sec-molecules-elements-biosphere), or [open it in Colab](https://colab.research.google.com/github/blinkletter/BiochemistryHowWhyMyST/blob/main/webbook-v2/chapters/molecules/elements-biosphere.ipynb) to change it.
+**Comparing elemental abundance in humans and seawater**. *A plot of elemental abundance expressed as mass fraction of an element in human beings against the mass fraction in seawater. The common elements found in biomolecules are highlighted in green; the essential trace elements in red; and important salt ions in blue. For contrast, the most important industrial catalysts are highlighted in orange. Other elements of interest are indicated in black. See the code that made this plot on [its notebook page](#sec-molecules-elements-biosphere).
 ::::
 
 The elemental abundance of hydrogen and oxygen is very similar between humans and the ocean, highlighting the essential role of water in biochemistry. One striking observation is that the abundance of carbon, nitrogen, phosphorus, and iron is $10^{4}$ to $10^{7}$-fold greater in humans than in the sea. These elements are essential to life, and living things must fight for them. Nitrogen, phosphorus, and iron are in low supply in the ocean and are limiting nutrients in most marine ecosystems. Living chemistry is not merely selective for these elements; it must scheme and strategize about how to obtain them. Welcome to the struggle.
@@ -90,7 +90,7 @@ Almost every reaction in biochemistry is simply an acid-base interaction if you 
 :label: fig-03-periodictable
 :alt: Periodic Table of the Elements
 :width: 80%
-**The periodic table of the elements**. *Color highlights are the same as used in [](#fig-03-elementalabundance) and [](#fig-elementalhumansea). The common elements found in biomolecules are highlighted in green; the essential trace elements in red; and important salt ions in blue. For contrast, the most important industrial catalysts are highlighted in orange. Other elements of interest are indicated in black. Extremely rare or non-existent radioactive elements are faded.* &#x2E3A; {span .bhw-small}`Image was obtained from the [Wikimedia commons](https://commons.wikimedia.org/wiki/File:White_periodic_table.svg) on April 30, 2026. Public domain. I edited the image with Affinity Publisher.`
+**The periodic table of the elements**. Color highlights are the same as used in [](#fig-03-elementalabundance) and [](#fig-elementalhumansea). The common elements found in biomolecules are highlighted in green; the essential trace elements in red; and important salt ions in blue. For contrast, the most important industrial catalysts are highlighted in orange. Other elements of interest are indicated in black. Extremely rare or non-existent radioactive elements are faded. ([source](#sec-images-molecules-periodic))
 :::
 
 
@@ -127,7 +127,7 @@ Living chemistry works by taking advantage of systems that are far from equilibr
 :label: fig-03-worms
 :width: 300px
 :alt: Image of Hydrothermal Vent Worms
-**Weird worms** living near hydrothermal vents in the deep ocean have a symbiotic relationship with bacteria that power their metabolism by transferring electrons from sulphur to oxygen. &#x2E3A; {span .bhw-small}`Image from [oceaninfo.com](https://oceaninfo.com/animals/giant-tube-worm/). Open access CC BY-NC-SA 2.0.`
+**Weird worms** living near hydrothermal vents in the deep ocean have a symbiotic relationship with bacteria that power their metabolism by transferring electrons from sulphur to oxygen. ([source](#sec-images-molecules-worms))
 :::
 
 

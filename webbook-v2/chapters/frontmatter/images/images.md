@@ -31,7 +31,7 @@ The images for these two textbook covers for Lehninger and Stryer are taken from
 
 :::{image} textbook-covers.png
 :label: frontmatter-image-00-textbooks
-:width: 50%
+:width: 40%
 :alt: Biochemistry Textbook Covers
 :::
 
@@ -44,20 +44,21 @@ Image obtained from the [LibreBooks website](https://www.libretexts.org) on Apri
 
 :::{image} LibreTextLogo.png
 :label: frontmatter-image-00-librebooks
-:width: 50%
+:width: 40%
 :alt: LibreBooks options for textbooks
 :::
 
 **The LibreBooks project** strives to provide open educational resources for university courses.
 
+%%%%%%%%%%%%%%%%%%%%%%%
+% Statement about copyright of original material provided by the author
+% located at ./webbook-v2/authorcopyrightnote.md
+
 (sec-images-frontmatter-byauthor)=
-## Image created by author
+```{include} ../../../authorcopyrightnote.md
+```
+%%%%%%%%%%%%%%%%%%%%%%%
 
-All Lewis structures and reaction schemes are made using [*Chemdoodle*](https://www.chemdoodle.com). Diagrams are made using *Affinty Designer 2.0* or *Affinity Publisher 2.0*. Both are no longer available and have been replaced by a free offering, [Affinity Studio](https://www.affinity.studio). I prefer the previous versions and continue to use them. Many chemical siagrams were made in *Chemdoodle* and edited in *Affinity Publisher*.
-
-Fonts used in diagrams and chemical structures are standard web fonts like Helvetica, Time New Roman and Symbol. The handwriting font used for sidenotes in some diagrams is [Architect's Daughter](https://fonts.google.com/specimen/Architects+Daughter), designed by Kimberly Geswein. It is an open source font available for free use under the [SIL Open Font License](https://openfontlicense.org).
-
-All images are released under the [Creative Commons BY-NC-SA license](https://creativecommons.org/cc-licenses/). Share and share-alike.
 
 
 (sec-images-frontmatter-geis)=
@@ -69,7 +70,7 @@ Image of *Trypsin* by Irving Geis was obtained from the [RCSB Irving Geis archiv
 
 :::{image} geis.png
 :label: frontmatter-image-geis
-:width: 60%
+:width: 30%
 :alt: Trypsin by Irving Geis
 :::
 ***Trypsin* by Irving Geis**. Irving Geis’ 1974 drawing of the structure of* trypsin. *Scientists and artists have been making visualizations of biomolecules for more than half a century. 
@@ -80,7 +81,7 @@ Image of *Trypsin* by Irving Geis was obtained from the [RCSB Irving Geis archiv
 I made this image of *trypsin* using the [*UCSF ChimeraX*](https://www.cgl.ucsf.edu/chimerax/) program. I tried to make it as similar to the classic Irving Geis image as possible. The [command file](2ptn_trace.cxc) use to make the image can be downloaded. The contents of the file are reproduced in the [expandable link](#sec-images-frontmatter-trypsinchimera1) below. The image is available under the [Creative Commons BY-NC-SA license](https://creativecommons.org/cc-licenses/). 
 
 :::{image} 2ptn_trace.png
-:width: 50%
+:width: 30%
 :alt: Trypsin using ChimeraX
 :::
 **A visualization of *trypsin*** made with UCSF ChimeraX in the style of Irving Geis. 
@@ -93,3 +94,7 @@ I made this image of *trypsin* using the [*UCSF ChimeraX*](https://www.cgl.ucsf.
 :lang: text
 ```
 ::::
+
+## *Ketcher*
+
+Interactive services used in this book are served from their sources and licensing information can be found there. However, the chemical drawing web app [*Ketcher*](https://lifescience.opensource.epam.com/ketcher/index.html) is copied as a standalone item in the repository of this web-book. *Ketcher* is available via the open-source [Apache License](https://www.apache.org/licenses/LICENSE-2.0).
