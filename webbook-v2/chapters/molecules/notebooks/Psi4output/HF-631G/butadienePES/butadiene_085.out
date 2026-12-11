@@ -1,0 +1,1403 @@
+
+    -----------------------------------------------------------------------
+          Psi4: An Open-Source Ab Initio Electronic Structure Package
+                               Psi4 1.11 release
+
+                         Git: Rev {} zzzzzzz 
+
+
+    D. G. A. Smith, L. A. Burns, A. C. Simmonett, R. M. Parrish,
+    M. C. Schieber, R. Galvelis, P. Kraus, H. Kruse, R. Di Remigio,
+    A. Alenaizan, A. M. James, S. Lehtola, J. P. Misiewicz, M. Scheurer,
+    R. A. Shaw, J. B. Schriber, Y. Xie, Z. L. Glick, D. A. Sirianni,
+    J. S. O'Brien, J. M. Waldrop, A. Kumar, E. G. Hohenstein,
+    B. P. Pritchard, B. R. Brooks, H. F. Schaefer III, A. Yu. Sokolov,
+    K. Patkowski, A. E. DePrince III, U. Bozkaya, R. A. King,
+    F. A. Evangelista, J. M. Turney, T. D. Crawford, C. D. Sherrill,
+    J. Chem. Phys. 152(18) 184108 (2020). https://doi.org/10.1063/5.0006002
+
+                            Additional Code Authors
+    E. T. Seidl, C. L. Janssen, E. F. Valeev, M. L. Leininger,
+    J. F. Gonthier, R. M. Richard, H. R. McAlexander, M. Saitow, X. Wang,
+    P. Verma, M. H. Lechner, A. Jiang, S. Behnle, A. G. Heide,
+    M. F. Herbst, D. L. Poole, T. Győri, E. C. Mitchell, J. P. Pederson,
+    and A. M. Wallace
+
+             Previous Authors, Complete List of Code Contributors,
+                       and Citations for Specific Modules
+    https://github.com/psi4/psi4/blob/master/codemeta.json
+    https://github.com/psi4/psi4/graphs/contributors
+    https://psicode.org/psi4manual/master/introduction.html#citing-psifour
+
+    -----------------------------------------------------------------------
+
+
+    Psi4 started on: Friday, 11 December 2026 06:50PM
+
+    Process ID: 66543
+    Host:       MonkeyBook.local
+    PSIDATADIR: /Users/blink/github/projects/BiochemistryHowWhyMyST/.venv/share/psi4
+    Memory:     3.7 GiB
+    Threads:    4
+    Addons:     a̶d̶c̶c̶, a̶m̶b̶i̶t̶, b̶s̶e̶, c̶c̶t̶3̶, c̶f̶o̶u̶r̶, c̶h̶e̶m̶p̶s̶2̶, c̶p̶p̶e̶, d̶d̶x̶,
+                d̶f̶t̶d̶3̶, d̶f̶t̶d̶4̶, dkh, ecpint, einsums, f̶o̶r̶t̶e̶, gauxc, g̶c̶p̶,
+                g̶d̶m̶a̶, g̶e̶o̶m̶e̶t̶r̶i̶c̶, g̶p̶u̶_̶d̶f̶c̶c̶, i̶n̶t̶e̶g̶r̶a̶t̶o̶r̶x̶x̶,
+                i̶p̶i̶, l̶i̶b̶e̶f̶p̶, m̶d̶i̶, m̶p̶2̶d̶, m̶r̶c̶c̶, ooo,
+                o̶p̶e̶n̶f̶e̶r̶m̶i̶o̶n̶p̶s̶i̶4̶, pcmsolver, p̶s̶i̶4̶f̶o̶c̶k̶c̶i̶, p̶s̶i̶x̶a̶s̶,
+                p̶y̶e̶i̶n̶s̶u̶m̶s̶, r̶e̶s̶p̶, s̶i̶m̶i̶n̶t̶, s̶n̶s̶m̶p̶2̶,
+                v̶2̶r̶d̶m̶_̶c̶a̶s̶s̶c̶f̶
+Molecule: Setting geometry variable DIHEDRAL to 85.000000
+
+Scratch directory: /Users/blink/PSI4_SCRATCH/
+gradient() will perform analytic gradient computation.
+   => Libint2 <=
+
+    Primary   basis highest AM E, G, H:  7, 6, 4
+    Auxiliary basis highest AM E, G, H:  7, 7, 6
+    Onebody   basis highest AM E, G, H:  -, -, -
+    Solid Harmonics ordering:            Gaussian
+
+*** tstart() called on MonkeyBook.local
+*** at Fri Dec 11 18:52:40 2026
+
+   => Loading Basis Set <=
+
+    Name: 6-31G
+    Role: ORBITAL
+    Keyword: BASIS
+    atoms 1-4  entry C          line    87 file /Users/blink/github/projects/BiochemistryHowWhyMyST/.venv/share/psi4/basis/6-31g.gbs 
+    atoms 5-10 entry H          line    26 file /Users/blink/github/projects/BiochemistryHowWhyMyST/.venv/share/psi4/basis/6-31g.gbs 
+
+
+         ---------------------------------------------------------
+                                   SCF
+               by Justin Turney, Rob Parrish, Andy Simmonett
+                          and Daniel G. A. Smith
+                              RHF Reference
+                        4 Threads,   3814 MiB Core
+         ---------------------------------------------------------
+
+  ==> Geometry <==
+
+    Molecular point group: c1
+    Full point group: C1
+
+    Geometry (in Angstrom), charge = 0, multiplicity = 1:
+
+       Center              X                  Y                   Z               Mass       
+    ------------   -----------------  -----------------  -----------------  -----------------
+         C           -0.278642154248     0.781891625203    -1.499518264304    12.000000000000
+         C           -0.278642154248     0.781891625203    -0.175298059397    12.000000000000
+         C           -0.278642154248    -0.433594232571     0.673854557531    12.000000000000
+         C            0.802778015043    -1.109471556869     1.030616955061    12.000000000000
+         H           -0.248014314507    -0.130601300287    -2.065199865647     1.007825032230
+         H           -0.304434917279     1.696032642737    -2.061782716950     1.007825032230
+         H           -0.339092913240     1.720831404971     0.351289892376     1.007825032230
+         H           -1.239092843907    -0.734480291067     1.060583310669     1.007825032230
+         H            1.782665216327    -0.828540923587     0.692273747886     1.007825032230
+         H            0.742662660439    -1.969920791229     1.669736378010     1.007825032230
+
+  Running in c1 symmetry.
+
+  Rotational constants: A =      0.87539  B =      0.16166  C =      0.15115 [cm^-1]
+  Rotational constants: A =  26243.65987  B =   4846.52887  C =   4531.27185 [MHz]
+  Nuclear repulsion =  104.503920094708548
+
+  Charge       = 0
+  Multiplicity = 1
+  Electrons    = 30
+  Nalpha       = 15
+  Nbeta        = 15
+
+  ==> Algorithm <==
+
+  SCF Algorithm Type is PK.
+  DIIS enabled.
+  MOM disabled.
+  Fractional occupation disabled.
+  Guess Type is SAD.
+  Energy threshold   = 1.00e-08
+  Density threshold  = 1.00e-08
+  Integral threshold = 1.00e-12
+
+  ==> Primary Basis <==
+
+  Basis Set: 6-31G
+    Blend: 6-31G
+    Number of shells: 32
+    Number of basis functions: 48
+    Number of Cartesian functions: 48
+    Spherical Harmonics?: false
+    Max angular momentum: 1
+
+  ==> Integral Setup <==
+
+  Using in-core PK algorithm.
+   Calculation information:
+      Number of atoms:                  10
+      Number of AO shells:              32
+      Number of primitives:             80
+      Number of atomic orbitals:        48
+      Number of basis functions:        48
+
+      Integral cutoff                 1.00e-12
+      Number of threads:                 4
+
+  Performing in-core PK
+  Using 1384152 doubles for integral storage.
+  We computed 150119 shell quartets total.
+  Whereas there are 139656 unique shell quartets.
+     7.49 percent of shell quartets recomputed by reordering.
+
+  ==> DiskJK: Disk-Based J/K Matrices <==
+
+    J tasked:                  Yes
+    K tasked:                  Yes
+    wK tasked:                  No
+    Memory [MiB]:             2861
+    Schwarz Cutoff:          1E-12
+
+    OpenMP threads:              4
+
+  Minimum eigenvalue in the overlap matrix is 5.9781992067E-03.
+  Reciprocal condition number of the overlap matrix is 1.2486285359E-03.
+    Using symmetric orthogonalization.
+
+  ==> Pre-Iterations <==
+
+  SCF Guess: Superposition of Atomic Densities via on-the-fly atomic UHF (no occupation information).
+
+   -------------------------
+    Irrep   Nso     Nmo    
+   -------------------------
+     A         48      48 
+   -------------------------
+    Total      48      48
+   -------------------------
+
+  ==> Iterations <==
+
+                        Total Energy        Delta E     RMS |[F,P]|
+
+   @RHF iter SAD:  -153.95966283392181   -1.53960e+02   0.00000e+00 
+   @RHF iter   1:  -154.78981046042415   -8.30148e-01   6.32736e-03 DIIS/ADIIS
+   @RHF iter   2:  -154.84967759379549   -5.98671e-02   1.99156e-03 DIIS/ADIIS
+   @RHF iter   3:  -154.85517753661100   -5.49994e-03   4.03885e-04 DIIS/ADIIS
+   @RHF iter   4:  -154.85558928908023   -4.11752e-04   8.56358e-05 DIIS
+   @RHF iter   5:  -154.85559956057511   -1.02715e-05   2.89623e-05 DIIS
+   @RHF iter   6:  -154.85560174873405   -2.18816e-06   8.83440e-06 DIIS
+   @RHF iter   7:  -154.85560197147376   -2.22740e-07   2.10892e-06 DIIS
+   @RHF iter   8:  -154.85560198614638   -1.46726e-08   2.30326e-07 DIIS
+   @RHF iter   9:  -154.85560198628494   -1.38556e-10   2.65121e-08 DIIS
+   @RHF iter  10:  -154.85560198628730   -2.35900e-12   4.77347e-09 DIIS
+  Energy and wave function converged.
+
+
+  ==> Post-Iterations <==
+
+    Orbital Energies [Eh]
+    ---------------------
+
+    Doubly Occupied:                                                      
+
+       1A    -11.238877     2A    -11.238168     3A    -11.224699  
+       4A    -11.224696     5A     -1.090410     6A     -1.002864  
+       7A     -0.830637     8A     -0.736540     9A     -0.654924  
+      10A     -0.616546    11A     -0.595843    12A     -0.538679  
+      13A     -0.479576    14A     -0.375680    15A     -0.359263  
+
+    Virtual:                                                              
+
+      16A      0.172277    17A      0.178854    18A      0.280917  
+      19A      0.288583    20A      0.300008    21A      0.300181  
+      22A      0.335368    23A      0.373267    24A      0.493436  
+      25A      0.494528    26A      0.538027    27A      0.728788  
+      28A      0.761460    29A      0.771149    30A      0.803678  
+      31A      0.843451    32A      0.894959    33A      0.914092  
+      34A      0.918777    35A      0.945091    36A      1.004950  
+      37A      1.024151    38A      1.146130    39A      1.171250  
+      40A      1.208520    41A      1.211560    42A      1.236869  
+      43A      1.257949    44A      1.296711    45A      1.375960  
+      46A      1.449618    47A      1.496913    48A      1.661292  
+
+    Final Occupation by Irrep:
+              A 
+    DOCC [    15 ]
+    NA   [    15 ]
+    NB   [    15 ]
+
+  @RHF Final Energy:  -154.85560198628730
+
+   => Energetics <=
+
+    Nuclear Repulsion Energy =            104.5039200947085476
+    One-Electron Energy =                -414.3042435549261882
+    Two-Electron Energy =                 154.9447214739303718
+    Total Energy =                       -154.8556019862872972
+
+Computation Completed
+
+
+Properties will be evaluated at   0.000000,   0.000000,   0.000000 [a0]
+
+Properties computed using the SCF density matrix
+
+
+ Multipole Moments:
+
+ ------------------------------------------------------------------------------------
+     Multipole            Electronic (a.u.)      Nuclear  (a.u.)        Total (a.u.)
+ ------------------------------------------------------------------------------------
+
+ L = 1.  Multiply by 2.5417464519 to convert [e a0] to [Debye]
+ Dipole X            :         -0.4140903            0.3700125           -0.0440778
+ Dipole Y            :          0.2588025           -0.2312543            0.0275482
+ Dipole Z            :          0.3704526           -0.3310198            0.0394328
+ Magnitude           :                                                    0.0652434
+
+ ------------------------------------------------------------------------------------
+
+*** tstop() called on MonkeyBook.local at Fri Dec 11 18:52:41 2026
+Module time:
+	user time   =       0.55 seconds =       0.01 minutes
+	system time =       0.03 seconds =       0.00 minutes
+	total time  =          1 seconds =       0.02 minutes
+Total time:
+	user time   =      94.73 seconds =       1.58 minutes
+	system time =       3.06 seconds =       0.05 minutes
+	total time  =         91 seconds =       1.52 minutes
+
+*** tstart() called on MonkeyBook.local
+*** at Fri Dec 11 18:52:41 2026
+
+
+         ------------------------------------------------------------
+                                   SCF GRAD                          
+                          Rob Parrish, Justin Turney,                
+                       Andy Simmonett, and Alex Sokolov              
+         ------------------------------------------------------------
+
+  ==> Geometry <==
+
+    Molecular point group: c1
+    Full point group: C1
+
+    Geometry (in Angstrom), charge = 0, multiplicity = 1:
+
+       Center              X                  Y                   Z               Mass       
+    ------------   -----------------  -----------------  -----------------  -----------------
+         C           -0.278642154248     0.781891625203    -1.499518264304    12.000000000000
+         C           -0.278642154248     0.781891625203    -0.175298059397    12.000000000000
+         C           -0.278642154248    -0.433594232571     0.673854557531    12.000000000000
+         C            0.802778015043    -1.109471556869     1.030616955061    12.000000000000
+         H           -0.248014314507    -0.130601300287    -2.065199865647     1.007825032230
+         H           -0.304434917279     1.696032642737    -2.061782716950     1.007825032230
+         H           -0.339092913240     1.720831404971     0.351289892376     1.007825032230
+         H           -1.239092843907    -0.734480291067     1.060583310669     1.007825032230
+         H            1.782665216327    -0.828540923587     0.692273747886     1.007825032230
+         H            0.742662660439    -1.969920791229     1.669736378010     1.007825032230
+
+  Nuclear repulsion =  104.503920094708548
+
+  ==> Basis Set <==
+
+  Basis Set: 6-31G
+    Blend: 6-31G
+    Number of shells: 32
+    Number of basis functions: 48
+    Number of Cartesian functions: 48
+    Spherical Harmonics?: false
+    Max angular momentum: 1
+
+  ==> DirectJKGrad: Integral-Direct SCF Gradients <==
+
+    Gradient:                    1
+    J tasked:                  Yes
+    K tasked:                  Yes
+    wK tasked:                  No
+    Integrals threads:           4
+    Schwarz Cutoff:          1E-12
+
+
+  -Total Gradient:
+     Atom            X                  Y                   Z
+    ------   -----------------  -----------------  -----------------
+       1       -0.002750562457     0.000019489796    -0.000338126824
+       2        0.004674811677     0.000155975899     0.001819118040
+       3       -0.001981997976    -0.001838959624    -0.004228156595
+       4        0.000504737845     0.001384127032     0.002347278805
+       5       -0.000186956178    -0.000009629594     0.000075418331
+       6        0.000077973950     0.000008983464     0.000004916544
+       7       -0.000293157926    -0.000086159226     0.000078143536
+       8        0.000010890062     0.000262574962     0.000174379057
+       9       -0.000039803087     0.000151351773     0.000127445197
+      10       -0.000015935911    -0.000047754483    -0.000060416092
+
+
+*** tstop() called on MonkeyBook.local at Fri Dec 11 18:52:41 2026
+Module time:
+	user time   =       0.58 seconds =       0.01 minutes
+	system time =       0.02 seconds =       0.00 minutes
+	total time  =          0 seconds =       0.00 minutes
+Total time:
+	user time   =      95.31 seconds =       1.59 minutes
+	system time =       3.08 seconds =       0.05 minutes
+	total time  =         91 seconds =       1.52 minutes
+
+    			-----------------------------------------
+
+    			 OPTKING 3.0: for geometry optimizations 
+
+    			     By R.A. King, Bethel University     
+
+    			        with contributions from          
+
+    			    A.V. Copan, J. Cayton, A. Heide      
+
+    			-----------------------------------------
+
+    
+	                            ===> Fragment 1 <== 
+
+	 Z (Atomic Numbers)          Masses                          Geom                  
+	       6.000000            12.000000         -0.52655736  1.47756103 -2.83367884   
+	       6.000000            12.000000         -0.52655736  1.47756103 -0.33126532   
+	       6.000000            12.000000         -0.52655736 -0.81937435  1.27340056   
+	       6.000000            12.000000          1.51703059 -2.09659739  1.94758379   
+	       1.000000             1.007825         -0.46867913 -0.24680069 -3.90266214   
+	       1.000000             1.007825         -0.57529862  3.20503719 -3.89620467   
+	       1.000000             1.007825         -0.64079274  3.25190006  0.66384169   
+	       1.000000             1.007825         -2.34154612 -1.38796659  2.00421199   
+	       1.000000             1.007825          3.36874903 -1.56571543  1.30820779   
+	       1.000000             1.007825          1.40342903 -3.72261078  3.15534446   
+
+	 - Coordinate -           - BOHR/RAD -       - ANG/DEG -
+	 R(1,2)           =         2.502414           1.324220
+	 R(1,5)           =         2.029655           1.074047
+	 R(1,6)           =         2.028672           1.073527
+	 R(2,3)           =         2.801939           1.482723
+	 R(2,7)           =         2.037539           1.078219
+	 R(3,4)           =         2.502414           1.324220
+	 R(3,8)           =         2.037539           1.078219
+	 R(4,9)           =         2.029655           1.074047
+	 R(4,10)          =         2.028672           1.073527
+	 B(1,2,3)         =         2.180590         124.938600
+	 B(1,2,7)         =         2.081036         119.234595
+	 B(2,1,5)         =         2.125489         121.781566
+	 B(2,1,6)         =         2.122049         121.584423
+	 B(2,3,4)         =         2.180590         124.938600
+	 B(2,3,8)         =         2.019918         115.732763
+	 B(3,2,7)         =         2.019918         115.732763
+	 B(3,4,9)         =         2.125489         121.781566
+	 B(3,4,10)        =         2.122049         121.584423
+	 B(4,3,8)         =         2.081036         119.234595
+	 B(5,1,6)         =         2.035636         116.633348
+	 B(9,4,10)        =         2.035636         116.633348
+	*D(1,2,3,4)       =         1.483530          85.000000
+	 D(1,2,3,8)       =        -1.720341         -98.568256
+	 D(2,3,4,9)       =        -0.033552          -1.922412
+	 D(2,3,4,10)      =         3.113385         178.383809
+	 D(3,2,1,5)       =        -0.033552          -1.922412
+	 D(3,2,1,6)       =         3.113385         178.383811
+	 D(4,3,2,7)       =        -1.720341         -98.568254
+	 D(5,1,2,7)       =        -3.110852        -178.238683
+	 D(6,1,2,7)       =         0.036085           2.067540
+	 D(7,2,3,8)       =         1.358974          77.863491
+	 D(8,3,4,9)       =        -3.110852        -178.238681
+	 D(8,3,4,10)      =         0.036085           2.067540
+
+
+	        --- Internal Coordinate Step in ANG or DEG, aJ/ANG or AJ/DEG ---
+	-------------------------------------------------------------------------------
+	           Coordinate      Previous         Force          Change          New 
+	           ----------      --------        ------          ------        ------
+	               R(1,2)       1.32422       -0.00212       -0.00022       1.32400
+	               R(1,5)       1.07405        0.00030        0.00005       1.07410
+	               R(1,6)       1.07353       -0.00003       -0.00000       1.07352
+	               R(2,3)       1.48272        0.00714        0.00134       1.48406
+	               R(2,7)       1.07822        0.00017        0.00003       1.07825
+	               R(3,4)       1.32422       -0.00212       -0.00022       1.32400
+	               R(3,8)       1.07822        0.00017        0.00003       1.07825
+	               R(4,9)       1.07405        0.00030        0.00005       1.07410
+	              R(4,10)       1.07353       -0.00003       -0.00000       1.07352
+	             B(1,2,3)     124.93860       -0.00000       -0.00404     124.93456
+	             B(1,2,7)     119.23460       -0.00001       -0.02792     119.20667
+	             B(2,1,5)     121.78157        0.00001        0.02969     121.81125
+	             B(2,1,6)     121.58442       -0.00000       -0.01257     121.57185
+	             B(2,3,4)     124.93860       -0.00000       -0.00404     124.93456
+	             B(2,3,8)     115.73276        0.00001        0.04882     115.78159
+	             B(3,2,7)     115.73276        0.00001        0.04882     115.78159
+	             B(3,4,9)     121.78157        0.00001        0.02969     121.81125
+	            B(3,4,10)     121.58442       -0.00000       -0.01257     121.57185
+	             B(4,3,8)     119.23460       -0.00001       -0.02792     119.20667
+	             B(5,1,6)     116.63335       -0.00000       -0.01819     116.61516
+	            B(9,4,10)     116.63335       -0.00000       -0.01819     116.61516
+	          *D(1,2,3,4)      85.00000        0.00000        0.00000      85.00000
+	           D(1,2,3,8)     -98.56826        0.00001        0.33458     -98.23368
+	           D(2,3,4,9)      -1.92241       -0.00001       -0.15393      -2.07635
+	          D(2,3,4,10)     178.38381       -0.00000        0.03643     178.42024
+	           D(3,2,1,5)      -1.92241       -0.00001       -0.15393      -2.07635
+	           D(3,2,1,6)     178.38381       -0.00000        0.03643     178.42024
+	           D(4,3,2,7)     -98.56825        0.00001        0.33457     -98.23368
+	           D(5,1,2,7)    -178.23868       -0.00002       -0.50164    -178.74033
+	           D(6,1,2,7)       2.06754       -0.00001       -0.31128       1.75626
+	           D(7,2,3,8)      77.86349        0.00001        0.66915      78.53264
+	           D(8,3,4,9)    -178.23868       -0.00002       -0.50165    -178.74033
+	          D(8,3,4,10)       2.06754       -0.00001       -0.31128       1.75626
+	-------------------------------------------------------------------------------
+
+	                                 ==> Convergence Check <==                                  
+    
+	Measures of convergence in internal coordinates in au.
+    
+	Criteria marked as inactive (o), active & met (*), and active & unmet ( ).
+
+	----------------------------------------------------------------------------------------------~
+	   Step    Total Energy     Delta E     Max Force     RMS Force      Max Disp      RMS Disp   ~
+	----------------------------------------------------------------------------------------------~
+	  Convergence Criteria     1.00e-06 *    3.00e-04 *             o    1.20e-03 *             o~
+	----------------------------------------------------------------------------------------------~
+	     1    -154.85560199   -1.55e+02      8.66e-04      1.85e-04 o    1.17e-02      3.66e-03 o  ~
+	----------------------------------------------------------------------------------------------
+
+Next Geometry in Ang 
+	Fragment 1 (Ang)
+
+	    C  -0.2801054262   0.7820721479  -1.4992570623
+	    C  -0.2797506769   0.7827334219  -0.1752609623
+	    C  -0.2790560849  -0.4334844805   0.6751795023
+	    C   0.8025892502  -1.1086195592   1.0318337201
+	    H  -0.2468368102  -0.1303572275  -2.0649929268
+	    H  -0.3058217440   1.6960581778  -2.0617681147
+	    H  -0.3347382607   1.7225463461   0.3504283209
+	    H  -1.2397471828  -0.7385078905   1.0581344910
+	    H   1.7822543533  -0.8292641486   0.6913809703
+	    H   0.7427570225  -1.9691385849   1.6708779965
+
+
+    Structure for next step:
+    Molecular point group: c1
+    Full point group: C1
+
+    Geometry (in Angstrom), charge = 0, multiplicity = 1:
+
+    C       
+    C             1    1.323996
+    C             2    1.484060      1  124.934559
+    C             3    1.323996      2  124.934559      1    DIHEDRAL
+    H             1    1.074100      2  121.811251      3   -2.076345
+    H             1    1.073522      5  116.615155      2  179.526774
+    H             2    1.078249      1  119.206672      3 -176.663980
+    H             3    1.078249      4  119.206672      2 -176.663982
+    H             4    1.074100      3  121.811251      2   -2.076346
+    H             4    1.073522      9  116.615155      3  179.526772
+
+    DIHEDRAL  =   85.0000000000
+
+
+Scratch directory: /Users/blink/PSI4_SCRATCH/
+gradient() will perform analytic gradient computation.
+   => Libint2 <=
+
+    Primary   basis highest AM E, G, H:  7, 6, 4
+    Auxiliary basis highest AM E, G, H:  7, 7, 6
+    Onebody   basis highest AM E, G, H:  -, -, -
+    Solid Harmonics ordering:            Gaussian
+
+*** tstart() called on MonkeyBook.local
+*** at Fri Dec 11 18:52:41 2026
+
+   => Loading Basis Set <=
+
+    Name: 6-31G
+    Role: ORBITAL
+    Keyword: BASIS
+    atoms 1-4  entry C          line    87 file /Users/blink/github/projects/BiochemistryHowWhyMyST/.venv/share/psi4/basis/6-31g.gbs 
+    atoms 5-10 entry H          line    26 file /Users/blink/github/projects/BiochemistryHowWhyMyST/.venv/share/psi4/basis/6-31g.gbs 
+
+
+         ---------------------------------------------------------
+                                   SCF
+               by Justin Turney, Rob Parrish, Andy Simmonett
+                          and Daniel G. A. Smith
+                              RHF Reference
+                        4 Threads,   3814 MiB Core
+         ---------------------------------------------------------
+
+  ==> Geometry <==
+
+    Molecular point group: c1
+    Full point group: C1
+
+    Geometry (in Angstrom), charge = 0, multiplicity = 1:
+
+       Center              X                  Y                   Z               Mass       
+    ------------   -----------------  -----------------  -----------------  -----------------
+         C           -0.278757748665     0.782524655042    -1.499518899208    12.000000000000
+         C           -0.278757748665     0.782524655042    -0.175522586467    12.000000000000
+         C           -0.278757748665    -0.434117940309     0.674310483835    12.000000000000
+         C            0.802532844118    -1.109846064204     1.030917260262    12.000000000000
+         H           -0.245687470269    -0.129634805954    -2.065701474491     1.007825032230
+         H           -0.303972615942     1.696801262455    -2.061580258438     1.007825032230
+         H           -0.333525750035     1.722095991433     0.350621271468     1.007825032230
+         H           -1.239668435602    -0.738963851250     1.056855660254     1.007825032230
+         H            1.782396291352    -0.830696652414     0.690866579852     1.007825032230
+         H            0.742199165292    -1.970661065400     1.669515613793     1.007825032230
+
+  Running in c1 symmetry.
+
+  Rotational constants: A =      0.87532  B =      0.16156  C =      0.15109 [cm^-1]
+  Rotational constants: A =  26241.51400  B =   4843.31571  C =   4529.49870 [MHz]
+  Nuclear repulsion =  104.486431409774582
+
+  Charge       = 0
+  Multiplicity = 1
+  Electrons    = 30
+  Nalpha       = 15
+  Nbeta        = 15
+
+  ==> Algorithm <==
+
+  SCF Algorithm Type is PK.
+  DIIS enabled.
+  MOM disabled.
+  Fractional occupation disabled.
+  Guess Type is READ.
+  Energy threshold   = 1.00e-08
+  Density threshold  = 1.00e-08
+  Integral threshold = 1.00e-12
+
+  ==> Primary Basis <==
+
+  Basis Set: 6-31G
+    Blend: 6-31G
+    Number of shells: 32
+    Number of basis functions: 48
+    Number of Cartesian functions: 48
+    Spherical Harmonics?: false
+    Max angular momentum: 1
+
+   => Loading Basis Set <=
+
+    Name: 6-31G
+    Role: ORBITAL
+    Keyword: BASIS
+    atoms 1-4  entry C          line    87 file /Users/blink/github/projects/BiochemistryHowWhyMyST/.venv/share/psi4/basis/6-31g.gbs 
+    atoms 5-10 entry H          line    26 file /Users/blink/github/projects/BiochemistryHowWhyMyST/.venv/share/psi4/basis/6-31g.gbs 
+
+  Reading orbitals from file /Users/blink/PSI4_SCRATCH/butadiene_085.default.66543.180.npy, no projection.
+
+  ==> Integral Setup <==
+
+  Using in-core PK algorithm.
+   Calculation information:
+      Number of atoms:                  10
+      Number of AO shells:              32
+      Number of primitives:             80
+      Number of atomic orbitals:        48
+      Number of basis functions:        48
+
+      Integral cutoff                 1.00e-12
+      Number of threads:                 4
+
+  Performing in-core PK
+  Using 1384152 doubles for integral storage.
+  We computed 150106 shell quartets total.
+  Whereas there are 139656 unique shell quartets.
+     7.48 percent of shell quartets recomputed by reordering.
+
+  ==> DiskJK: Disk-Based J/K Matrices <==
+
+    J tasked:                  Yes
+    K tasked:                  Yes
+    wK tasked:                  No
+    Memory [MiB]:             2861
+    Schwarz Cutoff:          1E-12
+
+    OpenMP threads:              4
+
+  Minimum eigenvalue in the overlap matrix is 5.9943963929E-03.
+  Reciprocal condition number of the overlap matrix is 1.2523648372E-03.
+    Using symmetric orthogonalization.
+
+  ==> Pre-Iterations <==
+
+  SCF Guess: Orbitals guess was supplied from a previous computation.
+
+   -------------------------------------------------------
+    Irrep   Nso     Nmo     Nalpha   Nbeta   Ndocc  Nsocc
+   -------------------------------------------------------
+     A         48      48      15      15      15       0
+   -------------------------------------------------------
+    Total      48      48      15      15      15       0
+   -------------------------------------------------------
+
+  ==> Iterations <==
+
+                        Total Energy        Delta E     RMS |[F,P]|
+
+   @RHF iter   0:  -154.85534875043317   -1.54855e+02   7.38883e-05 
+   @RHF iter   1:  -154.85560556321713   -2.56813e-04   1.19631e-05 DIIS
+   @RHF iter   2:  -154.85560600008139   -4.36864e-07   4.61851e-06 DIIS
+   @RHF iter   3:  -154.85560608144090   -8.13595e-08   2.22201e-06 DIIS
+   @RHF iter   4:  -154.85560609242441   -1.09835e-08   5.00891e-07 DIIS
+   @RHF iter   5:  -154.85560609357935   -1.15494e-09   1.29562e-07 DIIS
+   @RHF iter   6:  -154.85560609363841   -5.90603e-11   3.28313e-08 DIIS
+   @RHF iter   7:  -154.85560609364271   -4.29168e-12   7.23573e-09 DIIS
+  Energy and wave function converged.
+
+
+  ==> Post-Iterations <==
+
+    Orbital Energies [Eh]
+    ---------------------
+
+    Doubly Occupied:                                                      
+
+       1A    -11.238956     2A    -11.238252     3A    -11.224681  
+       4A    -11.224678     5A     -1.090240     6A     -1.002995  
+       7A     -0.830341     8A     -0.736660     9A     -0.654771  
+      10A     -0.616656    11A     -0.595680    12A     -0.538803  
+      13A     -0.479315    14A     -0.375364    15A     -0.359750  
+
+    Virtual:                                                              
+
+      16A      0.172697    17A      0.178479    18A      0.281118  
+      19A      0.288413    20A      0.299965    21A      0.300185  
+      22A      0.335182    23A      0.373356    24A      0.493678  
+      25A      0.494377    26A      0.537773    27A      0.728816  
+      28A      0.761240    29A      0.771328    30A      0.803297  
+      31A      0.843337    32A      0.894672    33A      0.915070  
+      34A      0.918563    35A      0.944800    36A      1.003729  
+      37A      1.024804    38A      1.146221    39A      1.171347  
+      40A      1.208197    41A      1.211477    42A      1.236766  
+      43A      1.257913    44A      1.296507    45A      1.375987  
+      46A      1.449898    47A      1.497215    48A      1.661403  
+
+    Final Occupation by Irrep:
+              A 
+    DOCC [    15 ]
+    NA   [    15 ]
+    NB   [    15 ]
+
+  @RHF Final Energy:  -154.85560609364271
+
+   => Energetics <=
+
+    Nuclear Repulsion Energy =            104.4864314097745819
+    One-Electron Energy =                -414.2697907121724938
+    Two-Electron Energy =                 154.9277532087552061
+    Total Energy =                       -154.8556060936427059
+
+Computation Completed
+
+
+Properties will be evaluated at   0.000000,   0.000000,   0.000000 [a0]
+
+Properties computed using the SCF density matrix
+
+
+ Multipole Moments:
+
+ ------------------------------------------------------------------------------------
+     Multipole            Electronic (a.u.)      Nuclear  (a.u.)        Total (a.u.)
+ ------------------------------------------------------------------------------------
+
+ L = 1.  Multiply by 2.5417464519 to convert [e a0] to [Debye]
+ Dipole X            :         -0.4183108            0.3766201           -0.0416907
+ Dipole Y            :          0.2614139           -0.2353603            0.0260536
+ Dipole Z            :          0.3742468           -0.3369477            0.0372991
+ Magnitude           :                                                    0.0617101
+
+ ------------------------------------------------------------------------------------
+
+*** tstop() called on MonkeyBook.local at Fri Dec 11 18:52:41 2026
+Module time:
+	user time   =       0.43 seconds =       0.01 minutes
+	system time =       0.01 seconds =       0.00 minutes
+	total time  =          0 seconds =       0.00 minutes
+Total time:
+	user time   =      95.82 seconds =       1.60 minutes
+	system time =       3.09 seconds =       0.05 minutes
+	total time  =         91 seconds =       1.52 minutes
+
+*** tstart() called on MonkeyBook.local
+*** at Fri Dec 11 18:52:41 2026
+
+
+         ------------------------------------------------------------
+                                   SCF GRAD                          
+                          Rob Parrish, Justin Turney,                
+                       Andy Simmonett, and Alex Sokolov              
+         ------------------------------------------------------------
+
+  ==> Geometry <==
+
+    Molecular point group: c1
+    Full point group: C1
+
+    Geometry (in Angstrom), charge = 0, multiplicity = 1:
+
+       Center              X                  Y                   Z               Mass       
+    ------------   -----------------  -----------------  -----------------  -----------------
+         C           -0.278757748665     0.782524655042    -1.499518899208    12.000000000000
+         C           -0.278757748665     0.782524655042    -0.175522586467    12.000000000000
+         C           -0.278757748665    -0.434117940309     0.674310483835    12.000000000000
+         C            0.802532844118    -1.109846064204     1.030917260262    12.000000000000
+         H           -0.245687470269    -0.129634805954    -2.065701474491     1.007825032230
+         H           -0.303972615942     1.696801262455    -2.061580258438     1.007825032230
+         H           -0.333525750035     1.722095991433     0.350621271468     1.007825032230
+         H           -1.239668435602    -0.738963851250     1.056855660254     1.007825032230
+         H            1.782396291352    -0.830696652414     0.690866579852     1.007825032230
+         H            0.742199165292    -1.970661065400     1.669515613793     1.007825032230
+
+  Nuclear repulsion =  104.486431409774582
+
+  ==> Basis Set <==
+
+  Basis Set: 6-31G
+    Blend: 6-31G
+    Number of shells: 32
+    Number of basis functions: 48
+    Number of Cartesian functions: 48
+    Spherical Harmonics?: false
+    Max angular momentum: 1
+
+  ==> DirectJKGrad: Integral-Direct SCF Gradients <==
+
+    Gradient:                    1
+    J tasked:                  Yes
+    K tasked:                  Yes
+    wK tasked:                  No
+    Integrals threads:           4
+    Schwarz Cutoff:          1E-12
+
+
+  -Total Gradient:
+     Atom            X                  Y                   Z
+    ------   -----------------  -----------------  -----------------
+       1       -0.002895429926     0.000074057324    -0.000023206524
+       2        0.004205254182     0.000701246754     0.001113735713
+       3       -0.001676127933    -0.002281766180    -0.003376453525
+       4        0.000229059191     0.001592232529     0.002408709344
+       5        0.000115486276    -0.000011018757     0.000026136955
+       6        0.000022501084    -0.000005238990     0.000014402462
+       7        0.000061415043     0.000046518162    -0.000006839743
+       8       -0.000026301913    -0.000068461376    -0.000024573576
+       9       -0.000025121047    -0.000045450484    -0.000106982762
+      10       -0.000010734955    -0.000002118984    -0.000024928344
+
+
+*** tstop() called on MonkeyBook.local at Fri Dec 11 18:52:41 2026
+Module time:
+	user time   =       0.66 seconds =       0.01 minutes
+	system time =       0.02 seconds =       0.00 minutes
+	total time  =          0 seconds =       0.00 minutes
+Total time:
+	user time   =      96.48 seconds =       1.61 minutes
+	system time =       3.11 seconds =       0.05 minutes
+	total time  =         91 seconds =       1.52 minutes
+
+    			-----------------------------------------
+
+    			 OPTKING 3.0: for geometry optimizations 
+
+    			     By R.A. King, Bethel University     
+
+    			        with contributions from          
+
+    			    A.V. Copan, J. Cayton, A. Heide      
+
+    			-----------------------------------------
+
+    
+	                            ===> Fragment 1 <== 
+
+	 Z (Atomic Numbers)          Masses                          Geom                  
+	       6.000000            12.000000         -0.52677580  1.47875728 -2.83368004   
+	       6.000000            12.000000         -0.52677580  1.47875728 -0.33168962   
+	       6.000000            12.000000         -0.52677580 -0.82036401  1.27426214   
+	       6.000000            12.000000          1.51656728 -2.09730510  1.94815128   
+	       1.000000             1.007825         -0.46428203 -0.24497428 -3.90361004   
+	       1.000000             1.007825         -0.57442499  3.20648968 -3.89582207   
+	       1.000000             1.007825         -0.63027232  3.25428979  0.66257818   
+	       1.000000             1.007825         -2.34263383 -1.39643930  1.99716775   
+	       1.000000             1.007825          3.36824084 -1.56978917  1.30554863   
+	       1.000000             1.007825          1.40255315 -3.72400970  3.15492727   
+
+	 - Coordinate -           - BOHR/RAD -       - ANG/DEG -
+	 R(1,2)           =         2.501990           1.323996
+	 R(1,5)           =         2.029755           1.074100
+	 R(1,6)           =         2.028663           1.073522
+	 R(2,3)           =         2.804468           1.484060
+	 R(2,7)           =         2.037596           1.078249
+	 R(3,4)           =         2.501990           1.323996
+	 R(3,8)           =         2.037596           1.078249
+	 R(4,9)           =         2.029755           1.074100
+	 R(4,10)          =         2.028663           1.073522
+	 B(1,2,3)         =         2.180519         124.934559
+	 B(1,2,7)         =         2.080549         119.206672
+	 B(2,1,5)         =         2.126007         121.811251
+	 B(2,1,6)         =         2.121829         121.571851
+	 B(2,3,4)         =         2.180519         124.934559
+	 B(2,3,8)         =         2.020770         115.781586
+	 B(3,2,7)         =         2.020770         115.781586
+	 B(3,4,9)         =         2.126007         121.811251
+	 B(3,4,10)        =         2.121829         121.571851
+	 B(4,3,8)         =         2.080549         119.206672
+	 B(5,1,6)         =         2.035318         116.615155
+	 B(9,4,10)        =         2.035318         116.615155
+	*D(1,2,3,4)       =         1.483530          85.000000
+	 D(1,2,3,8)       =        -1.714501         -98.233680
+	 D(2,3,4,9)       =        -0.036239          -2.076346
+	 D(2,3,4,10)      =         3.114021         178.420240
+	 D(3,2,1,5)       =        -0.036239          -2.076345
+	 D(3,2,1,6)       =         3.114021         178.420238
+	 D(4,3,2,7)       =        -1.714501         -98.233681
+	 D(5,1,2,7)       =        -3.119607        -178.740325
+	 D(6,1,2,7)       =         0.030652           1.756258
+	 D(7,2,3,8)       =         1.370653          78.532639
+	 D(8,3,4,9)       =        -3.119607        -178.740328
+	 D(8,3,4,10)      =         0.030652           1.756258
+
+
+	        --- Internal Coordinate Step in ANG or DEG, aJ/ANG or AJ/DEG ---
+	-------------------------------------------------------------------------------
+	           Coordinate      Previous         Force          Change          New 
+	           ----------      --------        ------          ------        ------
+	               R(1,2)       1.32400        0.00014       -0.00000       1.32400
+	               R(1,5)       1.07410        0.00001        0.00000       1.07410
+	               R(1,6)       1.07352        0.00010        0.00001       1.07354
+	               R(2,3)       1.48406       -0.00014        0.00006       1.48412
+	               R(2,7)       1.07825       -0.00028       -0.00004       1.07821
+	               R(3,4)       1.32400        0.00014       -0.00000       1.32400
+	               R(3,8)       1.07825       -0.00028       -0.00004       1.07821
+	               R(4,9)       1.07410        0.00001        0.00000       1.07410
+	              R(4,10)       1.07352        0.00010        0.00001       1.07354
+	             B(1,2,3)     124.93456       -0.00000       -0.01128     124.92328
+	             B(1,2,7)     119.20667        0.00000        0.01114     119.21781
+	             B(2,1,5)     121.81125        0.00000        0.01219     121.82344
+	             B(2,1,6)     121.57185       -0.00000       -0.00270     121.56916
+	             B(2,3,4)     124.93456       -0.00000       -0.01128     124.92328
+	             B(2,3,8)     115.78159       -0.00000       -0.00037     115.78121
+	             B(3,2,7)     115.78159       -0.00000       -0.00037     115.78121
+	             B(3,4,9)     121.81125        0.00000        0.01219     121.82344
+	            B(3,4,10)     121.57185       -0.00000       -0.00270     121.56916
+	             B(4,3,8)     119.20667        0.00000        0.01114     119.21781
+	             B(5,1,6)     116.61516       -0.00000       -0.00844     116.60672
+	            B(9,4,10)     116.61516       -0.00000       -0.00844     116.60672
+	          *D(1,2,3,4)      85.00000        0.00000        0.00000      85.00000
+	           D(1,2,3,8)     -98.23368       -0.00000       -0.01051     -98.24419
+	           D(2,3,4,9)      -2.07635        0.00001        0.13788      -1.93846
+	          D(2,3,4,10)     178.42024       -0.00000       -0.04573     178.37451
+	           D(3,2,1,5)      -2.07635        0.00001        0.13788      -1.93846
+	           D(3,2,1,6)     178.42024       -0.00000       -0.04572     178.37451
+	           D(4,3,2,7)     -98.23368       -0.00000       -0.01050     -98.24418
+	           D(5,1,2,7)    -178.74033        0.00001        0.14909    -178.59123
+	           D(6,1,2,7)       1.75626       -0.00000       -0.03451       1.72175
+	           D(7,2,3,8)      78.53264       -0.00000       -0.02101      78.51163
+	           D(8,3,4,9)    -178.74033        0.00001        0.14910    -178.59123
+	          D(8,3,4,10)       1.75626       -0.00000       -0.03451       1.72174
+	-------------------------------------------------------------------------------
+
+	                                 ==> Convergence Check <==                                  
+    
+	Measures of convergence in internal coordinates in au.
+    
+	Criteria marked as inactive (o), active & met (*), and active & unmet ( ).
+
+	----------------------------------------------------------------------------------------------
+	   Step    Total Energy     Delta E     Max Force     RMS Force      Max Disp      RMS Disp   
+	----------------------------------------------------------------------------------------------
+	  Convergence Criteria     1.00e-06 *    3.00e-04 *             o    1.20e-03 *             o
+	----------------------------------------------------------------------------------------------
+	     2    -154.85560609   -4.11e-06      1.04e-04 *    4.26e-05 o    2.60e-03      9.15e-04 o  ~
+	----------------------------------------------------------------------------------------------
+
+Next Geometry in Ang 
+	Fragment 1 (Ang)
+
+	    C  -0.2782020719   0.7825219409  -1.4995972277
+	    C  -0.2783754841   0.7825051667  -0.1756021640
+	    C  -0.2787149651  -0.4343641030   0.6740097643
+	    C   0.8025499299  -1.1102012943   1.0304831407
+	    H  -0.2474278357  -0.1295962486  -2.0659836495
+	    H  -0.3039025642   1.6968287140  -2.0616148320
+	    H  -0.3332121468   1.7219337650   0.3507105614
+	    H  -1.2396761462  -0.7389927883   1.0564927202
+	    H   1.7827564188  -0.8298726581   0.6923835879
+	    H   0.7422056482  -1.9707363098   1.6694817496
+
+
+    Structure for next step:
+    Molecular point group: c1
+    Full point group: C1
+
+    Geometry (in Angstrom), charge = 0, multiplicity = 1:
+
+    C       
+    C             1    1.323995
+    C             2    1.484120      1  124.923276
+    C             3    1.323995      2  124.923276      1    DIHEDRAL
+    H             1    1.074104      2  121.823437      3   -1.938462
+    H             1    1.073537      5  116.606716      2  179.701758
+    H             2    1.078211      1  119.217809      3 -176.652770
+    H             3    1.078211      4  119.217809      2 -176.652768
+    H             4    1.074104      3  121.823437      2   -1.938463
+    H             4    1.073537      9  116.606716      3  179.701759
+
+    DIHEDRAL  =   85.0000000000
+
+
+Scratch directory: /Users/blink/PSI4_SCRATCH/
+gradient() will perform analytic gradient computation.
+   => Libint2 <=
+
+    Primary   basis highest AM E, G, H:  7, 6, 4
+    Auxiliary basis highest AM E, G, H:  7, 7, 6
+    Onebody   basis highest AM E, G, H:  -, -, -
+    Solid Harmonics ordering:            Gaussian
+
+*** tstart() called on MonkeyBook.local
+*** at Fri Dec 11 18:52:41 2026
+
+   => Loading Basis Set <=
+
+    Name: 6-31G
+    Role: ORBITAL
+    Keyword: BASIS
+    atoms 1-4  entry C          line    87 file /Users/blink/github/projects/BiochemistryHowWhyMyST/.venv/share/psi4/basis/6-31g.gbs 
+    atoms 5-10 entry H          line    26 file /Users/blink/github/projects/BiochemistryHowWhyMyST/.venv/share/psi4/basis/6-31g.gbs 
+
+
+         ---------------------------------------------------------
+                                   SCF
+               by Justin Turney, Rob Parrish, Andy Simmonett
+                          and Daniel G. A. Smith
+                              RHF Reference
+                        4 Threads,   3814 MiB Core
+         ---------------------------------------------------------
+
+  ==> Geometry <==
+
+    Molecular point group: c1
+    Full point group: C1
+
+    Geometry (in Angstrom), charge = 0, multiplicity = 1:
+
+       Center              X                  Y                   Z               Mass       
+    ------------   -----------------  -----------------  -----------------  -----------------
+         C           -0.278748158852     0.782577511770    -1.499389097686    12.000000000000
+         C           -0.278748158852     0.782577511770    -0.175394022441    12.000000000000
+         C           -0.278748158852    -0.434281015134     0.674233359958    12.000000000000
+         C            0.802690138856    -1.109910897806     1.030573675410    12.000000000000
+         H           -0.247877052625    -0.129542080081    -2.065767989313     1.007825032230
+         H           -0.304693723362     1.696872314853    -2.061414914632     1.007825032230
+         H           -0.333692061119     1.722002490835     0.350913978654     1.007825032230
+         H           -1.239602091366    -0.739085050692     1.056846035244     1.007825032230
+         H            1.782799748790    -0.829402738314     0.692342189958     1.007825032230
+         H            0.742590930195    -1.970449103159     1.669591084957     1.007825032230
+
+  Running in c1 symmetry.
+
+  Rotational constants: A =      0.87524  B =      0.16156  C =      0.15110 [cm^-1]
+  Rotational constants: A =  26239.06358  B =   4843.31715  C =   4529.89867 [MHz]
+  Nuclear repulsion =  104.486340284931330
+
+  Charge       = 0
+  Multiplicity = 1
+  Electrons    = 30
+  Nalpha       = 15
+  Nbeta        = 15
+
+  ==> Algorithm <==
+
+  SCF Algorithm Type is PK.
+  DIIS enabled.
+  MOM disabled.
+  Fractional occupation disabled.
+  Guess Type is READ.
+  Energy threshold   = 1.00e-08
+  Density threshold  = 1.00e-08
+  Integral threshold = 1.00e-12
+
+  ==> Primary Basis <==
+
+  Basis Set: 6-31G
+    Blend: 6-31G
+    Number of shells: 32
+    Number of basis functions: 48
+    Number of Cartesian functions: 48
+    Spherical Harmonics?: false
+    Max angular momentum: 1
+
+   => Loading Basis Set <=
+
+    Name: 6-31G
+    Role: ORBITAL
+    Keyword: BASIS
+    atoms 1-4  entry C          line    87 file /Users/blink/github/projects/BiochemistryHowWhyMyST/.venv/share/psi4/basis/6-31g.gbs 
+    atoms 5-10 entry H          line    26 file /Users/blink/github/projects/BiochemistryHowWhyMyST/.venv/share/psi4/basis/6-31g.gbs 
+
+  Reading orbitals from file /Users/blink/PSI4_SCRATCH/butadiene_085.default.66543.180.npy, no projection.
+
+  ==> Integral Setup <==
+
+  Using in-core PK algorithm.
+   Calculation information:
+      Number of atoms:                  10
+      Number of AO shells:              32
+      Number of primitives:             80
+      Number of atomic orbitals:        48
+      Number of basis functions:        48
+
+      Integral cutoff                 1.00e-12
+      Number of threads:                 4
+
+  Performing in-core PK
+  Using 1384152 doubles for integral storage.
+  We computed 150105 shell quartets total.
+  Whereas there are 139656 unique shell quartets.
+     7.48 percent of shell quartets recomputed by reordering.
+
+  ==> DiskJK: Disk-Based J/K Matrices <==
+
+    J tasked:                  Yes
+    K tasked:                  Yes
+    wK tasked:                  No
+    Memory [MiB]:             2861
+    Schwarz Cutoff:          1E-12
+
+    OpenMP threads:              4
+
+  Minimum eigenvalue in the overlap matrix is 5.9982733292E-03.
+  Reciprocal condition number of the overlap matrix is 1.2531845752E-03.
+    Using symmetric orthogonalization.
+
+  ==> Pre-Iterations <==
+
+  SCF Guess: Orbitals guess was supplied from a previous computation.
+
+   -------------------------------------------------------
+    Irrep   Nso     Nmo     Nalpha   Nbeta   Ndocc  Nsocc
+   -------------------------------------------------------
+     A         48      48      15      15      15       0
+   -------------------------------------------------------
+    Total      48      48      15      15      15       0
+   -------------------------------------------------------
+
+  ==> Iterations <==
+
+                        Total Energy        Delta E     RMS |[F,P]|
+
+   @RHF iter   0:  -154.85559847987770   -1.54856e+02   1.88254e-05 
+   @RHF iter   1:  -154.85560645199044   -7.97211e-06   4.12159e-06 DIIS
+   @RHF iter   2:  -154.85560650268974   -5.06993e-08   1.52458e-06 DIIS
+   @RHF iter   3:  -154.85560651280576   -1.01160e-08   3.17307e-07 DIIS
+   @RHF iter   4:  -154.85560651327927   -4.73506e-10   1.10127e-07 DIIS
+   @RHF iter   5:  -154.85560651331721   -3.79430e-11   2.82989e-08 DIIS
+   @RHF iter   6:  -154.85560651331980   -2.58638e-12   8.23896e-09 DIIS
+  Energy and wave function converged.
+
+
+  ==> Post-Iterations <==
+
+    Orbital Energies [Eh]
+    ---------------------
+
+    Doubly Occupied:                                                      
+
+       1A    -11.238949     2A    -11.238245     3A    -11.224678  
+       4A    -11.224676     5A     -1.090231     6A     -1.002982  
+       7A     -0.830322     8A     -0.736682     9A     -0.654748  
+      10A     -0.616636    11A     -0.595711    12A     -0.538794  
+      13A     -0.479298    14A     -0.375387    15A     -0.359720  
+
+    Virtual:                                                              
+
+      16A      0.172710    17A      0.178484    18A      0.281121  
+      19A      0.288410    20A      0.300022    21A      0.300127  
+      22A      0.335187    23A      0.373381    24A      0.493660  
+      25A      0.494379    26A      0.537756    27A      0.728813  
+      28A      0.761244    29A      0.771219    30A      0.803341  
+      31A      0.843315    32A      0.894668    33A      0.915142  
+      34A      0.918572    35A      0.944732    36A      1.003933  
+      37A      1.024732    38A      1.146177    39A      1.171320  
+      40A      1.208217    41A      1.211542    42A      1.236772  
+      43A      1.257928    44A      1.296479    45A      1.375904  
+      46A      1.449862    47A      1.496985    48A      1.661611  
+
+    Final Occupation by Irrep:
+              A 
+    DOCC [    15 ]
+    NA   [    15 ]
+    NB   [    15 ]
+
+  @RHF Final Energy:  -154.85560651331980
+
+   => Energetics <=
+
+    Nuclear Repulsion Energy =            104.4863402849313303
+    One-Electron Energy =                -414.2697764359871826
+    Two-Electron Energy =                 154.9278296377360675
+    Total Energy =                       -154.8556065133197990
+
+Computation Completed
+
+
+Properties will be evaluated at   0.000000,   0.000000,   0.000000 [a0]
+
+Properties computed using the SCF density matrix
+
+
+ Multipole Moments:
+
+ ------------------------------------------------------------------------------------
+     Multipole            Electronic (a.u.)      Nuclear  (a.u.)        Total (a.u.)
+ ------------------------------------------------------------------------------------
+
+ L = 1.  Multiply by 2.5417464519 to convert [e a0] to [Debye]
+ Dipole X            :         -0.4171082            0.3745432           -0.0425650
+ Dipole Y            :          0.2605889           -0.2339963            0.0265926
+ Dipole Z            :          0.3732222           -0.3351356            0.0380866
+ Magnitude           :                                                    0.0630042
+
+ ------------------------------------------------------------------------------------
+
+*** tstop() called on MonkeyBook.local at Fri Dec 11 18:52:42 2026
+Module time:
+	user time   =       0.40 seconds =       0.01 minutes
+	system time =       0.02 seconds =       0.00 minutes
+	total time  =          1 seconds =       0.02 minutes
+Total time:
+	user time   =      96.97 seconds =       1.62 minutes
+	system time =       3.13 seconds =       0.05 minutes
+	total time  =         92 seconds =       1.53 minutes
+
+*** tstart() called on MonkeyBook.local
+*** at Fri Dec 11 18:52:42 2026
+
+
+         ------------------------------------------------------------
+                                   SCF GRAD                          
+                          Rob Parrish, Justin Turney,                
+                       Andy Simmonett, and Alex Sokolov              
+         ------------------------------------------------------------
+
+  ==> Geometry <==
+
+    Molecular point group: c1
+    Full point group: C1
+
+    Geometry (in Angstrom), charge = 0, multiplicity = 1:
+
+       Center              X                  Y                   Z               Mass       
+    ------------   -----------------  -----------------  -----------------  -----------------
+         C           -0.278748158852     0.782577511770    -1.499389097686    12.000000000000
+         C           -0.278748158852     0.782577511770    -0.175394022441    12.000000000000
+         C           -0.278748158852    -0.434281015134     0.674233359958    12.000000000000
+         C            0.802690138856    -1.109910897806     1.030573675410    12.000000000000
+         H           -0.247877052625    -0.129542080081    -2.065767989313     1.007825032230
+         H           -0.304693723362     1.696872314853    -2.061414914632     1.007825032230
+         H           -0.333692061119     1.722002490835     0.350913978654     1.007825032230
+         H           -1.239602091366    -0.739085050692     1.056846035244     1.007825032230
+         H            1.782799748790    -0.829402738314     0.692342189958     1.007825032230
+         H            0.742590930195    -1.970449103159     1.669591084957     1.007825032230
+
+  Nuclear repulsion =  104.486340284931330
+
+  ==> Basis Set <==
+
+  Basis Set: 6-31G
+    Blend: 6-31G
+    Number of shells: 32
+    Number of basis functions: 48
+    Number of Cartesian functions: 48
+    Spherical Harmonics?: false
+    Max angular momentum: 1
+
+  ==> DirectJKGrad: Integral-Direct SCF Gradients <==
+
+    Gradient:                    1
+    J tasked:                  Yes
+    K tasked:                  Yes
+    wK tasked:                  No
+    Integrals threads:           4
+    Schwarz Cutoff:          1E-12
+
+
+  -Total Gradient:
+     Atom            X                  Y                   Z
+    ------   -----------------  -----------------  -----------------
+       1       -0.002623963112     0.000030115881     0.000000542440
+       2        0.004181549683     0.000788882203     0.001102297876
+       3       -0.001714694320    -0.002330061775    -0.003309585072
+       4        0.000211060121     0.001477344602     0.002158462030
+       5       -0.000024516966    -0.000009248519    -0.000000368884
+       6       -0.000038683316    -0.000004554871     0.000008886165
+       7        0.000008626353     0.000013411715    -0.000003169324
+       8       -0.000005805182    -0.000015162604     0.000000652453
+       9        0.000007714017     0.000019743749     0.000015401573
+      10       -0.000001287277     0.000029529618     0.000026880742
+
+
+*** tstop() called on MonkeyBook.local at Fri Dec 11 18:52:42 2026
+Module time:
+	user time   =       0.71 seconds =       0.01 minutes
+	system time =       0.01 seconds =       0.00 minutes
+	total time  =          0 seconds =       0.00 minutes
+Total time:
+	user time   =      97.68 seconds =       1.63 minutes
+	system time =       3.14 seconds =       0.05 minutes
+	total time  =         92 seconds =       1.53 minutes
+
+    			-----------------------------------------
+
+    			 OPTKING 3.0: for geometry optimizations 
+
+    			     By R.A. King, Bethel University     
+
+    			        with contributions from          
+
+    			    A.V. Copan, J. Cayton, A. Heide      
+
+    			-----------------------------------------
+
+    
+	                            ===> Fragment 1 <== 
+
+	 Z (Atomic Numbers)          Masses                          Geom                  
+	       6.000000            12.000000         -0.52675768  1.47885717 -2.83343475   
+	       6.000000            12.000000         -0.52675768  1.47885717 -0.33144667   
+	       6.000000            12.000000         -0.52675768 -0.82067218  1.27411639   
+	       6.000000            12.000000          1.51686453 -2.09742762  1.94750200   
+	       1.000000             1.007825         -0.46841974 -0.24479905 -3.90373574   
+	       1.000000             1.007825         -0.57578769  3.20662394 -3.89550962   
+	       1.000000             1.007825         -0.63058661  3.25411310  0.66313131   
+	       1.000000             1.007825         -2.34250846 -1.39666833  1.99714956   
+	       1.000000             1.007825          3.36900326 -1.56734402  1.30833712   
+	       1.000000             1.007825          1.40329348 -3.72360915  3.15506989   
+
+	 - Coordinate -           - BOHR/RAD -       - ANG/DEG -
+	 R(1,2)           =         2.501988           1.323995
+	 R(1,5)           =         2.029763           1.074104
+	 R(1,6)           =         2.028690           1.073537
+	 R(2,3)           =         2.804580           1.484120
+	 R(2,7)           =         2.037523           1.078211
+	 R(3,4)           =         2.501988           1.323995
+	 R(3,8)           =         2.037523           1.078211
+	 R(4,9)           =         2.029763           1.074104
+	 R(4,10)          =         2.028690           1.073537
+	 B(1,2,3)         =         2.180322         124.923276
+	 B(1,2,7)         =         2.080743         119.217809
+	 B(2,1,5)         =         2.126220         121.823437
+	 B(2,1,6)         =         2.121782         121.569156
+	 B(2,3,4)         =         2.180322         124.923276
+	 B(2,3,8)         =         2.020763         115.781211
+	 B(3,2,7)         =         2.020763         115.781212
+	 B(3,4,9)         =         2.126220         121.823437
+	 B(3,4,10)        =         2.121782         121.569155
+	 B(4,3,8)         =         2.080743         119.217809
+	 B(5,1,6)         =         2.035171         116.606716
+	 B(9,4,10)        =         2.035171         116.606716
+	*D(1,2,3,4)       =         1.483530          85.000000
+	 D(1,2,3,8)       =        -1.714685         -98.244186
+	 D(2,3,4,9)       =        -0.033833          -1.938463
+	 D(2,3,4,10)      =         3.113223         178.374513
+	 D(3,2,1,5)       =        -0.033833          -1.938462
+	 D(3,2,1,6)       =         3.113223         178.374515
+	 D(4,3,2,7)       =        -1.714684         -98.244184
+	 D(5,1,2,7)       =        -3.117005        -178.591232
+	 D(6,1,2,7)       =         0.030050           1.721745
+	 D(7,2,3,8)       =         1.370286          78.511630
+	 D(8,3,4,9)       =        -3.117005        -178.591231
+	 D(8,3,4,10)      =         0.030050           1.721745
+
+
+	        --- Internal Coordinate Step in ANG or DEG, aJ/ANG or AJ/DEG ---
+	-------------------------------------------------------------------------------
+	           Coordinate      Previous         Force          Change          New 
+	           ----------      --------        ------          ------        ------
+	               R(1,2)       1.32400        0.00007        0.00001       1.32400
+	               R(1,5)       1.07410       -0.00006       -0.00001       1.07410
+	               R(1,6)       1.07354        0.00006        0.00001       1.07355
+	               R(2,3)       1.48412       -0.00030       -0.00004       1.48408
+	               R(2,7)       1.07821       -0.00008       -0.00001       1.07820
+	               R(3,4)       1.32400        0.00007        0.00001       1.32400
+	               R(3,8)       1.07821       -0.00008       -0.00001       1.07820
+	               R(4,9)       1.07410       -0.00006       -0.00001       1.07410
+	              R(4,10)       1.07354        0.00006        0.00001       1.07355
+	             B(1,2,3)     124.92328       -0.00000       -0.00521     124.91807
+	             B(1,2,7)     119.21781        0.00000        0.00559     119.22340
+	             B(2,1,5)     121.82344        0.00000        0.00135     121.82479
+	             B(2,1,6)     121.56916        0.00000        0.00097     121.57013
+	             B(2,3,4)     124.92328       -0.00000       -0.00521     124.91807
+	             B(2,3,8)     115.78121        0.00000       -0.00057     115.78064
+	             B(3,2,7)     115.78121        0.00000       -0.00057     115.78064
+	             B(3,4,9)     121.82344        0.00000        0.00135     121.82479
+	            B(3,4,10)     121.56916        0.00000        0.00097     121.57013
+	             B(4,3,8)     119.21781        0.00000        0.00559     119.22339
+	             B(5,1,6)     116.60672       -0.00000       -0.00264     116.60407
+	            B(9,4,10)     116.60672       -0.00000       -0.00264     116.60407
+	          *D(1,2,3,4)      85.00000        0.00000        0.00000      85.00000
+	           D(1,2,3,8)     -98.24419       -0.00000       -0.00391     -98.24809
+	           D(2,3,4,9)      -1.93846       -0.00000       -0.02055      -1.95901
+	          D(2,3,4,10)     178.37451        0.00000        0.04502     178.41953
+	           D(3,2,1,5)      -1.93846       -0.00000       -0.02055      -1.95901
+	           D(3,2,1,6)     178.37451        0.00000        0.04501     178.41953
+	           D(4,3,2,7)     -98.24418       -0.00000       -0.00391     -98.24810
+	           D(5,1,2,7)    -178.59123       -0.00000       -0.01631    -178.60755
+	           D(6,1,2,7)       1.72175        0.00000        0.04925       1.77100
+	           D(7,2,3,8)      78.51163       -0.00000       -0.00782      78.50381
+	           D(8,3,4,9)    -178.59123       -0.00000       -0.01632    -178.60755
+	          D(8,3,4,10)       1.72174        0.00000        0.04925       1.77100
+	-------------------------------------------------------------------------------
+
+	                                 ==> Convergence Check <==                                  
+    
+	Measures of convergence in internal coordinates in au.
+    
+	Criteria marked as inactive (o), active & met (*), and active & unmet ( ).
+
+	----------------------------------------------------------------------------------------------
+	   Step    Total Energy     Delta E     Max Force     RMS Force      Max Disp      RMS Disp   
+	----------------------------------------------------------------------------------------------
+	  Convergence Criteria     1.00e-06 *    3.00e-04 *             o    1.20e-03 *             o
+	----------------------------------------------------------------------------------------------
+	     3    -154.85560651   -4.20e-07 *    3.68e-05 *    1.75e-05 o    8.60e-04 *    3.12e-04 o  ~
+	----------------------------------------------------------------------------------------------
+
+Next Geometry in Ang 
+	Fragment 1 (Ang)
+
+	    C  -0.2789240004   0.7824541559  -1.4992988356
+	    C  -0.2788951775   0.7826206813  -0.1752975504
+	    C  -0.2788387423  -0.4341756953   0.6743495156
+	    C   0.8027020998  -1.1096851455   1.0306300822
+	    H  -0.2477103281  -0.1297048065  -2.0655811642
+	    H  -0.3041919354   1.6966960468  -2.0614595576
+	    H  -0.3339226436   1.7220425859   0.3509783791
+	    H  -1.2396574578  -0.7389464866   1.0570374704
+	    H   1.7827254412  -0.8292977590   0.6920727150
+	    H   0.7426841569  -1.9706446331   1.6691032455
+
+
+    Final optimized geometry and variables:
+    Molecular point group: c1
+    Full point group: C1
+
+    Geometry (in Angstrom), charge = 0, multiplicity = 1:
+
+    C       
+    C             1    1.323995
+    C             2    1.484120      1  124.923276
+    C             3    1.323995      2  124.923276      1    DIHEDRAL
+    H             1    1.074104      2  121.823437      3   -1.938462
+    H             1    1.073537      5  116.606716      2  179.701758
+    H             2    1.078211      1  119.217809      3 -176.652770
+    H             3    1.078211      4  119.217809      2 -176.652768
+    H             4    1.074104      3  121.823437      2   -1.938463
+    H             4    1.073537      9  116.606716      3  179.701759
+
+    DIHEDRAL  =   85.0000000000
+

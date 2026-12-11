@@ -61,20 +61,48 @@ The subjects of [alkane conformations](https://openstax.org/books/organic-chemis
 
 [](#fig-03-butane-pes) shows the result of the calculations for butane. We already know how this should appear and we see the expected result. Butane was a major example in conformational analysis in your previous organic chemistry studies. It’s all coming back and it’s all going to actually be useful this time around. Understanding preferred conformations of flexible molecules will help us to interpret sugar chemistry and protein structure. Every course that you have ever taken has been to prepare you for biochemistry.
 
-
+<!-- Not using this image. replaced by interactive figure below.
 :::{figure} images/DB-butane_scan_hf-631G.png
 :label: fig-03-butane-pes
 :alt: Rotation in Butane
 :width: 70%
-**Rotational energy profile for butane**. Results of a potential energy scan for torsional rotation at the central bond of butane. The results are close to experimental values. See the code that made this plot on [its notebook page](XXX). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
-:::
+**Rotational energy profile for butane**. Results of a potential energy scan for torsional rotation at the central bond of butane. The results are close to experimental values. See the code that made this plot on [its notebook page](#sec-molecules-conjugation-butanePES). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
+::: 
+-->
 
-:::{figure} images/DC-butadiene_scan_hf-6-31G.png
+<!--  The interactive version of the figure in the notebook -->
+::::{figure}
+:label: fig-03-butane-pes
+:alt: Rotation in Butane
+:align: center
+:width: 70%
+:::{embed} #molecules-conjugation-scan-butane-plotting-energy-plotly
+:remove-input: true
+:::
+**Rotational energy profile for butane**. Results of a potential energy scan for torsional rotation at the central bond of butane. The results are close to experimental values. Hover over a point to see its angle and relative energy. See the code that made this plot on [its notebook page](#molecules-conjugation-scan-butane-plotting-energy-plotly). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
+::::
+
+
+<!-- :::{figure} images/DC-butadiene_scan_hf-6-31G.png
 :label: fig-03-butadiene-pes
 :alt: Rotation in Butadiene
 :width: 70%
 **Rotational energy profile for butadiene**. Results of a potential energy scan for torsional rotation at the central bond of butane. The conformations that have steric clash are lower in energy than the conformation with the least steric clash. Calculations were performed using a computational chemistry program. See the code that made this plot on [its notebook page](XXX). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)` 
 :::
+-->
+
+<!--  The interactive version of the figure in the notebook -->
+::::{figure}
+:label: fig-03-butadiene-pes
+:alt: Rotation in Butane
+:align: center
+:width: 70%
+:::{embed} #molecules-conjugation-scan-butadiene-plotting-energy-plotly
+:remove-input: true
+:::
+**Rotational energy profile for butadiene**. Results of a potential energy scan for torsional rotation at the central bond of butane. The conformations that have steric clash are lower in energy than the conformation with the least steric clash. Calculations were performed using a computational chemistry program. See the code that made this plot on [its notebook page](#molecules-conjugation-scan-butadiene-plotting-energy-plotly). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
+::::
+
 
 Now compare the plot in [](#fig-03-butane-pes) to the rotational energy scan for butadiene presented in [](#fig-03-butadiene-pes). We observe that the *syn* and *anti* conformers, both of which have significant steric clash, are the lowest in energy. To be conjugated, all of the atoms of the alkene groups must be in the same plane. The *syn* conformation shows the most steric clash and this pushes the stable conformation away from perfectly planar. Yet, we still see the demands of conjugation here; the system is trying to be planar and a dihedral angle of about 40 ° is a close as it can get. When the torsion angle approaches 90 °, we see an energy maximum. We are as far away from the planar ideal as possible here, and the two double bonds no longer have an electronic connection. They are now truly two separate $pi$-systems.
 
@@ -87,12 +115,25 @@ We can visualize the effect of conjugation in the case of bond rotation in butan
 
 In butane, the maximum steric clash costs about 25 kJ mol⁻¹ (according to the quantum calculation using a low level of theory). The steric clashes account for all the features of the potential energy profile for the bond rotation. In butadiene, the steric clashes cost less energy. The larger bond angles in the $sp^2$ carbon systems results in the groups being farther apart when they come toward each other. The maximum steric clash seems to cost about 15 kJ mol⁻¹. However, steric clash alone does not explain the energy profile. There is an increase in energy of the system as the stabilizing benefits of conjugation are lost when the bond torsion approaches 90 °. The cost of breaking conjugation seems to be about 25 kJ mol⁻¹, making it the largest effect in determining the stable conformations of butadiene.
 
-:::{figure} images/DD-butane_scan_gaussian2.png
+<!-- :::{figure} images/DD-butane_scan_gaussian2.png
 :label: fig-03-butane-gaussian
 :alt: Rotation in Butane with Components
 :width: 70%
 **Rotational energy profile for butane**. This is a version of [](#fig-03-butane-pes) in which I have added the individual contributions to the energy of rotation. Here we see that there are two kinds of steric clash that combine to create the energy profile: The $\ce{CH3-CH3}$ clash of the terminal methyl groups is the major energy barrier and the $\ce{H-CH3}$ clash of a terminal methyl group with one of the two hydrogen atoms is the other energy barrier. When combined, they account for the shape of the energy profile. See the code that made this plot on [its notebook page](XXX). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
+ -->
+
+::::{figure}
+:label: fig-03-butane-gaussian
+:alt: Rotation in Butane energy contributors
+:align: center
+:width: 70%
+:::{embed} #molecules-conjugation-scan-butane-gaussian-contribution-plotly
+:remove-input: true
+:::
+**Rotational energy profile for butane**. This is a version of [](#fig-03-butane-pes) in which I have added the individual contributions to the energy of rotation. Here we see that there are two kinds of steric clash that combine to create the energy profile: The $\ce{CH3-CH3}$ clash of the terminal methyl groups is the major energy barrier and the $\ce{H-CH3}$ clash of a terminal methyl group with one of the two hydrogen atoms is the other energy barrier. When combined, they account for the shape of the energy profile. See the code that made this plot on [its notebook page](molecules-conjugation-scan-butane-gaussian-contribution-plotly). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
+::::
+
 
 :::{figure} images/DE-butadiene_scan_Gaussian2.png
 :label: fig-03-butadiene-gaussian
@@ -100,6 +141,9 @@ In butane, the maximum steric clash costs about 25 kJ mol⁻¹ (according to th
 :width: 70%
 **Rotational energy profile for butadiene**. This is a version of [](#fig-03-butadiene-pes) in which I have added the individual contributions to the energy of rotation. Here we see that there are two kinds of steric clash that combine to create the energy profile: The $\ce{CH2-CH2}$ clash of the terminal methylene groups is the major energy barrier and the $\ce{H-CH2}$ clash of a terminal methylene group with one of the two hydrogen atoms is the other energy barrier. When combined, they do not account for the shape of the energy profile. There is a third contribution. A destabilization of the molecule occurs around 90 °. This is the electronic cost of breaking conjugation as the bond is twisted out of the planar ideal. See the code that made this plot on [its notebook page](XXX). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
+
+
+molecules-conjugation-scan-butane-gaussian-energy-plotly
 
 Conjugation can trump VSEPR considerations when proposing structures. The most stable conformations in butane prefer groups on the two central carbons to be staggered to minimize steric clash. This follows the “as far apart as possible” goals defined in VSEPR theory. In the case of butadiene, the terminal groups prefer to be in the same plane and will be eclipsed. This is because the energy stabilization due to combining the two $\pi$ systems into a single, larger system is greater than the costs incurred by adopting the required planar conformation.
 
