@@ -359,7 +359,7 @@ def show_scan(xyz_text, labels=None, interactive=True, interval=300, start=0,
     v = py3Dmol.view(width=width, height=height)
     v.addModelsAsFrames(xyz_text, "xyz")
     v.setStyle({"stick": {"radius": 0.05}, "sphere": {"scale": 0.15}})     # thinner bonds (default is 0.25)
-    v.setBackgroundColor("#f2f2f2")
+    v.setBackgroundColor("#ffffff")
     v.zoomTo()
     v.setFrame(start)
     viewer_html = v.write_html()          # HTML fragment; this also sets v.uniqueid

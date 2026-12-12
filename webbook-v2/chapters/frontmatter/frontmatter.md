@@ -256,6 +256,17 @@ I use the [Grammarly](https://grammarly.com) system to check grammar and organiz
 
 I like to make images and diagrams that have a crisp graphical appearance. I sometime add annotations in a font that resembles handwriting to give a feel of notes added by a person. I believe that this makes it clear what is part of the diagram and what is extra commentary.
 
+### A Note on the Use of LLM Systems
+
+I mentioned above that I have used LLM systems in making this book. All of the text in this book is written by me, the author. Modern spell checking and grammar tools use LLMs so the text has been touched by an artificial mind in a small way. I have used LLMs to analyze my writing and suggest improvements. Sometimes I agree and made a change, other I did not. For example, the LLM told me that "some students may not appreciate my 'attempts' at humour." I disagreed with that statement and ignored the sugegsted changes. This book contains only 'successes' in humour. 
+
+Where I have surrendered control to LLMs is in the technical systems used to produce this book. I have used LLMs to design and manage the *MyST* coding that underpins the book design itself. I have also leaned heavily on LLMs when making the *Python* code for interactive elements. It is easy to check the results of the LLM prompt with code; it works or it does not. Any error messages can be fed back to the LLM and the process can be repeated until the code does what is desired. The *Python* code for an interactive plot has nothing to do with biochemistry. 
+
+I have used LLMs as tools to build with other tools that present this book, not to guide the intellectual project itself. I find the writing produced by LLMs to be uniquely boring. I can't put my finger on why, but the words have no life. I can no longer tell for sure if text was written by an LLM, but I can say you for sure that it was bland.
+
+You could probably command an LLM to produce a book like my own (including appropriate interactive elements) and then let it go until it declared itself finished. Copy the table of contents of any modern biochemistry textbook and use that as the guide. Give it a try. I bet you'll hate it. And it might wrong. Unlike code, statements of fact cannot be tested inside the machine.
+
+We should all be using LLMs where we find them useful. I have been able to write *Python* code in minutes that would previously have taken me all day searching the web for stuff to copy and paste. I have found LLMs to be useless in writing prose. I get statements and then must check them against facts, and that can take a lot of time. For myself, it is faster to start with the facts, write my own words and then have the LLM criticise my work. 
 
 (sec-frontmatter-res)=
 ## Resources

@@ -76,7 +76,7 @@ A [list of functional groups](https://openstax.org/books/organic-chemistry/pages
 ::::
 
 (subsec-maw-fungroups-reactalcoholtocarbonyladdition)=
-### Our First Reaction: Nucleophilic Addition to a Carbonyl Group
+## Our First Reaction: Nucleophilic Addition to a Carbonyl Group
 
 An alcohol group can push a lone pair of electrons into the empty $\pi^*$ orbital of a carbonyl group. This is an example of a {sc}`nucleophilic addition` reaction. We added the oxygen of the alcohol to the carbon of the carbonyl and made a new bond. Functional groups are where the action is in biochemistry and the reactions that you learned in organic chemistry are all going to come back and show how they matter in the real world of living chemistry. Who cares about synthesizing medicines or making plastics? We’re talking about real life here! That is why biochemistry is the most important course that you will ever take.
 

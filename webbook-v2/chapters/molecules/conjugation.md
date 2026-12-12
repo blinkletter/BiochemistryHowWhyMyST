@@ -20,8 +20,6 @@ numbering:
 % are its \subsections. Figure/table/equation numbers continue from the
 % previous page; only the chapter landing page sets `start: 1`.
 
-(sec-maw-conjugation)=
-## Conjugation
 
 Functional groups with $\pi$ molecular orbital systems can combine their $\pi$ MOs if they are connected to each other. Groups with lone pairs that are adjacent to $\pi$ MOs have the option to adopt an electronic structure that makes a $p$ AO available to conjugate.
 
@@ -33,7 +31,7 @@ Functional groups with $\pi$ molecular orbital systems can combine their $\pi$ M
 :::
 
 (subsec-maw-conjugation-example1)=
-### An Example of Conjugation
+## An Example of Conjugation
 
 First let us consider the observation that butane rotates around the central bond to adopt conformers with minimal steric clash and butadiene prefers a planar structure that maximizes steric clash. There is clearly more going on in that central bond than just a $\sigma$ bond.
 
@@ -44,7 +42,9 @@ The subject of [conjugation of $\pi$-bonds](https://openstax.org/books/organic-c
 
 Here we will need MO theory to fully explain the observations. Lewis structure is often invoked to explain the preference for overall planar structure in butadiene through the use of resonance structures. I don’t like this approach because it sometimes requires us to propose ridiculously high-energy resonance contributors and then hand-wave how they are “minor” contributors (because they are ridiculous) but still important enough to cause the observed effect. Let us start with some observations that highlight the effect of conjugation on molecular structure.
 
-The central $\ce{C-C}$ bond of butane can rotate freely at room temperature. It is a $\sigma$-bond with circular symmetry along the bond axis and the bond remains the same no matter how it spins. The maximum energy barrier to rotation is about 20 kJ mol⁻¹ and is due to steric clash of the methyl groups. This value is widely agreed and easily determined by experimental or computational methods {cite:p}`Murcko1996`. The central $\ce{C-C}$ bond of butadiene can also rotate freely, but the most stable conformations are when there is maximum steric interactions between the groups on either end of that bond. The energy maximum is about 25 kJ mol⁻¹ and occurs at a torsion angle where steric clash is minimal. The energy required for bond rotation in butadiene is dominated by the electronic effect of conjugation and not steric interactions.
+The central $\ce{C-C}$ bond of butane can rotate freely at room temperature. It is a $\sigma$-bond with circular symmetry along the bond axis and the bond remains the same no matter how it spins. The maximum energy barrier to rotation is about 20 kJ mol⁻¹ and is due to steric clash of the methyl groups. This value is widely agreed and easily determined by experimental or computational methods {cite:p}`Murcko1996`. The central $\ce{C-C}$ bond of butadiene can also rotate freely, but the most stable conformations are when there is maximum steric interactions between the groups on either end of that bond. The energy maximum occurs at a torsion angle where steric clash is minimal. The energy required for bond rotation in butadiene is dominated by the electronic effect of conjugation and not steric interactions. 
+
+Conjugation will be as important as steric clash in interpretting conformations of biomolecules, especially protein.
 
 ::::{admonition} {sc}`Activity`
 :class: bhw-funfact dropdown
@@ -52,6 +52,7 @@ The central $\ce{C-C}$ bond of butane can rotate freely at room temperature. It 
 Go to the [notebook](XXX) and use the *Python* notebooks there to repeat the calculation for the rotational energy profile of butane and butadiene. Try alternate molecules like ethane and propane for non-conjugated cases, and acrolein or an amide for the effect of conjugation on the energy of rotation. All the information you need will be in the notebooks.
 ::::
 
+## Visualizing the Effect of Conjugation
 We can visualize this by comparing the energy profile for bond rotation in the cases of butane and butadiene. We can calculate the energies with the central bond rotation set to any value using a computational chemistry tool. In this activity, I used the *Psi4* package to perform quantum calculations to obtain the energies at a set of torsional angle between zero and 180 °. In butane, this will take us from a *syn* conformation, where the bulky carbon groups are clashing, to the *anti* conformation, where the bulky groups are as far apart as possible.
 
 ::::{admonition} {sc}`Organic chemistry review`
@@ -82,6 +83,20 @@ The subjects of [alkane conformations](https://openstax.org/books/organic-chemis
 **Rotational energy profile for butane**. Results of a potential energy scan for torsional rotation at the central bond of butane. The results are close to experimental values. Hover over a point to see its angle and relative energy. See the code that made this plot on [its notebook page](#molecules-conjugation-scan-butane-plotting-energy-plotly). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 ::::
 
+The interactive view in [](#fig-03-butane-interactive) shows the optimized structure of butadiene at each point of the scan. It uses the saved results, so the scan does not need to be run again. Drag the slider or press `Play` to watch the molecule turn about the central C–C bond.
+
+<!--  The interactive version of the figure in the notebook -->
+::::{figure}
+:label: fig-03-butane-interactive
+:alt: Rotation in Butane
+:align: center
+:width: 70%
+:::{embed} #molecules-conjugation-scan-viewer-butane
+:remove-input: true
+:::
+**Rotational of the Central Bond in butadiene**. Structure of butadiene at each point of the rotational scan. Drag the slider or press Play. Do you agree with the energy plot in [](#fig-03-butane-pes)? See the code that made this plot on [its notebook page](#molecules-conjugation-scan-butane-plotting-energy-plotly). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
+::::
+
 
 <!-- :::{figure} images/DC-butadiene_scan_hf-6-31G.png
 :label: fig-03-butadiene-pes
@@ -90,6 +105,9 @@ The subjects of [alkane conformations](https://openstax.org/books/organic-chemis
 **Rotational energy profile for butadiene**. Results of a potential energy scan for torsional rotation at the central bond of butane. The conformations that have steric clash are lower in energy than the conformation with the least steric clash. Calculations were performed using a computational chemistry program. See the code that made this plot on [its notebook page](XXX). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)` 
 :::
 -->
+
+
+Let us now consider the potential energy profile for bond rotation of butadiene shown in [](#fig-03-butadiene-pes).
 
 <!--  The interactive version of the figure in the notebook -->
 ::::{figure}
@@ -103,13 +121,26 @@ The subjects of [alkane conformations](https://openstax.org/books/organic-chemis
 **Rotational energy profile for butadiene**. Results of a potential energy scan for torsional rotation at the central bond of butane. The conformations that have steric clash are lower in energy than the conformation with the least steric clash. Calculations were performed using a computational chemistry program. Hover over a point to see its angle and relative energy. See the code that made this plot on [its notebook page](#molecules-conjugation-scan-butadiene-plotting-energy-plotly). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 ::::
 
+The interactive view in [](#fig-03-butadiene-interactive) shows the optimized structure of butadiene at each point of the scan. It uses the saved results, so the scan does not need to be run again. Drag the slider or press `Play` to watch the molecule turn about the central C–C bond.
 
-Now compare the plot in [](#fig-03-butane-pes) to the rotational energy scan for butadiene presented in [](#fig-03-butadiene-pes). We observe that the *syn* and *anti* conformers, both of which have significant steric clash, are the lowest in energy. To be conjugated, all of the atoms of the alkene groups must be in the same plane. The *syn* conformation shows the most steric clash and this pushes the stable conformation away from perfectly planar. Yet, we still see the demands of conjugation here; the system is trying to be planar and a dihedral angle of about 40 ° is a close as it can get. When the torsion angle approaches 90 °, we see an energy maximum. We are as far away from the planar ideal as possible here, and the two double bonds no longer have an electronic connection. They are now truly two separate $pi$-systems.
+::::{figure}
+:label: fig-03-butadiene-interactive
+:alt: Rotation in Butadiene
+:align: center
+:width: 70%
+:::{embed} #molecules-conjugation-scan-viewer-butadiene
+:remove-input: true
+:::
+**Rotational of the Central Bond in butadiene**. Structure of butadiene at each point of the rotational scan. Drag the slider or press Play. Do you agree with the energy plot in [](#fig-03-butadiene-pes)? See the code that made this plot on [its notebook page](#molecules-conjugation-scan-butadiene-plotting-energy-plotly). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
+::::
+
+
+Compare the plot in [](#fig-03-butane-pes) to the rotational energy scan for butadiene presented in [](#fig-03-butadiene-pes). We observe that the *syn* and *anti* conformers, both of which have significant steric clash, are the lowest in energy. To be conjugated, all of the atoms of the alkene groups must be in the same plane. The *syn* conformation shows the most steric clash and this pushes the stable conformation away from perfectly planar. Yet, we still see the demands of conjugation here; the system is trying to be planar and a dihedral angle of about 40 ° is a close as it can get. When the torsion angle approaches 90 °, we see an energy maximum. We are as far away from the planar ideal as possible here, and the two double bonds no longer have an electronic connection. They are now truly two separate $pi$-systems.
 
 Conjugation of the two double bonds can create a larger, lower-energy $\pi$ system if the two double bonds are in the same plane. When the torsional angle is at 90 °, the $\pi$ systems of the double bonds cannot interact and we lose the stabilization of conjugation. In butadiene, conjugation has a greater effect on conformation than steric clash. Now that we have a greater faith that conjugation is a real observable phenomenon, let us propose some models to explain it. We can then hypothesize observations based on these models and test our hypotheses from the comfort of our chairs using computational chemistry.
 
 (subsec-maw-conjugation-visualize)=
-### Visualizing the Effect of Conjugation
+## Visualizing Steric and Electronic Contribution to the Energy
 
 We can visualize the effect of conjugation in the case of bond rotation in butane compared to butadiene. In [Figures {number}](#fig-03-butane-gaussian) and [{number}](#fig-03-butadiene-gaussian), I am attempting to show the contribution of steric and electronic effects that define the shape of the potential energy curves for bond rotation. In butane, we have the two steric effects of the two types of steric clash in the molecule: the $\ce{CH3}$ vs $\ce{CH3}$ clash and the lesser $\ce{H}$ vs $\ce{CH3}$ clash. In butadiene we have similar clashes when the terminal methylene ($\ce{CH2}$) groups are in a *syn* conformation, and when they are in an *anti* conformation where the steric clash is between the methylene group and a hydrogen atom.
 
@@ -162,7 +193,7 @@ This idea of conjugation enforcing a planar arrangement in a system that might o
 In kindergarten, you learned the alphabet so that you could eventually read this book. Now, you are benefitting from the organic chemistry that you learned as a foundation for biochemistry. We will keep building on our previous knowledge throughout this course. From the English alphabet to the basic reactions of organic chemistry and into the world of living chemistry, there is only forward. Knowledge has no reverse gear.
 
 (subsec-maw-conjugation-lewis)=
-### Interpreting Conjugation Using Lewis Diagrams
+## Interpreting Conjugation Using Lewis Diagrams
 
 I told you above that I disapprove of using Lewis structures to express conjugation. However, this is probably how it was taught to you, so I’ll hold my tongue and present it for you again.
 
@@ -184,7 +215,7 @@ The Lewis structure for butadiene can be expressed in the standard manner and ca
 The key realization of these Lewis structure resonance contributors is that if an atom is drawn as $sp^2$ hybridized in any one contributor, it must be $sp^2$ in every other contributor. Resonance is movement of electrons, not movement of atoms; the atoms must already be where they need to be. To enjoy the benefits of conjugation the structure of butadiene must be planar at every carbon, and the central carbons are coplanar with the terminal carbons. If this is true, we can then draw the three resonance contributors presented in [](#fig-03-butadiene-resonance)
 
 (subsec-maw-conjugation-mo)=
-### Interpreting Conjugation Using MO Diagrams
+## Interpreting Conjugation Using MO Diagrams
 
 ::::{admonition} {sc}`Organic chemistry review`
 :class: bhw-deeper dropdown
@@ -232,18 +263,9 @@ If you want to see results for HMOT these calculations yourself you can use the 
 ::::
 
 (subsec-maw-conjugation-conjugation)=
-### A Conclusion for Conjugation
-
-::::{admonition} {sc}`Activity` 
-:class: bhw-funfact dropdown
-
-Go to the [notebook](XXX) for the calculations presented in [](#fig-03-butane-pes) and  [](#fig-03-butadiene-pes) and use the data for the structure of butadiene to look up the length of the central $\ce{C-C}$ bond of butadiene and butane at various torsional angles. What do you observe? Does this back up any of the ideas presented above about the conjugation in butadiene?
-::::
+## A Conclusion for Conjugation
 
 In [](#subsec-maw-conjugation-example1) we demonstrated the effect of conjugation in the case of butadiene using a computational chemistry experiment. We calculated the energy of butadiene as the central bond was rotated. It is drawn as a single bond in Lewis structure and should rotate easily. We observed a large energy cost for moving the two alkene groups out-of-plane with each other. The explanation is the electronic effect of conjugation. In [](#subsec-maw-conjugation-visualize) we analyzed the data from the experiment and showed that the energy barrier for rotation of butadiene was not due to steric effects and must be due to an electronic preference for a planar structure. Again, the reason was interpreted to be conjugation. To explain these observations, we invoked the idea of resonance contributors to show that the central bond had partial double-bond character in [](#subsec-maw-conjugation-lewis). In [](#subsec-maw-conjugation-mo), I used a “back-of-the-envelope” numerical method to estimate the relative energies of the $\pi$-MO systems in conjugated and non-conjugated molecules and showed that conjugation provides an extra stabilization.
 
 As we move forward in this course, we will observe that amine groups in DNA and RNA bases are planar, due to conjugation. We will soon be exploring why the amide group, which connects amino acids together in protein chains, is planar and highly polar. We will never leave organic chemistry behind in this course; it will be our trusty sidekick throughout our biochemistry adventure.
 
-## Test
-
-[link to notebook](#sec-molecules-conjugation-butanePES)
