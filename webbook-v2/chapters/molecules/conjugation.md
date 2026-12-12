@@ -49,7 +49,7 @@ Conjugation will be as important as steric clash in interpretting conformations 
 ::::{admonition} {sc}`Activity`
 :class: bhw-funfact dropdown
 
-Go to the [notebook](XXX) and use the *Python* notebooks there to repeat the calculation for the rotational energy profile of butane and butadiene. Try alternate molecules like ethane and propane for non-conjugated cases, and acrolein or an amide for the effect of conjugation on the energy of rotation. All the information you need will be in the notebooks.
+Go to the [notebook TBA](XXX) and use the *Python* notebooks there to repeat the calculation for the rotational energy profile of butane and butadiene. Try alternate molecules like ethane and propane for non-conjugated cases, and acrolein or an amide for the effect of conjugation on the energy of rotation. All the information you need will be in the notebooks.
 ::::
 
 ## Visualizing the Effect of Conjugation
@@ -102,7 +102,7 @@ The interactive view in [](#fig-03-butane-interactive) shows the optimized struc
 :label: fig-03-butadiene-pes
 :alt: Rotation in Butadiene
 :width: 70%
-**Rotational energy profile for butadiene**. Results of a potential energy scan for torsional rotation at the central bond of butane. The conformations that have steric clash are lower in energy than the conformation with the least steric clash. Calculations were performed using a computational chemistry program. See the code that made this plot on [its notebook page](XXX). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)` 
+**Rotational energy profile for butadiene**. Results of a potential energy scan for torsional rotation at the central bond of butane. The conformations that have steric clash are lower in energy than the conformation with the least steric clash. Calculations were performed using a computational chemistry program. See the code that made this plot on [its notebook page TBA](XXX). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)` 
 :::
 -->
 
@@ -150,7 +150,7 @@ In butane, the maximum steric clash costs about 25 kJ mol⁻¹ (according to th
 :label: fig-03-butane-gaussian
 :alt: Rotation in Butane with Components
 :width: 70%
-**Rotational energy profile for butane**. This is a version of [](#fig-03-butane-pes) in which I have added the individual contributions to the energy of rotation. Here we see that there are two kinds of steric clash that combine to create the energy profile: The $\ce{CH3-CH3}$ clash of the terminal methyl groups is the major energy barrier and the $\ce{H-CH3}$ clash of a terminal methyl group with one of the two hydrogen atoms is the other energy barrier. When combined, they account for the shape of the energy profile. See the code that made this plot on [its notebook page](XXX). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
+**Rotational energy profile for butane**. This is a version of [](#fig-03-butane-pes) in which I have added the individual contributions to the energy of rotation. Here we see that there are two kinds of steric clash that combine to create the energy profile: The $\ce{CH3-CH3}$ clash of the terminal methyl groups is the major energy barrier and the $\ce{H-CH3}$ clash of a terminal methyl group with one of the two hydrogen atoms is the other energy barrier. When combined, they account for the shape of the energy profile. See the code that made this plot on [its notebook page TBA](XXX). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
  -->
 
@@ -253,7 +253,7 @@ The point of the two energy diagrams that I presented in [Figures {number}](#fi
 
 ::::{admonition} {sc}`There's an app for that`
 :class: bhw-aside dropdown
-If you want to see results for HMOT these calculations yourself you can use the [free HULIS app](https://ctom-ism2.github.io/hulis/index.shtml) from Aix Marseilees Université. The screenshot below shows the result for the lowest-energy $\pi$-MO in butadiene. Compare this to the lowest MO in [](#fig-03-conjugationmos2). See the [notebook page](XXX) for instructions on using the HULIS app.
+If you want to see results for HMOT these calculations yourself you can use the [free HULIS app](https://ctom-ism2.github.io/hulis/index.shtml) from Aix Marseilees Université. The screenshot below shows the result for the lowest-energy $\pi$-MO in butadiene. Compare this to the lowest MO in [](#fig-03-conjugationmos2). See the [notebook page TBA](XXX) for instructions on using the HULIS app.
 
 ```{image} images/DI-Hulis.png
 :alt: DI Hulis

@@ -36,7 +36,7 @@ One observation in the periodic table is the trend in electronegativity. This is
 :::{embed} #fig-molecules-bonds-electroneg-interactive
 :remove-input: true
 :::
-**Electronegativity trends across the rows of the periodic table**. A plot of Pauling electronegativity values along the periodic table. The common elements found in biomolecules are highlighted in green; the essential trace elements in red; and important salt ions in blue. Hover over an element to see its name and its Pauling and Allen electronegativities. See the code that made this plot on [its notebook page](#sec-molecules-bonds-electronegativity).
+**Electronegativity trends across the rows of the periodic table**. A plot of Pauling electronegativity values along the periodic table. The common elements found in biomolecules are highlighted in green; the essential trace elements in red; and important salt ions in blue. Hover over an element to see its name and its Pauling and Allen electronegativities. See the code that made this plot on [its notebook page](#sec-molecules-bonds-electronegativity).  {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 ::::
 
 ::::{admonition} {sc}`Review of general chemistry`
