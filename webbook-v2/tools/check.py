@@ -6,6 +6,7 @@
 Errors (exit status 1) break the book or its conventions; warnings are
 reminders. Needs only the Python standard library.
 """
+import functools
 import json
 import re
 import sys
@@ -48,6 +49,9 @@ for b in bib_files:
         bib_keys[key] = b
 
 # ---- pages ----------------------------------------------------------------
+# Cached, so a page read twice (here and in the numbering check below) reports
+# its notebook problems once.
+@functools.cache
 def page_source(path):
     """The MyST text of a page. For a notebook: its markdown cells in order, with
     each code cell's `#| label:` turned into a label line (line numbers then
@@ -69,7 +73,7 @@ def page_source(path):
                 if not alts:
                     warn(path.relative_to(ROOT), f"figure cell {m and m.group(1)} has no stored image output (run the notebook)")
                 elif any("".join(a or "").startswith("<Figure") for a in alts):
-                    err(path.relative_to(ROOT), f"figure cell {m and m.group(1)}: no alt text (display the plot with a text/plain ALT, see the cell in chapters/molecules/elements.ipynb)")
+                    err(path.relative_to(ROOT), f"figure cell {m and m.group(1)}: no alt text (display the plot with a text/plain ALT, see the figure cells in chapters/molecules/notebooks/bonds-electronegativity.ipynb)")
     return "\n\n".join(parts) + "\n"
 
 
@@ -85,18 +89,52 @@ FORBIDDEN = [
     (r"\{bibliography\}", "no reference list on the page: citations stay inline"),
 ]
 
+def blank(s):
+    """s with every character but newlines turned into a space, so the text
+    around it keeps its positions and line numbers."""
+    return re.sub(r"[^\n]", " ", s)
+
+
+def blank_code(text):
+    """text with plain code blocks blanked out. A fence opens with ``` or ~~~
+    and closes with a line of the same character, at least as long. A fence
+    followed by {name} is a directive (```{math}), whose content is MyST, so
+    only the fence lines of a directive are kept, not blanked."""
+    out, fence, is_code = [], None, False
+    for line in text.split("\n"):
+        m = re.match(r"^\s*(`{3,}|~{3,})(.*)$", line)
+        if fence is None:
+            if m:
+                fence, is_code = m.group(1), not m.group(2).lstrip().startswith("{")
+                out.append(blank(line) if is_code else line)
+                continue
+            out.append(line)
+        else:
+            closes = m and m.group(1)[0] == fence[0] and len(m.group(1)) >= len(fence) and not m.group(2).strip()
+            out.append(blank(line) if is_code else line)
+            if closes:
+                fence = None
+    return "\n".join(out)
+
+
 for page in pages:
     rel = page.relative_to(ROOT)
-    text = page_source(page)
     if str(page.resolve()) not in toc_set:
+        # not built, so its problems don't matter (old copies, drafts)
         warn(rel, "not in the toc in myst.yml (it will not be built)")
+        continue
+    raw = page_source(page)
+    # HTML comments are not shown, so labels, figures and footnotes in them don't count
+    text = re.sub(r"<!--.*?-->", lambda m: blank(m.group(0)), raw, flags=re.S)
 
-    body = re.sub(r"^---\n.*?\n---\n", "", text, count=1, flags=re.S)
-    code_free = re.sub(r"(?ms)^```(?!\{).*?^```", "", body)  # skip code blocks
-    code_free = re.sub(r"(?<![}`])`[^`\n]+`", "``", code_free)  # and inline code (not roles)
+    fm = re.match(r"^---\n.*?\n---\n", text, re.S)
+    body = text[fm.end():] if fm else text
+    code_free = blank(fm.group(0)) + blank_code(body) if fm else blank_code(text)  # skip frontmatter and code blocks
+    # and inline code (not roles); keep the backticks, which a {role}`...` may need
+    code_free = re.sub(r"(?<![}`])`([^`\n]+)`", lambda m: "`" + blank(m.group(1)) + "`", code_free)
     for pat, msg in FORBIDDEN:
         for m in re.finditer(pat, code_free):
-            line = text[: text.find(m.group(0))].count("\n") + 1
+            line = code_free.count("\n", 0, m.start()) + 1
             err(f"{rel}:{line}", msg)
 
     # labels: (label)= targets and :label: options, unique across the book
@@ -136,23 +174,28 @@ for page in pages:
         key = m.group(1)
         if key in bib_keys or re.match(r"(fig|tab|eq|sec|ch)-", key):
             continue
-        line = text[: text.find("@" + key)].count("\n") + 1
+        line = code_free.count("\n", 0, m.start()) + 1
         err(f"{rel}:{line}", f"citation key {key} is in none of the .bib files in myst.yml")
-    for key in re.findall(r"\{cite(?::\w+)?\}`([^`]+)`", code_free):
-        for k in re.split(r"[,;]\s*", key):
+    for m in re.finditer(r"\{cite(?::\w+)?\}`([^`]+)`", code_free):
+        for k in re.split(r"[,;]\s*", m.group(1)):
             if k not in bib_keys:
-                err(str(rel), f"citation key {k} is in none of the .bib files in myst.yml")
+                line = code_free.count("\n", 0, m.start()) + 1
+                err(f"{rel}:{line}", f"citation key {k} is in none of the .bib files in myst.yml")
 
-    if "TODO" in body:
-        warn(rel, f"{body.count('TODO')} TODO(s)")
+    # TODOs are counted in the raw text: notes in HTML comments are often TODOs
+    raw_body = raw[fm.end():] if fm else raw
+    if "TODO" in raw_body:
+        warn(rel, f"{raw_body.count('TODO')} TODO(s)")
 
 # ---- numbering: one chapter prefix per folder, reset once per chapter ------
 # The toc order decides which page is the landing page: the first page of a
 # folder must reset the counters (start: 1), later pages must not.
+# A chapter's notebooks/ folder belongs to the chapter, not a chapter of its own.
 toc_pages = [ROOT / f for f in toc_files if f.startswith(("chapters/", "appendix/"))]
 folders = {}
 for p in toc_pages:
-    folders.setdefault(p.parent, []).append(p)
+    chapter = p.parent.parent if p.parent.name == "notebooks" else p.parent
+    folders.setdefault(chapter, []).append(p)
 for folder, plist in folders.items():
     prefixes = {}
     for i, p in enumerate(plist):

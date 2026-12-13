@@ -134,7 +134,7 @@ To visualize the 3-dimensional structure of larger molecules and investigate int
 :label: fig-frontmatter-trypsin1
 :width: 50%
 :alt: Trypsin using ChimeraX
-**A visualization of *trypsin*** made with UCSF ChimeraX in the style of Irving Geis. {sc}`[cc by-nc-sa](#sec-images-frontmatter-proteinchimeraX)`
+**A visualization of *trypsin*** made with UCSF ChimeraX in the style of Irving Geis. {sc}`[cc by-nc-sa](#sec-images-frontmatter-proteinchimerax)`
 :::
 
 

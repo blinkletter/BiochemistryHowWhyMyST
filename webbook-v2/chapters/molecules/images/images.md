@@ -39,6 +39,7 @@ This page details the sources for the images in the [](#ch-molecules) chapter.
 The periodic table was sourced as a SVG image from the [Wikimedia commons](https://commons.wikimedia.org/wiki/File:White_periodic_table.svg) on April 30, 2026. Public domain. I edited the image with Affinity Publisher.
 
 :::{figure} AD-White_periodic_table_color.png
+:label: fig-images-molecules-periodic
 :alt: Periodic Table of the Elements
 :width: 50%
 :::
@@ -50,6 +51,7 @@ The periodic table was sourced as a SVG image from the [Wikimedia commons](https
 Image from tube worms from [oceaninfo.com](https://oceaninfo.com/animals/giant-tube-worm/). Open access CC BY-NC-SA 2.0.
 
 :::{figure} AE-tube_worms.jpg
+:label: fig-images-molecules-worms
 :width: 25%
 :alt: Image of Hydrothermal Vent Worms
 :::

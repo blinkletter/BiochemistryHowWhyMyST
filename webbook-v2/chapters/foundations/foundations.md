@@ -30,6 +30,7 @@ This course is not your first rodeo. You actually already have all the tools nee
 
 
 :::{figure} images/AtlasDrawing.png
+:label: fig-foundations-atlas
 :alt: AtlasDrawing
 :align: center
 :width: 200px
@@ -192,7 +193,7 @@ OpenStax provides a good free university-level textbook for general organic chem
 
 You spent a full year learning the basics of chemistry. You explored the whole periodic table, but we will only use the top layer of it in this course. The periodic table reveals trends in reactivity and chemical properties of the elements. These fundamental building blocks reveal everything about the world of biochemistry.
 
-For example, you learned that polar covalent bonds are a little stronger than non-polar bonds. Burning a hydrocarbon in oxygen will result in more of these polar covalent bonds. The reaction will be exothermic and if a living organism can capture that energy, it can grow and dominate the world. The energy released when oxygen burns methane is 820 kJ mol⁻¹. This chemical reaction has a powerful driving force[^fn2] and can be coupled with endothermic processes. [SpaceX](https://www.spacex.com/vehicles/starship/) uses this chemistry to make rockets go up. $$\ce{CH4 + 2O2 -> CO2 + 2H2O}$$ The energy released for burning glucose in air is 2900 kJ mol⁻¹ or 480 kJ mol⁻¹ for each carbon atom. Birds use this chemistry to go up. $$\ce{C6H12O6 + 6O2 -> 6CO2 + 6H2O}$$
+For example, you learned that polar covalent bonds are a little stronger than non-polar bonds. Burning a hydrocarbon in oxygen will result in more of these polar covalent bonds. The reaction will be exothermic and if a living organism can capture that energy, it can grow and dominate the world. The energy released when oxygen burns methane is 820 kJ mol⁻¹. This chemical reaction has a powerful driving force and can be coupled with endothermic processes. [SpaceX](https://www.spacex.com/vehicles/starship/) uses this chemistry to make rockets go up. $$\ce{CH4 + 2O2 -> CO2 + 2H2O}$$ The energy released for burning glucose in air is 2900 kJ mol⁻¹ or 480 kJ mol⁻¹ for each carbon atom. Birds use this chemistry to go up. $$\ce{C6H12O6 + 6O2 -> 6CO2 + 6H2O}$$
 
 Another example is electrochemistry. The energy released when electrons are transferred from zinc to copper ions is 480 kJ mol⁻¹. This can also be expressed as the production of 1.1 V of electrical potential energy and is a famous example of the galvanic cell. We use energy like this to power computers in our phones. $$\ce{Zn(s) + Cu^{2+}(aq) -> Zn^{2+}(aq) + Cu(s)}$$ The energy difference for transferring electrons from the biological electron carrier NADH to oxygen is also about 1.1 V. We use this reaction to power the brain in our heads. 
 

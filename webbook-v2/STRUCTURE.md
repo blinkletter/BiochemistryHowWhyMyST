@@ -33,7 +33,8 @@ webbook-v2/
 ├── chapters/
 │   ├── introduction/           one folder per chapter, named by the textbook slug
 │   │   ├── introduction.md     the chapter page
-│   │   └── images/             this chapter's web images (PNG/JPG/SVG)
+│   │   ├── notebooks/          this chapter's Jupyter notebooks (.ipynb), with their own data/ and images/
+│   │   └── images/             web images (PNG/JPG/SVG) used by this chapter's .md pages
 │   ├── foundations/
 │   ├── molecules/              a long chapter, split into pages:
 │   │   ├── molecules.md        landing page: opener and Lesson Plan (3.1)
@@ -384,7 +385,7 @@ The current structure is meant to scale to about 20 chapters, each with its own 
 6. **Give the PDF its own look in `templates/latex-book/template.tex`.** Options: a coloured `framed` style, Palatino (`mathpazo`) to match the web, a smaller page size. If the Tufte look matters for print, the LaTeX book stays the print edition and the webbook's PDF is a convenience copy. Decide which PDF is the one students get.
 7. **Add a glossary and index later.** MyST supports `{glossary}` with `{term}` links and `{index}` entries, which replace `\term` and `\index`. Project-wide `abbreviations:` in `myst.yml` were tried, but the LaTeX export warned about duplicate definitions, so they were left out for now.
 8. **Keep images web-ready in the webbook and the originals in the textbook.** Don't point figure paths into `../textbook/graphics/`, because most of those files are PDFs. Re-run the converter when an original changes.
-9. **Notebook pages:** keep them as section pages in the chapter folder, like `elements.ipynb`, rather than in a separate `notebooks/` folder, so they number and link like any other page. Keep stored outputs and don't let the build execute code (§10, *Make a page a notebook*). That way the deployment needs no Jupyter. If a notebook needs packages that Colab doesn't have, add a `%pip install` cell tagged `remove-cell`.
+9. **Notebook pages:** put a chapter's notebooks in a `notebooks/` folder inside the chapter folder (for example `chapters/frontmatter/notebooks/`), and list them in the toc by that path. They still number and link like any other page, because links use labels, not file paths. Files a notebook uses (data, images in its markdown, images it saves) go in folders inside `notebooks/` (for example `notebooks/data/` and `notebooks/images/`). Files the chapter's `.md` pages use stay in folders in the chapter folder (for example `images/`). Code in a notebook reaches the book's styles at `../../../styles/`. Keep stored outputs and don't let the build execute code (§10, *Make a page a notebook*). That way the deployment needs no Jupyter. If a notebook needs packages that Colab doesn't have, add a `%pip install` cell tagged `remove-cell`.
 10. **Retire one webbook.** `BiochemHowWhyWebbook/` (v1) and `webbook-v2/` will drift apart. Once v2 has the migrated content, archive v1 so there is one source.
 
 ---

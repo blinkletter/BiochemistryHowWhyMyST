@@ -38,6 +38,7 @@ This page details the sources for the images in the [](#ch-foundations) chapter.
 “Crouching Figure of Atlas” by Baldassarre Tommaso Peruzzi (1481-1536). Image is from the [Met Museum, New York.](https://www.metmuseum.org/art/collection/search/340471), accessed April 30, 2026. [Public domain](https://www.metmuseum.org/hubs/open-access).
 
 :::{figure} AtlasDrawing.png
+:label: fig-images-foundations-atlas
 :alt: AtlasDrawing
 :align: center
 :width: 20%

@@ -75,7 +75,7 @@ Image of *Trypsin* by Irving Geis was obtained from the [RCSB Irving Geis archiv
 :::
 ***Trypsin* by Irving Geis**. Irving Geis’ 1974 drawing of the structure of* trypsin. *Scientists and artists have been making visualizations of biomolecules for more than half a century. 
 
-(sec-images-frontmatter-proteinchimeraX)=
+(sec-images-frontmatter-proteinchimerax)=
 ## Protein Images
 
 I made this image of *trypsin* using the [*UCSF ChimeraX*](https://www.cgl.ucsf.edu/chimerax/) program. I tried to make it as similar to the classic Irving Geis image as possible. The [command file](2ptn_trace.cxc) use to make the image can be downloaded. The contents of the file are reproduced in the [expandable link](#sec-images-frontmatter-trypsinchimera1) below. The image is available under the [Creative Commons BY-NC-SA license](https://creativecommons.org/cc-licenses/). 

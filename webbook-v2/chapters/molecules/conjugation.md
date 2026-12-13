@@ -67,7 +67,7 @@ The subjects of [alkane conformations](https://openstax.org/books/organic-chemis
 :label: fig-03-butane-pes
 :alt: Rotation in Butane
 :width: 70%
-**Rotational energy profile for butane**. Results of a potential energy scan for torsional rotation at the central bond of butane. The results are close to experimental values. See the code that made this plot on [its notebook page](#sec-molecules-conjugation-butanePES). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
+**Rotational energy profile for butane**. Results of a potential energy scan for torsional rotation at the central bond of butane. The results are close to experimental values. See the code that made this plot on [its notebook page](#sec-molecules-conjugation-butane-pes). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 ::: 
 -->
 
@@ -88,7 +88,7 @@ The interactive view in [](#fig-03-butane-interactive) shows the optimized struc
 <!--  The interactive version of the figure in the notebook -->
 ::::{figure}
 :label: fig-03-butane-interactive
-:alt: Rotation in Butane
+:alt: Rotation in Butane - interactive structures
 :align: center
 :width: 70%
 :::{embed} #molecules-conjugation-scan-viewer-butane
@@ -112,7 +112,7 @@ Let us now consider the potential energy profile for bond rotation of butadiene 
 <!--  The interactive version of the figure in the notebook -->
 ::::{figure}
 :label: fig-03-butadiene-pes
-:alt: Rotation in Butane
+:alt: Rotation in Butadiene
 :align: center
 :width: 70%
 :::{embed} #molecules-conjugation-scan-butadiene-plotting-energy-plotly
@@ -125,7 +125,7 @@ The interactive view in [](#fig-03-butadiene-interactive) shows the optimized st
 
 ::::{figure}
 :label: fig-03-butadiene-interactive
-:alt: Rotation in Butadiene
+:alt: Rotation in Butadiene - interactive structures
 :align: center
 :width: 70%
 :::{embed} #molecules-conjugation-scan-viewer-butadiene
