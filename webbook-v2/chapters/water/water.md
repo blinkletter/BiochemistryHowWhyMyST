@@ -102,6 +102,17 @@ TODO
 **The electrostatic potentials of water and methane side by side**. Electron density surfaces of water (left) and methane (right), coloured by electrostatic potential on the same scale: red is negative and blue is positive. Water has a strongly negative face and positive hydrogens; methane has neither. The two panels are linked: drag either molecule and the other turns with it. See the code that made these surfaces on [its notebook page](#water-structure-compare-esp). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 ::::
 
+::::{figure}
+:label: fig-water-methane-compare-boys
+:alt: Two linked interactive models side by side, seen from the side: on the left, water with one localized lone-pair orbital bulging out from the oxygen away from the hydrogens; on the right, methane with the localized orbital of one C–H bond pointing the same way and enclosing that hydrogen. Positive lobes are blue and small negative lobes are red; rotating one model rotates the other
+:align: center
+:width: 100%
+:::{embed} #water-structure-compare-boys
+:remove-input: true
+:::
+**A lone pair of water and a C–H bond of methane**. Boys-localized orbitals from the same B3LYP/6-31G* calculations as [](#fig-water-methane-compare-esp): one of the two lone pairs of water (left) and one of the four C–H bonds of methane (right), with the molecules in the same orientation. The positive lobe of each orbital is blue and the small negative lobe is red. The lone pair occupies the same region of space as the C–H bond, but has no hydrogen nucleus at its end. The two panels are linked: drag either molecule and the other turns with it. See the code that made these orbitals on [its notebook page](#water-structure-compare-boys). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
+::::
+
 (sec-water-molecule-hbond)=
 ### The Hydrogen Bond
 
