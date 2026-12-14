@@ -64,12 +64,12 @@ Atoms can be combined into molecules and these stable arrangements of nuclei and
 (subsec-molecules-plan-atoms)=
 ### Atoms First
 
-First, we will consider the atoms of life ([](#sec-molecules-elements)) and then we will consider the periodic table ([](#sec-molecules-periodic)) and what it reveals about opportunities to extract energy from the elements alone. Electron transfer between elements is an example of oxidation and reduction ([](#sec-molecules-redox)). We will describe the nature of covalent bonds and use VSEPR theory and Lewis structure to present molecules ([](#sec-molecules-bonds)). We will then briefly explore the idea of molecular orbitals and how they explain observations in structure and bonding that Lewis structure alone cannot ([](#sec-molecules-mo) and [](#sec-molecules-hao)).
+First, we will consider the atoms of life using the periodic table and what it reveals about opportunities to extract energy from the elements alone. Electron transfer between the elements is the source of biological energy ([](#sec-molecules-elements)). We then will describe the nature of covalent bonds and use VSEPR theory and Lewis structure to present molecules ([](#sec-molecules-bonds)). We will briefly explore the idea of molecular orbitals and how they explain observations in structure and bonding that Lewis structure alone cannot ([](#sec-molecules-mo)).
 
 (subsec-molecules-plan-fungroups)=
 ### Functional Groups
 
-The structure and chemistry of a short list of important functional groups will be discussed ([](#sec-molecules-fungroups) and [](#sec-molecules-morefungroups)) followed by the effect of conjugation on the structure and reactivity of functional groups ([](#sec-molecules-conjugation)).
+The structure and chemistry of a short list of important functional groups will be discussed ([](#sec-molecules-fungroups)) followed by the effect of conjugation on the structure and reactivity of functional groups ([](#sec-molecules-conjugation)).
 
 (subsec-molecules-plan-reacts)=
 ### Reactions & Mechanisms

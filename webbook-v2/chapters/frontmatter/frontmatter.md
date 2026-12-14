@@ -319,7 +319,6 @@ I try to use sources that are open access when referencing literature. After eac
 - **Available commercially** - the source is a book that I own. You can own one too someday, or ask me to lend you my copy.
 :::
 
-
 **The Authors**: The two great textbooks of biochemistry were written by Lehninger and Stryer. I hope that you will read about their careers and contributions.
 
 - Lane, M. D., & Talalay, P. (1986). Albert Lester Lehninger. *J. Membr. Biol.*, *91*(3), 193–197. [10.1007/BF01868813](https://hdl.handle.net/10.1007/BF01868813). Open access
