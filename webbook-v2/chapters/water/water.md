@@ -113,6 +113,17 @@ TODO
 **A lone pair of water and a C–H bond of methane**. Boys-localized orbitals from the same B3LYP/6-31G* calculations as [](#fig-water-methane-compare-esp): one of the two lone pairs of water (left) and one of the four C–H bonds of methane (right), with the molecules in the same orientation. The positive lobe of each orbital is blue and the small negative lobe is red. The lone pair occupies the same region of space as the C–H bond, but has no hydrogen nucleus at its end. The two panels are linked: drag either molecule and the other turns with it. See the code that made these orbitals on [its notebook page](#water-structure-compare-boys). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 ::::
 
+::::{figure}
+:label: fig-water-methane-compare-boys-bonds
+:alt: Two linked interactive models side by side: on the left, water with the localized orbital of one O–H bond, a blue lobe surrounding the lower-left hydrogen and a small red lobe behind the oxygen; on the right, methane with the localized orbital of the matching C–H bond, drawn the same way; rotating one model rotates the other
+:align: center
+:width: 100%
+:::{embed} #water-structure-compare-boys-bonds
+:remove-input: true
+:::
+**An O–H bond of water and a C–H bond of methane**. Boys-localized bond orbitals from the same calculations as [](#fig-water-methane-compare-boys), for the bond to the same hydrogen in each molecule: an O–H bond of water (left) and a C–H bond of methane (right). The positive lobe of each orbital is blue and the small negative lobe is red. The centre of the C–H bond orbital is about two-thirds of the way from the carbon to the hydrogen; the centre of the O–H bond orbital is only a little past halfway from the oxygen, because the more electronegative oxygen pulls the bonding electrons towards itself. The two panels are linked: drag either molecule and the other turns with it. See the code that made these orbitals on [its notebook page](#water-structure-compare-boys-bonds). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
+::::
+
 (sec-water-molecule-hbond)=
 ### The Hydrogen Bond
 
