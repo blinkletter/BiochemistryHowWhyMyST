@@ -37,6 +37,31 @@ numbering:
 % One small molecule: its bonding, its hydrogen bonds, and its two-sided
 % acid/base character. Builds on the Bonds page (sec-molecules-*).
 
+Water is different than the other molecules; it is the solvent of life. All living chemistry requires the presence of water. What makes water so different? In [](#fig-water-structure-interactive) is a representation of water in a "ball and stick" style. This show the connectivity fo the atoms.
+
+::::{figure}
+:label: fig-water-structure-interactive
+:alt: Interactive ball-and-stick model of a water molecule, an oxygen atom bonded to two hydrogen atoms in a bent shape
+:align: center
+:width: 70%
+:::{embed} #water-structure-show-molecule
+:remove-input: true
+:::
+**The structure of water**. The bent structure of a water molecule. In this optimized structure, the O–H bonds are 0.969 Å long and the H–O–H angle is 103.6°, close to the experimental values of 0.958 Å and 104.5°. Drag to rotate the molecule. See the code that made this structure on [its notebook page](#sec-water-molecule-structure-notebook). {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
+::::
+
+
+
+I will be comparing water with methane throughout this chapter. They have the same molecular weight, but very different properties. One burns spectacularly and the other extinquishes fires. One is a gas and the other a liquid.
+
+
+:::{figure} images/spacX.webp
+:label: sec-water-molecule-image-spacewater
+:alt: Rocket liftoff
+:width: 100%
+**Methane as rocket fuel, water as fire suppressant.** There is no better example of the difference between methane and water than how they are used very differently in launching rockets. Here a spaceX booster is returning home blazing methane fire. Take note of the water deluge system in use at the landing pad and all the water that they chose to build near. If there is a disaster, the fire won't spread. ([Source](#sec-images-water-spacewater)) 
+:::
+
 
 
 (sec-water-molecule-structure)=
@@ -47,16 +72,6 @@ numbering:
 
 TODO
 
-::::{figure}
-:label: fig-water-structure-interactive
-:alt: Interactive ball-and-stick model of a water molecule, an oxygen atom bonded to two hydrogen atoms in a bent shape
-:align: center
-:width: 70%
-:::{embed} #water-structure-show-molecule
-:remove-input: true
-:::
-**The structure of water**. The bent structure of a water molecule, optimized by a quantum chemistry calculation (B3LYP/6-31G*) starting from a structure built by *RDKit*. The O–H bonds are 0.969 Å long and the H–O–H angle is 103.6°, close to the experimental values of 0.958 Å and 104.5°. Drag to rotate the molecule. See the code that made this structure on [its notebook page](#sec-water-molecule-structure-notebook). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
-::::
 
 ::::{figure}
 :label: fig-water-esp-interactive
@@ -66,7 +81,7 @@ TODO
 :::{embed} #water-structure-show-esp
 :remove-input: true
 :::
-**The electrostatic potential of water**. A surface of constant electron density (0.002 e/bohr³) around water, coloured by the electrostatic potential from the same B3LYP/6-31G* calculation as [](#fig-water-structure-interactive). Red regions are negative (electron-rich, over the oxygen lone pairs) and blue regions are positive (electron-poor, over the hydrogen atoms). Drag to rotate the molecule. See the code that made this surface on [its notebook page](#water-structure-show-esp). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
+**The electrostatic potential of water**. A surface of constant electron density (0.002 e/bohr³) around water, coloured by the electrostatic potential from the same B3LYP/6-31G* calculation as [](#fig-water-structure-interactive). Red regions are negative (electron-rich, over the oxygen lone pairs) and blue regions are positive (electron-poor, over the hydrogen atoms). Drag to rotate the molecule. See the code that made this surface on [its notebook page](#water-structure-show-esp). {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
 ::::
 
 ::::{figure}
@@ -77,7 +92,7 @@ TODO
 :::{embed} #water-structure-methane-show-esp
 :remove-input: true
 :::
-**The electrostatic potential of methane**. The same kind of surface as [](#fig-water-esp-interactive), for methane, on the same colour scale. Methane is pale all over: carbon and hydrogen have similar electronegativities, and the small bond dipoles cancel in the symmetric tetrahedron. Drag to rotate the molecule. See the code that made this surface on [its notebook page](#water-structure-methane-show-esp). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
+**The electrostatic potential of methane**. The same kind of surface as [](#fig-water-esp-interactive), for methane, on the same colour scale. Methane is pale all over: carbon and hydrogen have similar electronegativities, and the small bond dipoles cancel in the symmetric tetrahedron. Drag to rotate the molecule. See the code that made this surface on [its notebook page](#water-structure-methane-show-esp). {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
 ::::
 
 ::::{figure}
@@ -88,7 +103,7 @@ TODO
 :::{embed} #water-structure-compare-molecules
 :remove-input: true
 :::
-**Water and methane side by side**. The optimized structures of water (left) and methane (right), drawn at the same scale. The two panels are linked: drag either molecule and the other turns with it. See the code that made these models on [its notebook page](#water-structure-compare-molecules). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
+**Water and methane side by side**. The optimized structures of water (left) and methane (right), drawn at the same scale. The two panels are linked: drag either molecule and the other turns with it. See the code that made these models on [its notebook page](#water-structure-compare-molecules). {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
 ::::
 
 ::::{figure}
@@ -99,7 +114,7 @@ TODO
 :::{embed} #water-structure-compare-esp
 :remove-input: true
 :::
-**The electrostatic potentials of water and methane side by side**. Electron density surfaces of water (left) and methane (right), coloured by electrostatic potential on the same scale: red is negative and blue is positive. Water has a strongly negative face and positive hydrogens; methane has neither. The two panels are linked: drag either molecule and the other turns with it. See the code that made these surfaces on [its notebook page](#water-structure-compare-esp). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
+**The electrostatic potentials of water and methane side by side**. Electron density surfaces of water (left) and methane (right), coloured by electrostatic potential on the same scale: red is negative and blue is positive. Water has a strongly negative face and positive hydrogens; methane has neither. The two panels are linked: drag either molecule and the other turns with it. See the code that made these surfaces on [its notebook page](#water-structure-compare-esp). {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
 ::::
 
 ::::{figure}
@@ -110,7 +125,7 @@ TODO
 :::{embed} #water-structure-compare-boys
 :remove-input: true
 :::
-**A lone pair of water and a C–H bond of methane**. Boys-localized orbitals from the same B3LYP/6-31G* calculations as [](#fig-water-methane-compare-esp): one of the two lone pairs of water (left) and one of the four C–H bonds of methane (right), with the molecules in the same orientation. The positive lobe of each orbital is blue and the small negative lobe is red. The lone pair occupies the same region of space as the C–H bond, but has no hydrogen nucleus at its end. The two panels are linked: drag either molecule and the other turns with it. See the code that made these orbitals on [its notebook page](#water-structure-compare-boys). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
+**A lone pair of water and a C–H bond of methane**. Boys-localized orbitals from the same B3LYP/6-31G* calculations as [](#fig-water-methane-compare-esp): one of the two lone pairs of water (left) and one of the four C–H bonds of methane (right), with the molecules in the same orientation. The positive lobe of each orbital is blue and the small negative lobe is red. The lone pair occupies the same region of space as the C–H bond, but has no hydrogen nucleus at its end. The two panels are linked: drag either molecule and the other turns with it. See the code that made these orbitals on [its notebook page](#water-structure-compare-boys). {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
 ::::
 
 ::::{figure}
@@ -121,7 +136,7 @@ TODO
 :::{embed} #water-structure-compare-boys-bonds
 :remove-input: true
 :::
-**An O–H bond of water and a C–H bond of methane**. Boys-localized bond orbitals from the same calculations as [](#fig-water-methane-compare-boys), for the bond to the same hydrogen in each molecule: an O–H bond of water (left) and a C–H bond of methane (right). The positive lobe of each orbital is blue and the small negative lobe is red. The centre of the C–H bond orbital is about two-thirds of the way from the carbon to the hydrogen; the centre of the O–H bond orbital is only a little past halfway from the oxygen, because the more electronegative oxygen pulls the bonding electrons towards itself. The two panels are linked: drag either molecule and the other turns with it. See the code that made these orbitals on [its notebook page](#water-structure-compare-boys-bonds). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
+**An O–H bond of water and a C–H bond of methane**. Boys-localized bond orbitals from the same calculations as [](#fig-water-methane-compare-boys), for the bond to the same hydrogen in each molecule: an O–H bond of water (left) and a C–H bond of methane (right). The positive lobe of each orbital is blue and the small negative lobe is red. The centre of the C–H bond orbital is about two-thirds of the way from the carbon to the hydrogen; the centre of the O–H bond orbital is only a little past halfway from the oxygen, because the more electronegative oxygen pulls the bonding electrons towards itself. The two panels are linked: drag either molecule and the other turns with it. See the code that made these orbitals on [its notebook page](#water-structure-compare-boys-bonds). {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
 ::::
 
 (sec-water-molecule-hbond)=
