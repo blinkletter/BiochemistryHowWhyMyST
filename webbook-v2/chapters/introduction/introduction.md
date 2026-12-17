@@ -90,6 +90,9 @@ The living chemistry of oxygenic photosynthesis likely arose around three billio
 
 the surface of the Earth was profoundly altered by living chemistry. Life can change a world. What will we do with our world? It's in your hands.
 
+
+
+
 (sec-introduction-res)=
 ## Resources
 

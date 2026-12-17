@@ -127,6 +127,7 @@ In this activity, we will consider ammonia ($\ce{NH3}$). Nitrogen has five valen
 
 ::::{admonition} {sc}`Let's rename VSEPR`
 :class: bhw-funfact dropdown
+:label: funfact-maw-bonds-AFAAP
 I want to rename VSEPR theory to be AFAAP (as-far-apart-as-possible). Are you on board? We’ll stick with VSEPR for now, until IUPAC gets back to me.
 ::::
 

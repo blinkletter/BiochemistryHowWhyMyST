@@ -206,11 +206,32 @@ Despite my focus on organic chemistry, this is not a course in that subject. You
 
 I hope that by the end of this course you will have gained confidence in your knowledge of organic chemistry and how it applies to the world around you. Sometimes you have to apply knowledge to know its purpose. You will better appreciate you organic chemistry knowledge as you see it in every corner of biochemistry.
 
-
 (sec-frontmatter-howwhy)=
 ## How and Why
 
 As we explore the chemistry of life, the focus will be on the big questions: how and why? The carbon where a sugar ring closes is the key site in sugar chemistry for connecting and breaking down polymers of these sugar units. We will see how the chemistry of the acetal group at this location provides an opportunity for ATP activation in the biosynthesis of sugar polymers, and also an Achilles’ heel that enables the polymers to be rapidly chopped up. the chemical structure of glucose informs its function in biochemistry. Using the language of organic chemistry, we will be better able to answer the question of how and why living chemistry has come to dominate the surface of the Earth. 
+
+The journey through the chemistry of life will find its truth in data analysis. As we explore examples like the one above, we can use data for free energy differences to better understand how living chemistry moves relentlessly toward order by exploiting the environment around itself. Consider the cell in [](#sec-frontmatter-fig-cell) as an example of exquisite organization, built by the chemistry of life.
+
+(subsec-frontmatter-cell)=
+### The Summary in a Cell
+
+In the [next chapter](#sec-intro-story), I will argue that the sphere of living chemistry covering the Earth has radically changed the geology and destiny of our planet. I will use [data sets](#subsec-intro-story-visualize) for atmospheric composition over time to make my case. Let us here consider another sphere, that of the smallest functioning cell known (so far), *Mycoplasma genitalium*. Using structural data sets and computational methods, researchers have built a detailed model of the cell and are working toward a complete simulation that can reproduce the cells life cycle and responses to changing conditions, all within a computer.
+
+Data will allow us to delve deeper into concepts of biochemistry. I hope that you will take advantage of the digressions into data that demonstrate the principles and power of biochemistry. For now, consider a recent report on these efforts {cite:p}`Maritan2022` that produced the most detailed 3-dimensional model of cellular structure that I have ever seen.
+
+:::{figure} images/model-of-a-mycoplasma-cell.png
+:width: 70%
+:label: sec-frontmatter-fig-cell
+:alt: Mycoplasma genitalium
+**A visualization of *Mycoplasma genitalium*** based on a database of structures and interactions of biomolecules ([source](#sec-images-frontmatter-cell)). DNA, RNA and ribosomes are shown in the top, cyctosolic proteins are added in the middle and the bottom shows the cell membrane and its associated molecules.
+
+Data, and its interpretation, can greatly enhance our intuitive understanding of biochemistry. More [images of this cell](https://ccsb.scripps.edu/gallery/mycoplasma_model/) are available at the Center for Computational Structural Biology. 
+:::
+
+
+ 
+
 
 
 (sec-frontmatter-open-computers)=

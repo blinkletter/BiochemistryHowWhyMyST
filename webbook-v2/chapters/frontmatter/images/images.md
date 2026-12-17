@@ -98,3 +98,20 @@ I made this image of *trypsin* using the [*UCSF ChimeraX*](https://www.cgl.ucsf.
 ## *Ketcher*
 
 Interactive services used in this book are served from their sources and licensing information can be found there. However, the chemical drawing web app [*Ketcher*](https://lifescience.opensource.epam.com/ketcher/index.html) is copied as a standalone item in the repository of this web-book. *Ketcher* is available via the open-source [Apache License](https://www.apache.org/licenses/LICENSE-2.0).
+
+(sec-images-frontmatter-cell)=
+## Image of Cell
+
+The image of a *Mycoplasma genitalium* cell was taken from ["Cellular Landscapes" by David Goodsell](https://pdb101.rcsb.org/sci-art/goodsell-gallery/model-of-a-mycoplasma-cell). There is much [more data and fascinating images](https://ccsb.scripps.edu/gallery/mycoplasma_model/) available at the Center for Computational Structural Biology. All of that data and imagery is based on work by David Goodsell and collaborators .  
+
+This image is open source and is available via the CC-BY-4.0 licence
+
+:::{image} model-of-a-mycoplasma-cell.png
+:width: 30%
+:alt: Mycoplasma genitalium
+:::
+**A visualization of *Mycoplasma genitalium*** based on a database of structures and interactions of biomolecules ([source](#sec-images-frontmatter-cell)). DNA, RNA and ribosomes are shown in the top, cyctosolic proteins are added in the middle and the bottom shows the cell membrane and its associated molecules.
+
+Data, and its interpretation, can greatly enhance our intuitive understanding of biochemistry. More [images of this cell](https://ccsb.scripps.edu/gallery/mycoplasma_model/) are available at the Center for Computational Structural Biology. 
+
+
