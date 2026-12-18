@@ -8,13 +8,13 @@ numbering:
     offset: 0
   figure:
     start: 1
-    enumerator: "4.%s"
+    enumerator: "5.%s"
   table:
     start: 1
-    enumerator: "4.%s"
+    enumerator: "5.%s"
   equation:
     start: 1
-    enumerator: "4.%s"
+    enumerator: "5.%s"
 ---
 
 % Source : textbook/chapters/water.tex
@@ -115,6 +115,8 @@ We can calculate the heat of a reaction (in gas-phase standard state: one atmosp
  \Delta H_c^\circ &= -877.1 - (-74.6) \\
  \Delta H_c^\circ &= -802.5 \rm{ kJ/mol}
  \end{align}
+
+ [More calculations and data sources](#sec-water-molecule-thermochem-notebook) are detailed in a workbook.
 ::::
 
 (sec-water-molecule-structure)=
@@ -129,7 +131,22 @@ Water is a small molecule with a mass of 18 AMU. I will be comparing the structu
 **Water and methane.** They are similar in size and mass, but they couldn't be more different. {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
 :::
 
-Both are hydrides of 2nd-row elements, both have eight electrons in their valence shells. Methane is tetrahedral, as predicted by VSEPR theory. Each C–H bond is 1.087 Å in length, and all H–C–H bond angles are a perfect 109.45° {cite:p}`RusselD.JohnsonIII2022`. Water appears to be a bent molecule. The O—H bonds are slightly shorter, 0.958 Å long. The oxygen atom is smaller than carbon due to its higher nuclear charge pulling the electron shells closer to the nucleus. The H—O—H bond angle is also smaller. It is 104.47°. 
+Both are hydrides of 2nd-row elements, both have eight electrons in their valence shells. Methane is tetrahedral, as predicted by VSEPR theory. Each C–H bond is 1.087 Å in length, and all $\ce{H-C-H}$ bond angles are a perfect 109.45° {cite:p}`RusselD.JohnsonIII2022`. Water appears to be a bent molecule. The $\ce{O-H}$ bonds are slightly shorter, 0.958 Å long. The oxygen atom is smaller than carbon due to its higher nuclear charge pulling the electron shells closer to the nucleus. The $\ce{H-O-H}$ bond angle is also smaller. It is 104.47°. 
+
+:::{admonition} {sc}`Review: The bond angle in water`
+:label: sec--water-bond-angle-aside
+:class: bhw-deeper dropdown
+The $\ce{H-O-H}$ bond angle is 104.5°, while in methane it is 109.5°. Often this observation is handwaved as being due to the electron clouds of the lone pairs being more difuse that electron pairs in bonds and taking up more space in the tetrahedron. That is an effective and incorrect explanation. 
+
+The truth is that hydrid atomic orbitals are fictional. We invoke them to simplify the construction of molecular orbitals. The $p$-atomic orbitals in oxygen are at 90° to each other and do not align with the bond angles of 109.5° or 104.5°, and so we use the $sp^3$ hybrid orbitals, which are mathematically derived from the $s$ and $p$ atomic orbitals to match the tetrahedral VSEPR structure that is observed. Sulfur is in the same column of the periodic table as oxygen and we see the $\ce{H-S-H}$ bond angle in hydrogen sulfide to be 92°. We don't need to use hybrid orbitals there. We use them when we need them. You can [review this topic from your general chemistry course in the textbook Chemistry: Atoms First](https://openstax.org/books/chemistry-atoms-first-2e/pages/5-2-hybrid-atomic-orbitals).
+
+Even though we use the $sp^3$ hybrid orbital model, it is not exactly correct when bond angles deviate from 109.5°. It's good enough for our purposes though and we can use the $sp^3$ as a qualitative guide with good results. The reason for this deviation from perfect tetrahedral geometry is that lone pairs are different than bonds. Lone-pair electrons have only one nucleus to which they are connected and so seek as much connection to that nucleus as possible. The best way to maximize connection is to cheat into the $s$ atomic orbital of oxygen. The $sp^3$ hybrid orbitals that represent the lone pairs could be said to be "more $s$" in character, compared to the $sp^3$ hybrid orbitals involved in the $\ce{O-H}$ bonds. There is only one $s$ orbital in the valence shell of oxygen and if more of it is involved in the lone pairs, then less of it is involved in the bonds. The bonds are, as a result, enriched in $p$ orbital characted and the bond angle moves from the perfectly tetrahedral value of 109.5° toward the angle of the $p$ orbitals, 90°. We observe the angle of 104.5° in water.
+
+The argument above is an interpretation of [Bent's rule](https://en.wikipedia.org/wiki/Bent%27s_rule), which lays out a theory for understanding these deviations from the predictions of VSEPR theory. VSEPR is not a robus theory; it is a set of guidelines that explains experimental observations until it does not. After that we must turn to quantum mechanics. In between those two extremes are rules and caveats like Bent's rule. Rules of thumb are very useful tools, but we must always be ready to drop them when reality demands more. 
+
+
+
+:::
 
 In [](#fig-water-methane-compare-structure) are representations of water and methane in a "ball and stick" style. This shows the connectivity for the atoms and their relative positioning in 3D space. Spin them around and have a look.
 
@@ -144,7 +161,7 @@ In [](#fig-water-methane-compare-structure) are representations of water and met
 **Water and methane side by side**. The structures of water (left) and methane (right), drawn at the same scale. Rotate the molecules with your pointer. See the code that made these models on [its notebook page](#water-structure-compare-molecules). {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
 ::::
 
-The polar nature of water can be visualized by mapping the electrostatic potential (ESP) onto the van der Waals surface of the molecule. The VDW surface is approximated by creating a surface at a given value of electron density. Then an imaginary positive charge is traced over the surface and the energy calculated. Slightly positively-charged areas will have a higehr potential energy (like charges repel) and slightly negative areas will have a lower potential energy (opposites attract). In [](#fig-water-methane-compare-esp), I display water and methane with the ESP visualized. i am using the same colour scale in each. You can see thet water has a significant charge gradient along the O—H bonds, with the hydrogens being slightly positively charged and the oxygen, which is pulling the electrons in the bonds toward itself, is slightly negatively charged. Water is a polar molecule. Methane has very little charge difference along its bonds; it is a non-polar molecule.
+The polar nature of water can be visualized by mapping the electrostatic potential (ESP) onto the van der Waals surface of the molecule. The VDW surface is approximated by creating a surface at a given value of electron density. Then an imaginary positive charge is traced over the surface and the energy calculated. Slightly positively-charged areas will have a higehr potential energy (like charges repel) and slightly negative areas will have a lower potential energy (opposites attract). In [](#fig-water-methane-compare-esp), I display water and methane with the ESP visualized. i am using the same colour scale in each. You can see thet water has a significant charge gradient along the $\ce{O-H}$ bonds, with the hydrogens being slightly positively charged and the oxygen, which is pulling the electrons in the bonds toward itself, is slightly negatively charged. Water is a polar molecule. Methane has very little charge difference along its bonds; it is a non-polar molecule.
 
 
 ::::{figure}
@@ -158,20 +175,32 @@ The polar nature of water can be visualized by mapping the electrostatic potenti
 **The electrostatic potentials of water and methane side by side**. Electron density surfaces of water (left) and methane (right), coloured by electrostatic potential on the same scale: red is negative and blue is positive. Water is strongly negative at the oxygen atom and positive at the hydrogen atoms; methane is non-polar. See the code that made these surfaces on [its notebook page](#water-structure-compare-esp). {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
 ::::
 
-We will discuss the importance of polarity and its role in defining the cehmical and physical properties of water later in this chapter.
+We will discuss the importance of polarity and its role in defining the chemical and physical properties of water later in this chapter.
 
 ### Electronic Structure
 
-Methane has four electron pairs around the carbon atom; each pair is in one of the C—H bonds. VSEPR theory predicts that these donains of electrons will arrange themselves to be as far apart as possible. 
+Methane has four electron pairs around the carbon atom; each pair is in one of the $\ce{C-H}$ bonds. VSEPR theory predicts that these domains of electrons will arrange themselves to be [as far apart as possible](#bhw-funfact-water-arthurcclarke). Water also has four pairs of electrons around the central oxygen; the two bonds and the two lone pairs. These will also want to be as far apart as possible. We can imagine this to be a pseudo-tetrahedral arrangement with the lone pairs as two corners of the tetrahedron. We observe the $\ce{H-O-H}$ bonds as being in a bent arrangement, but they are really two corners of an almost-tetrahedron. Did I say "almost"? It won't be a perfect tetrahdedron because lone pairs are different than bonds. The bond angle is observed to be smaller in water compared to methane. 
 
 :::{admonition} {sc}`Are we still reviewing?`
 :class: bhw-funfact dropdown
 :label: bhw-funfact-water-arthurcclarke
-You may recall [my little joke](#funfact-maw-bonds-AFAAP) about VSEPR in the previous chapter. Many of the subjecs discussed in this chapter are reviewed in that chapter as well: bonds and polar bonds, hybrid orbitals, hydrogen bonds, and the list goes on. Do you feel a sense of *deja vue*? Not only have you seen these topics before during your previous studies, you have seen them in the [previous chapter](#sec-molecules-contents) in which we reviewed many concepts from general chemistry and organic chemistry. 
+VSEPR theory has been mentions a few times already in this chapter. You may recall [my little joke](#funfact-maw-bonds-AFAAP) about VSEPR in the previous chapter. You also may recall other topics from the [previous chapter](#sec-molecules-contents): bonds and polar bonds, hybrid orbitals, hydrogen bonds, and the list goes on. Do you feel a sense of *deja vue*? Not only have you seen these topics before during your previous studies, you have seen them before in this book and you will see them again.  
 
- This chapter on water contains nothing new, except where I argue repeatedly that your existing knowledge about molecular structure and properties is going to serve you well in biochemistry. However, we can never review our foundational knowledge enough. So I hope that you will carry on and explore with me how everything that you already know about water explains why it is the medium for all living chemistry on Earth. I will go so far as to add anywhere else; that is just how unique and essential the properties of water are to the version of living chemistry on this planet and any other place in the universe that I can imagine. Read [Arthur C. Clarke's short story, "Out of the Sun"](https://www.quotev.com/story/13834974/Out-of-the-Sun-by-Arthur-C-Clarke) for a vision of life that might exist without water. That author imagined a very different kind of life; and it tragically did not last long.
+In fact, this chapter on water contains nothing new. I will argue that your existing knowledge about molecular structure and properties is going to serve you well in biochemistry and remind you about what you already know. We can never review our foundational knowledge enough. I hope that you will carry on and explore how everything that you already know about water explains why it is the medium for all living chemistry on Earth or anywhere else in the universe. That is just how unique and essential the properties of water are to living chemistry. 
 
+For a vision of life that might exist without water, read [Arthur C. Clarke's short story, "Out of the Sun"](https://www.quotev.com/story/13834974/Out-of-the-Sun-by-Arthur-C-Clarke) (it's only 800 words). That author imagined a very different kind of life; and it tragically did not last long.
 :::
+
+Electronic structure of a tetrahedral arrangement can be modelled using $sp^3$ [hybrid atomic orbitals](#sec-molecules-hao). We have already see this approach applied to methane in [](#fig-03-methanemosfromhoas). Now compare that to the MO scheme for water presented in [](#fig-water-mos-rabbit). This diagram is not accurate; it is a model. It provides a simplified set of molecular orbitals that align with bonds and lone pairs. We can use computational methods to calculate localized molecular orbitals and these resemble the MOs in our simplified diagram. We don't need to get into it, but these local MOs can be derived from the actual MOs. Visualizations of localized bonding molecular orbitals are more informative when evaluating reactivity in molecules.
+
+
+::::{figure} images/hybrid_orbitals_water.png
+:label: fig-water-mos-rabbit
+:alt: Rabbit ears model for molecular orbital system of water.
+:align: center
+:width: 80%
+**Hybrid orbitals and molecular orbitals in water**. The four $sp^3$ atomic orbitals of tetrahedral oxygen and the two $s$ atomic orbitals of the two hydrogen atoms are shown. When combined along bonds we will have two bonding and two anti-bonding MOs and two unchanged $sp^3$ AOs that are the non-bonding lone pairs. This concept for the electronic structure of water is called the "rabbit ears" model. {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
+::::
 
 
 ::::{figure}
@@ -340,12 +369,23 @@ Structural data was taken from the NIST Computational Chemistry Comparison and B
 
 **Science Fiction**
 
-I pointed the reader to a classic science fiction story, "Out of the Sun", written by Arthur C. Clarke in 1953. In this story, reserachers observing the planet Mercury observe a doomed electricity-based life form travelling from the sun within a coronal mass ejection as it hurtles toward the planet. TLDR: it dies and the narrator is sad. [The link that I sent you](https://www.quotev.com/story/13834974/Out-of-the-Sun-by-Arthur-C-Clarke) to presents the whole short story. I don't think they have permission to use that copyright-protected work. Is it ethical to link to that site? I claim fair dealing for educational purposes.
+I pointed the reader to a classic science fiction story, "Out of the Sun", written by Arthur C. Clarke in 1953. In this story, researchers observing the planet Mercury see a doomed electricity-based life form travelling within a coronal mass ejection from the sun. [The link that I sent you to](https://www.quotev.com/story/13834974/Out-of-the-Sun-by-Arthur-C-Clarke) presents the whole short story. I don't think they have permission to use that copyright-protected work. Is it ethical to link to that site? I claim fair dealing for educational purposes.
 
 - Clark, A.C. (1958), Out of the Sun, *If (magazine)*, *8(2)* Quinn, J.L. (Ed). 
 
-The story was first published in If magazine and subsequently collected in *The Other Side of the Sky*, Harcourt, Brace & Co., 1958. I first read it when I picked up a later compilation, *The Nine Billion Names of God*, Signet/New American Library, 1974 at a used book store. 
+The story was first published in If magazine and subsequently collected in *The Other Side of the Sky*, Harcourt, Brace & Co., 1958. I first read it when I picked up a later compilation, *The Nine Billion Names of God*, Signet/New American Library, 1974 at a used bookstore. I also recommend reading "The Star", another short story by the same author, for no other reason than its wicked surprise ending.
 
+**Textbook Review**
+
+In this chapter there were references to the following chapters or sections of textbooks that are recommended as resources for reviewing essential foundational topics.
+
+- The nature of polar covalent bonds are presented in [Chapter 4 of Chemistry: Atoms First](https://openstax.org/books/chemistry-atoms-first-2e/pages/4-introduction), available freely from OpenStax.
+
+- Theories of bonding were presented from [Chapter 5 of Chemistry: Atoms First](https://openstax.org/books/chemistry-atoms-first-2e/pages/5-introduction), available freely from OpenStax. 
+
+**Web Resources**
+
+- [Bent's rule](https://en.wikipedia.org/wiki/Bent%27s_rule) was mentioned in the discussion for the structure of water. I referenced a page in Wikipedia, which gives an excellent overview of that topic.
 
 % ---- PDF only: everything after this is lettered as an appendix (A, B, ...).
 % Keep this block at the very end of the LAST main-matter chapter. Invisible on the web.

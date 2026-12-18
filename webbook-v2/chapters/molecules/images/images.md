@@ -6,13 +6,13 @@ numbering:
     offset: 0
   figure:
     start: 1
-    enumerator: "1.%s"
+    enumerator: "4.%s"
   table:
     start: 1
-    enumerator: "1.%s"
+    enumerator: "4.%s"
   equation:
     start: 1
-    enumerator: "1.%s"
+    enumerator: "4.%s"
 ---
 
 % Source : textbook/chapters/images-molecules.tex

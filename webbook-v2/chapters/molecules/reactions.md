@@ -5,11 +5,11 @@ numbering:
   title:
     offset: 1
   figure:
-    enumerator: "3.%s"
+    enumerator: "4.%s"
   table:
-    enumerator: "3.%s"
+    enumerator: "4.%s"
   equation:
-    enumerator: "3.%s"
+    enumerator: "4.%s"
 ---
 
 % Source : textbook/chapters/molecules.tex

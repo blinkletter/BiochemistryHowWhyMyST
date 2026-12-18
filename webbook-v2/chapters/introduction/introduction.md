@@ -6,13 +6,13 @@ numbering:
     offset: 0
   figure:
     start: 1
-    enumerator: "1.%s"
+    enumerator: "2.%s"
   table:
     start: 1
-    enumerator: "1.%s"
+    enumerator: "2.%s"
   equation:
     start: 1
-    enumerator: "1.%s"
+    enumerator: "2.%s"
 ---
 
 % Source : textbook/chapters/introduction.tex
