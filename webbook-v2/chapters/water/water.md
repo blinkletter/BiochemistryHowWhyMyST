@@ -202,17 +202,8 @@ Electronic structure of a tetrahedral arrangement can be modelled using $sp^3$ [
 **Hybrid orbitals and molecular orbitals in water**. The four $sp^3$ atomic orbitals of tetrahedral oxygen and the two $s$ atomic orbitals of the two hydrogen atoms are shown. When combined along bonds we will have two bonding and two anti-bonding MOs and two unchanged $sp^3$ AOs that are the non-bonding lone pairs. This concept for the electronic structure of water is called the "rabbit ears" model. {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
 ::::
 
+The $sp^3$ orbitals for the lone pairs align with observed interactions of water with other molecules and we will explore this idea in more detail in this chapter. Consider how the calculate localized bonding MOs for water in [Figures {number}](#fig-water-methane-compare-boys-bonds) and [{number}](#fig-water-methane-compare-boys) align with the hand-waved diagram in [](#fig-water-mos-rabbit). Take note of the relative positioning of the localized orbital representing a lone pair in water. It is aligned with the overall tetrahedral arrangement of a $sp^3$ hybridized system.
 
-::::{figure}
-:label: fig-water-methane-compare-boys
-:alt: Two linked interactive models side by side, seen from the side: on the left, water with one localized lone-pair orbital bulging out from the oxygen away from the hydrogens; on the right, methane with the localized orbital of one C–H bond pointing the same way and enclosing that hydrogen. Positive lobes are blue and small negative lobes are red; rotating one model rotates the other
-:align: center
-:width: 100%
-:::{embed} #water-structure-compare-boys
-:remove-input: true
-:::
-**A lone pair of water and a C–H bond of methane**. Boys-localized orbitals from the same B3LYP/6-31G* calculations as [](#fig-water-methane-compare-esp): one of the two lone pairs of water (left) and one of the four C–H bonds of methane (right), with the molecules in the same orientation. The positive lobe of each orbital is blue and the small negative lobe is red. The lone pair occupies the same region of space as the C–H bond, but has no hydrogen nucleus at its end. The two panels are linked: drag either molecule and the other turns with it. See the code that made these orbitals on [its notebook page](#water-structure-compare-boys). {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
-::::
 
 ::::{figure}
 :label: fig-water-methane-compare-boys-bonds
@@ -222,11 +213,74 @@ Electronic structure of a tetrahedral arrangement can be modelled using $sp^3$ [
 :::{embed} #water-structure-compare-boys-bonds
 :remove-input: true
 :::
-**An O–H bond of water and a C–H bond of methane**. Boys-localized bond orbitals from the same calculations as [](#fig-water-methane-compare-boys), for the bond to the same hydrogen in each molecule: an O–H bond of water (left) and a C–H bond of methane (right). The positive lobe of each orbital is blue and the small negative lobe is red. The centre of the C–H bond orbital is about two-thirds of the way from the carbon to the hydrogen; the centre of the O–H bond orbital is only a little past halfway from the oxygen, because the more electronegative oxygen pulls the bonding electrons towards itself. The two panels are linked: drag either molecule and the other turns with it. See the code that made these orbitals on [its notebook page](#water-structure-compare-boys-bonds). {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
+**An O–H bond of water and a C–H bond of methane**. Localized orbitals from the same calculations as [](#fig-water-methane-compare-boys), for the bond to the same hydrogen in each molecule: an O–H bond of water (left) and a C–H bond of methane (right). You can spin the images with your pointer. See the code that made these orbitals on [its notebook page](#water-structure-compare-boys-bonds). {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
 ::::
+
+
+
+::::{figure}
+:label: fig-water-methane-compare-boys
+:alt: Two linked interactive models side by side, seen from the side: on the left, water with one localized lone-pair orbital bulging out from the oxygen away from the hydrogens; on the right, methane with the localized orbital of one C–H bond pointing the same way and enclosing that hydrogen. Positive lobes are blue and small negative lobes are red; rotating one model rotates the other
+:align: center
+:width: 100%
+:::{embed} #water-structure-compare-boys
+:remove-input: true
+:::
+**A lone pair of water and a C–H bond of methane**. Localized orbitals from the same calculations as [](#fig-water-methane-compare-esp): one of the two lone pairs of water (left) and one of the four C–H bonds of methane (right), with the molecules in the same orientation. You can spin the images with your pointer. See the code that made these orbitals on [its notebook page](#water-structure-compare-boys). {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
+::::
+
+
+
+:::{warning} {sc}`Danger: Hybrid orbitals do not exist`
+:label: warning-water-methane-hybrid-orbitals
+:class: dropdown
+As explained in [Chapter {number}](#sec-molecules-hao), hydrid atomic orbitals are versions of the atomic orbitals that align with observed bond angles. They are not the set of true atomic orbital, but they are a more convenient set. the localized bonding molecular orbitals one can construct using pairs of hybrid atomic orbitals are often easier to interpret visually. Like VSEPR theory, hydrid orbitals work when they work. When they fail to predict observations we can easily return to using the actual orbitals. 
+
+VSEPR theory and the concept of hybrid orbitals ($sp$, $sp^2$ and $sp^3$) enable hand-waving arguements that are qualitatively accurate and often give better insight into structure and reactivity compared to the actual molecular orbital system. These tools are not reliable past the second row of the periodic table, but biochemistry stays very close to the surface of that table. You will find that we do not need to consider more sophisticated theory in 99% of examples in this course. 
+
+I have stated already that I will us bad analogies throughout this book. VSEPR and hybrid atomic orbitals are some great examples of bad analogies that have proved themselves to be effective and useful in interpreting and teaching structure and reactivity. The depths will always be there for those of you who seek the truth, and you will find the gurus who can lead you when you are ready to take the dive.
+:::
+
+(sec-water-molecule-intermolecular)=
+### Intermolecular Forces
+
+Within any condensed group of molecules, like liquid water or liquid methane, there will exist forces between the molecules. There is a repulsion between the electrons that define the bonds and lone pairs in the molecules. Molecules will "bounce off" each other and the average distance that this occurs at defines what we call the Van der Waals surface of a molecule. But molecules in the liquid or solid state are also attracted to each other by a set of attractive forces.
+
+:::{admonition} {sc}`Review: Intermolecular forces`
+:class: bhw-deeper dropdown
+You have seen all of this before, twice. You can [review intermolecular forces](https://openstax.org/books/chemistry-atoms-first-2e/pages/10-1-intermolecular-forces) from the point of view of general chemistry in [Chapter 10](https://openstax.org/books/chemistry-atoms-first-2e/pages/10-introduction) of “[Chemistry, Atoms First](https://openstax.org/details/books/chemistry-atoms-first-2e)” by Flowers et al. at OpenStax.
+
+You can also [review intermolecular forces](https://openstax.org/books/organic-chemistry/pages/2-12-noncovalent-interactions-between-molecules) from the point of view of organic chemistry in [Chapter 2](https://openstax.org/books/organic-chemistry/pages/2-why-this-chapter) of “[Organic Chemistry](https://openstax.org/details/books/organic-chemistry)” by McMurry at OpenStax.
+:::
+
+These forces are listed below.
+
+Dispersion forces
+: Also known as Van der Waals interactions. This is a very weak force that exists between any molecules as they approach one another. It is the result of weak electrostatic attraction of the electrons in one molecule to the nuclei in another. 
+
+Dipole interactions
+: Electrostatic field interactions between polar molecules. Like a pair of magnets aligning north and south poles, we see molecules with dipoles align to maximize the favourable interactions of directional electric fields.
+
+Ionic interactions
+: monopolar electric fields of ions (such as chloride ions) can interact with dipoles of other molecules and the system will arrange to maximize favourable interactions.
+
+Hydrogen bonds
+: Note that we used the word "bond" here. This intramolecular interaction is by far the most important force between molecules in biochemistry. It is a significant force that developes between the oxygen atom in a water molecule and the $\ce{O-H}$ bond in another water molecule. 
+
+All of these forces are important in considering the behaviour of molecules in water, and the nature of water itself. We will revisit each as we discuss the chemical and physical properties of water in this chapter.
+
+There is one more very important "force" to introduce here: the hydrophobic effect.
+
+The hydrophobic effect
+: This is not an intermolecular force; it is a statistical effect. We will discuss this in more detail soon. As we will see, the hydrophobic effect is driven by the material nature of water. This effect is perhaps the most important driver of protein folding, and proteins are the central molecules in living chemistry. This is another reason why I believe that we will never find living chemistry outside of water. 
 
 (sec-water-molecule-hbond)=
 ### The Hydrogen Bond
+
+It's a result of the large dipole moment and uneven electron sharing in bonds between hydrogen and electronegative second-row elements: oxygen, nitrogen and fluorine. The dipoles will align but there is also a weak donation of electron density from the non-bonding moelcular orbital for the lone pair on the electronegative atom and the empty antibonding MO for the bond to a hydrogen atom on the other molecule. Relaxing the high electron density on the electronegative atom will lower the energy of the system {cite:p}`Herschlag2018`. 
+
+{cite:t}`Scheiner2019`
+{cite:t}`Huggins1971`
 
 % Donor and acceptor roles (water is both, twice each); strength and
 % directionality compared with covalent and van der Waals interactions.
@@ -369,11 +423,24 @@ Structural data was taken from the NIST Computational Chemistry Comparison and B
 
 **Science Fiction**
 
-I pointed the reader to a classic science fiction story, "Out of the Sun", written by Arthur C. Clarke in 1953. In this story, researchers observing the planet Mercury see a doomed electricity-based life form travelling within a coronal mass ejection from the sun. [The link that I sent you to](https://www.quotev.com/story/13834974/Out-of-the-Sun-by-Arthur-C-Clarke) presents the whole short story. I don't think they have permission to use that copyright-protected work. Is it ethical to link to that site? I claim fair dealing for educational purposes.
+I pointed the reader to a classic science fiction story, "Out of the Sun", written by Arthur C. Clarke in 1958. In this story, researchers observing the planet Mercury see a doomed electricity-based life form travelling within a coronal mass ejection from the sun. [The link that I sent you to](https://www.quotev.com/story/13834974/Out-of-the-Sun-by-Arthur-C-Clarke) presents the whole short story. I don't think they have permission to use that copyright-protected work. Is it ethical to link to that site? I claim fair dealing for educational purposes.
 
-- Clark, A.C. (1958), Out of the Sun, *If (magazine)*, *8(2)* Quinn, J.L. (Ed). 
+::::{aside}
+:class: bhw-center
+:::{image} images/Ifcover.png
+:width: 70%
+:align: center
+:::
+The Feb. 1958 issue of *If*
+::::
 
-The story was first published in If magazine and subsequently collected in *The Other Side of the Sky*, Harcourt, Brace & Co., 1958. I first read it when I picked up a later compilation, *The Nine Billion Names of God*, Signet/New American Library, 1974 at a used bookstore. I also recommend reading "The Star", another short story by the same author, for no other reason than its wicked surprise ending.
+- Clark, A.C. (1958), Out of the Sun, *If (magazine)*, *8(2)* Quinn, J.L. (Ed). Quinn Publishing Co. Inc., Buffalo, NY. Out of print.
+
+The story was first published in *If* magazine and subsequently collected in *The Other Side of the Sky*, Harcourt, Brace & Co., 1958. I first read it when I picked up a later compilation, *The Nine Billion Names of God*, Signet/New American Library, 1974 at a used bookstore. I also recommend reading "The Star", another short story by the same author, for no other reason than its wicked surprise ending.
+
+You can read the [original scanned pages of the February 1958 issue of *If*](https://s3.us-west-1.wasabisys.com/luminist/SF/IF/IF_1958_02.pdf) and access [other issues of *If*](https://www.luminist.org/archives/SF/IF.htm) at [the Luminist Archive](https://www.luminist.org/archives/). The website is run by some kind of drug cult that calls itself "Church of Gnostic Luminism." They are not really respecting copyright but are claiming, somewhat dubiously, the right to distribute scanned copies of old science fiction magazines and comic books under the fair use doctrine. I'll accept their claim. I love the internet.
+
+The February 1958 issue of *If* also contains Isaac Asimov's "The Feeling of Power", the greatest short story in the history of science fiction, in my opinion.
 
 **Textbook Review**
 
@@ -386,6 +453,17 @@ In this chapter there were references to the following chapters or sections of t
 **Web Resources**
 
 - [Bent's rule](https://en.wikipedia.org/wiki/Bent%27s_rule) was mentioned in the discussion for the structure of water. I referenced a page in Wikipedia, which gives an excellent overview of that topic.
+
+**Water, the Molecule**
+
+In our discussion of the nature of water we reviewed the hydrogen bond between water molecules and the following reference was given.
+
+- Herschlag, D., & Pinney, M. M. (2018). Hydrogen Bonds: Simple after All? *Biochemistry*, *57*(24), 3338–3352. [10.1021/acs.biochem.8b00217](https://hdl.handle.net/10.1021/acs.biochem.8b00217). Open access.
+
+The story of our understanding, as current controversies, in the exact nature of hydrogen bonding could fill more than one book. If you are interested in reading further, below are a few places to start.
+
+- Scheiner, S. (2019). Forty Years of Progress in the Study of the Hydrogen Bond. *Struct. Chem.*, *30*(4), 1119–1128. [10.1007/s11224-019-01357-2](https://hdl.handle.net/10.1007/s11224-019-01357-2). Subscription access.
+- Huggins, M. L. (1971). 50 Years of Hydrogen Bond Theory. *Angew. Chemie Int. Ed. Eng.*, *10*(3), 147–152. [10.1002/anie.197101471](https://hdl.handle.net/10.1002/anie.197101471). Inter-library loan.
 
 % ---- PDF only: everything after this is lettered as an appendix (A, B, ...).
 % Keep this block at the very end of the LAST main-matter chapter. Invisible on the web.

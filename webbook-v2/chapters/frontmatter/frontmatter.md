@@ -187,10 +187,10 @@ As described above, data analysis can help you to understand the nature of bioch
 :class: bhw-plot-400
 :alt: Ramachandran plot of trypsin: psi against phi torsion angles, clustered in the alpha-helix and beta-sheet regions
 :align: center
-:::{embed} #frontmatter-ramachandran-plot
+:::{embed} #frontmatter-ramachandran-plotly
 :remove-input: true
 :::
-**A Ramachandran plot** for analyzing protein structure. We can see that the paired torsion angles associated with the central carbon atom of each amino acid gather in two distinct groupings: the α-helix and the β-sheet. Data analysis can reveal interesting things about biomolecules. See the code that made this plot on [its notebook page](#sec-frontmatter-ramachandran).
+**A Ramachandran plot** for analyzing protein structure. We can see that the paired torsion angles associated with the central carbon atom of each amino acid gather in two distinct groupings: the α-helix and the β-sheet. Data analysis can reveal interesting things about biomolecules. Hover you pointer over the data to see where each amino acid in *trypsin* appears in the plot. Do you notice a pattern in the outliers? The data of proteins structure will help us to understand how living chemistry really works. See the code that made this plot on [its notebook page](#sec-frontmatter-ramachandran).
 ::::
 
 As I write, this may turn out to be a case-based textbook. There isn’t the time or space to analyze every experiment that revealed the facts of biochemistry, so we’ll have to take most of the statements in the book on faith. But I hope to present enough cases to make our class meetings fun.
