@@ -61,4 +61,12 @@ Inspection of the source material will reveal that I used the upper limit of the
 :::
 **The history of the rocks and the atmosphere on Earth.** The colored plot shows the composition of the Earth’s crust represented by four types of rock. The black line expresses the fraction of oxygen in the atmosphere. 
 
+(sec-images-powerofbiochem-oxygenbook)=
+## A Book About Oxygen
 
+Image of book cover accessed on April 2, 2026 from [Princeton Press](https://press.princeton.edu/books/hardcover/9780691145020/oxygen). Used without permission.
+
+:::{image} CanfieldBookCover2.png
+:width: 30%
+:alt: CanfieldBookCover2
+:::

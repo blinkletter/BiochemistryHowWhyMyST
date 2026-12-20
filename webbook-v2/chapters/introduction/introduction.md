@@ -57,18 +57,18 @@ Early archaic life could only exist in places where the Earth served up chemical
 Oxygen should never have built up to the extent we see today. In photosynthesis, water is converted to oxygen and carbon dioxide is fixed to make biomolecules; aerobic organisms should quickly use that oxygen to consume the biomass and generate energy, returning the $\ce{CO2}$. We should see a closed loop where oxygen is produced and consumed at equal rates. Here we see the consequence of geology upon biochemistry. The biomass sank to the bottom of the oceans, where there was very little oxygen available. There it was eventually buried under continents as continental drift remade the surface of the Earth several times over between the start of photosynthesis and now. The carbon was permanently separated from the oxygen waste product of photosynthesis, and oxygen built up in the atmosphere.
 
 
-::::{admonition} {sc}`Book Selection`
+:::::{admonition} {sc}`Book Selection`
 :class: bhw-aside dropdown
-The dropdown flavour.
-
-:::{figure} images/CanfieldBookCover2.png
-:label: fig-introduction-book-oxygen
+::::{div}
+:class: bhw-wrap
+:::{image} images/CanfieldBookCover2.png
+:class: bhw-right-image
+:width: 150px
 :alt: CanfieldBookCover2
-:align: center
-:width: 33%
-In this chapter, the discussion about the appearance of oxygen in our biosphere was presented as a fact, when it is better described as a hypothesis. There is not much evidence available about the Earth in the Archean and Proterozoic eons and what hints can be found are chemical traces, not fossils in organized strata. For a more detailed exploration of this topic, see {cite:t}`Canfield2014`. &#x2E3A; {span .bhw-small}`Image of book cover accessed on April 2, 2026 from [Princeton Press](https://press.princeton.edu/books/hardcover/9780691145020/oxygen). Used without permission.`
 :::
+In this chapter, the discussion about the appearance of oxygen in our biosphere was presented as a fact, when it is better described as a hypothesis. There is not much evidence available about the Earth in the Archean and Proterozoic eons and what hints can be found are chemical traces, not fossils in organized strata. For a more detailed exploration of this topic, see "Oxygen: A Four Billion Year History" by {cite:t}`Canfield2014`. ([image source](#sec-images-powerofbiochem-oxygenbook))
 ::::
+:::::
 In turn, we see the effect of life on the geology of our planet. Oxygen chemically altered the surfaces of the igneous rocks that made up Earth’s crust. These weathered rocks crumbled more easily, and the rate of erosion increased enormously. The environment was fundamentally changed as essential minerals and nutrients became available where sediment flowed into the oceans. More food, more oxygen—more life {cite:p}`Walton2023`.
 
 The carbon that was buried beneath the Earth’s crust has returned to the surface from time to time during epochs of volcanism and may have been responsible for many of the great extinction events. Life itself may have “gone too far” occasionally, and altered the world in ways that also produced mass extinctions (are we doing this now?). Sometimes, it was no one’s fault—asteroids happen.

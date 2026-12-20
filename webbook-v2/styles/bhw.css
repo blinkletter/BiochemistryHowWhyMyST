@@ -89,6 +89,20 @@ html.dark .myst-admonition.bhw-aside > .myst-admonition-header {
   margin: 0.25rem 0 0.75rem 1.25rem;
 }
 
+/* A small image can float right too (:class: bhw-right-image). It keeps the
+   width set by its :width: option, even on phones, so give it a small one.
+   The class lands on the <picture> around the <img>, so match any element. */
+.bhw-wrap .bhw-right-image {
+  float: right;
+  margin: 0.25rem 0 0.75rem 1.25rem !important;
+}
+
+/* The same on the left of the text (:class: bhw-left-image) */
+.bhw-wrap .bhw-left-image {
+  float: left;
+  margin: 0.25rem 1.25rem 0.75rem 0 !important;
+}
+
 /* Narrow screens: no room beside the text, so the box goes full width */
 @media (max-width: 767px) {
   .bhw-wrap > .myst-admonition.bhw-right,

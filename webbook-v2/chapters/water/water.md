@@ -425,20 +425,21 @@ Structural data was taken from the NIST Computational Chemistry Comparison and B
 
 I pointed the reader to a classic science fiction story, "Out of the Sun", written by Arthur C. Clarke in 1958. In this story, researchers observing the planet Mercury see a doomed electricity-based life form travelling within a coronal mass ejection from the sun. [The link that I sent you to](https://www.quotev.com/story/13834974/Out-of-the-Sun-by-Arthur-C-Clarke) presents the whole short story. I don't think they have permission to use that copyright-protected work. Is it ethical to link to that site? I claim fair dealing for educational purposes.
 
-::::{aside}
-:class: bhw-center
+
+::::{div}
+:class: bhw-wrap
 :::{image} images/Ifcover.png
-:width: 70%
-:align: center
+:class: bhw-right-image
+:width: 150px
+:alt: Cover of the February 1958 issue of If magazine
 :::
-The Feb. 1958 issue of *If*
-::::
 
 - Clark, A.C. (1958), Out of the Sun, *If (magazine)*, *8(2)* Quinn, J.L. (Ed). Quinn Publishing Co. Inc., Buffalo, NY. Out of print.
 
 The story was first published in *If* magazine and subsequently collected in *The Other Side of the Sky*, Harcourt, Brace & Co., 1958. I first read it when I picked up a later compilation, *The Nine Billion Names of God*, Signet/New American Library, 1974 at a used bookstore. I also recommend reading "The Star", another short story by the same author, for no other reason than its wicked surprise ending.
+::::
 
-You can read the [original scanned pages of the February 1958 issue of *If*](https://s3.us-west-1.wasabisys.com/luminist/SF/IF/IF_1958_02.pdf) and access [other issues of *If*](https://www.luminist.org/archives/SF/IF.htm) at [the Luminist Archive](https://www.luminist.org/archives/). The website is run by some kind of drug cult that calls itself "Church of Gnostic Luminism." They are not really respecting copyright but are claiming, somewhat dubiously, the right to distribute scanned copies of old science fiction magazines and comic books under the fair use doctrine. I'll accept their claim. I love the internet.
+You can read the [scanned pages of the February 1958 issue of *If*](https://s3.us-west-1.wasabisys.com/luminist/SF/IF/IF_1958_02.pdf) and access [other issues of *If*](https://www.luminist.org/archives/SF/IF.htm) at [the Luminist Archive](https://www.luminist.org/archives/). That website is run by some kind of drug cult that calls itself "Church of Gnostic Luminism." They are not really respecting copyright but are claiming, somewhat dubiously, the right to distribute scanned copies of old science fiction magazines and comic books under the fair use doctrine. I'll accept that. I love the internet.
 
 The February 1958 issue of *If* also contains Isaac Asimov's "The Feeling of Power", the greatest short story in the history of science fiction, in my opinion.
 

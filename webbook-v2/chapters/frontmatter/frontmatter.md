@@ -4,6 +4,7 @@ label: ch-frontmatter
 numbering:
   title:
     offset: 0
+  heading_4: false
   figure:
     start: 1
     enumerator: "1.%s"
@@ -32,33 +33,33 @@ I have not yet found an open-access textbook suitable for the Biochemistry cours
 
 This book will be given to students as a free and open educational resource. However, I must be humble and recognize that better textbooks are available. I will note two of the absolute classics below; there are many other offerings from commercial publishers. Note that these two books are never referred to by title; only by the author’s name. One says, “I read ‘Stryer’ and learned a lot about biochemistry.” That is just how famous they are.
 
-:::{figure} images/textbook-covers.png
-:label: fig-00-textbooks
-:width: 50%
-:alt: Biochemistry Textbook Covers
-**Better and much more famous textbooks for biochemistry.** Here are the first editions of Lehninger (1970) and Stryer (1975). Keep your eye out in used bookstores for these classics. ([sources](#sec-images-frontmatter-books))
+#### Lehninger
+::::{div}
+:class: bhw-wrap
+:::{image} images/LehningerFirst.jpg
+:class: bhw-right-image
+:width: 150px
+:alt: Cover of the first edition of Lehninger
 :::
+Albert Lehninger (1917-1986) was a giant in biochemistry {cite:p}`Lane1986`. He was a founding member of the Enzyme Commission that decided the names and classification of the enzymes in 1956. Fourteen years later, he published the first edition of what is perhaps the greatest biochemistry textbook ever written ([image source](#sec-images-frontmatter-books)). It is available today in the $\rm 8^{th}$ edition as “Biochemistry” by Nelson and Cox (I note they no longer credit Lehninger—did they write a whole new book? I don’t think so). It is readily available [from the publisher](https://store.macmillanlearning.com/ca/search?text=biochemistry) and on the used textbook market. Any version from the last ten years would be a good resource for this course. You can find the $\rm 7^{th}$ and the current $\rm 8^{th}$ on many used book platforms. I’m still looking for a mint condition first edition. 
+::::
 
-
-
-**Lehninger**: 
-- Albert Lehninger (1917-1986) was a giant in biochemistry {cite:p}`Lane1986`. He was a founding member of the Enzyme Commission that decided the names and classification of the enzymes in 1956. Fourteen years later, he published the first edition of what is perhaps the greatest biochemistry textbook ever written. It is available today in the $\rm 8^{th}$ edition as “Biochemistry” by Nelson and Cox (I note they no longer credit Lehninger—did they write a whole new book? I don’t think so). It is readily available [from the publisher](https://store.macmillanlearning.com/ca/search?text=biochemistry) and on the used textbook market. Any version from the last ten years would be a good resource for this course. You can find the $\rm 7^{th}$ and the current $\rm 8^{th}$ on many used book platforms. I’m still looking for a mint condition first edition.
-
-**Stryer**:
-- In 1975, Lubert Stryer {cite:p}`Berg2024` produced a game-changing textbook for introductory biochemistry. It was aimed at medical students and is still popular with that crowd. The textbook is available today in a $\rm 10^{th}$ edition as “Biochemistry” by Berg, Gatto Jr., Hines, Tymoczko and Stryer. It can be obtained [from the publisher](https://store.macmillanlearning.com/ca/search?text=biochemistry) or found used in many places. Any version from the last ten years would be a good resource for this course. You can find the $\rm 8^{th}$ and $\rm 9^{th}$ editions pretty cheap.
-
+#### Stryer
+::::{div}
+:class: bhw-wrap
+:::{image} images/stryer1sted.jpeg
+:class: bhw-right-image
+:width: 150px
+:alt: Cover of the first edition of Stryer
+:::
+In 1975, Lubert Stryer {cite:p}`Berg2024` produced a game-changing textbook for introductory biochemistry ([image source](#sec-images-frontmatter-books)). It was aimed at medical students and is still popular with that crowd. The textbook is available today in a $\rm 10^{th}$ edition as “Biochemistry” by Berg, Gatto Jr., Hines, Tymoczko and Stryer. It can be obtained [from the publisher](https://store.macmillanlearning.com/ca/search?text=biochemistry) or found used in many places. Any version from the last ten years would be a good resource for this course. You can find the $\rm 8^{th}$ and $\rm 9^{th}$ editions pretty cheap.
+::::
 Someday, when I have time, I dream of reading the first edition of one of these and appreciating how far the field of biochemistry has come since the 1970s.
 
 (subsec-frontmatter-why-otherbooks)=
 ### There are Other Free Books Available
 
 The [LibreText project](https://commons.libretexts.org) has collected open educational resources from many contributors. In this collection, authors have used these resources and added their own to create biochemistry textbooks that reflect their perspectives. In the biochemistry section of the LibreTexts project, you can find many options.
-:::{figure} images/LibreTextLogo.png
-:label: fig-00-librebooks
-:width: 50%
-:alt: LibreBooks options for textbooks
-**The LibreBooks project** strives to provide open educational resources for university courses. ([source](#sec-images-frontmatter-libretext))
-:::
 
 One [collection of LibreText modules titled “Principles of Biochemistry”](https://bio.libretexts.org/Courses/Wheaton_College_Massachusetts/Principles_of_Biochemistry) is close to the scope I am aiming for with this book. I would have added a few select topics; to each his own.
 

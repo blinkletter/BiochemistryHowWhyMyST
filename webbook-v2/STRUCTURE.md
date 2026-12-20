@@ -225,7 +225,7 @@ The paragraph(s) that flow around the box.
 ::::
 ```
 
-**Why the wrapper div?** The book theme lays each page out as a CSS grid, and a grid item can't float, so a bare `bhw-right` box sits on the right with empty space beside it. Inside the `bhw-wrap` div the box floats normally. The div also ends the float: text after `::::` always starts below the box, so a long box never runs into the next heading. On phones (narrower than 768 px) the box goes full width. `tools/check.py` warns about a `bhw-right` box outside a wrapper. Figures can float the same way with `:class: bhw-right-figure`.
+**Why the wrapper div?** The book theme lays each page out as a CSS grid, and a grid item can't float, so a bare `bhw-right` box sits on the right with empty space beside it. Inside the `bhw-wrap` div the box floats normally. The div also ends the float: text after `::::` always starts below the box, so a long box never runs into the next heading. On phones (narrower than 768 px) the box goes full width. `tools/check.py` warns about a `bhw-right` box outside a wrapper. Figures can float the same way with `:class: bhw-right-figure`. A small image with no caption (an `{image}` directive) floats right with `:class: bhw-right-image`, or left with `:class: bhw-left-image`. It keeps its `:width:` on phones too, so give it a small one, such as `100px`. Leave out `:align:`.
 
 The titles ("Fun fact", "Going deeper", "Aside") are free text. Change them per box ("Did you know?", "The maths") and the colour still comes from the class.
 
