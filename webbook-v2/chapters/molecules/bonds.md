@@ -4,6 +4,8 @@ label: sec-molecules-bonds
 numbering:
   title:
     offset: 1
+  heading_3: false
+  heading_4: false
   figure:
     enumerator: "4.%s"
   table:
@@ -16,7 +18,7 @@ numbering:
 % Refs   : bibliography/molecules.bib (listed in myst.yml)
 % Images : chapters/molecules/images/
 % Labels : sec-molecules-*  fig-molecules-*  tab-molecules-*  eq-molecules-*
-% A section page of chapter 3: the page title is the \section, `##` headings
+% A section page of chapter 3: the page title is the \section, `###` headings
 % are its \subsections. Figure/table/equation numbers continue from the
 % previous page; only the chapter landing page sets `start: 1`.
 
@@ -25,9 +27,9 @@ numbering:
 First, we will consider a connection that is not a bond—the ionic bond (it’s not a bond).
 
 (subsec-maw-bonds-ionic)=
-### Ionic Bonding
+## Ionic Bonding
 
-One observation in the periodic table is the trend in electronegativity. This is a measure of the affinity of an element for electrons. In general, electronegativity increase left-to-right and bottom-to-top on the table. Chlorine is much more electronegative than sodium and the electron will stay with the chloride anion. Nevertheless, rock salt is called “rock” for a reason. The formation of $\ce{NaCl}$ in the redox reaction presented in Section [](#sec-molecules-redox) did not create any bonds. The chloride anion will not share any electrons with the sodium cation. The ions of $\ce{NaCl}$ can arrange in a crystal lattice of alternating charges. A separated ion is a very, very high-energy thing. There is a large preference for the oppositely charged ions to pair up in a crystal.
+One observation in the periodic table is the trend in electronegativity. This is a measure of the affinity of an element for electrons. In general, electronegativity increase left-to-right and bottom-to-top on the table. Chlorine is much more electronegative than sodium and the electron will stay with the chloride anion. Nevertheless, rock salt is called “rock” for a reason. The formation of $\ce{NaCl}$ in the redox reaction presented in [](#sec-molecules-redox) did not create any bonds. The chloride anion will not share any electrons with the sodium cation. The ions of $\ce{NaCl}$ can arrange in a crystal lattice of alternating charges. A separated ion is a very, very high-energy thing. There is a large preference for the oppositely charged ions to pair up in a crystal.
 
 ::::{figure}
 :label: fig-03-electronegplot
@@ -45,7 +47,7 @@ One observation in the periodic table is the trend in electronegativity. This is
 The subjects of [ionic bonds](https://openstax.org/books/chemistry-atoms-first-2e/pages/4-1-ionic-bonding) and [covalent bonds](https://openstax.org/books/chemistry-atoms-first-2e/pages/4-2-covalent-bonding) are discussed in [chapter 4](https://openstax.org/books/chemistry-atoms-first-2e/pages/4-introduction) of “[Chemistry: Atoms First](https://openstax.org/details/books/chemistry-atoms-first-2e)” by Flowers et al. at OpenStax.
 ::::
 
-The energy to break up the ions in a salt crystal, the {sc}`lattice energy`, is 788 kJ mol⁻¹. The energy to separate a $\ce{NaCl}$ pair in gas phase is 590 kJ mol⁻¹ (see [](#fig-03-sodiumchlorineboom)). This is a very strong connection and is sometimes called an {sc}`ionic bond`. It’s not a bond though; it is a favourable association that can be out-competed by a better offer. We will soon see that water can provide similar interaction energies for the ions and allow them to separate into aqueous solution. Water is highly polar and can provide similar electrostatic stabilization compared to the crystal lattice, and many ionic solids easily dissociate in water. Organic solvent is generally much less polar compared to water and separating the ions takes a large amount of energy. We will see that effect in the non-polar environment present in the centre of many proteins.
+The energy to break up the ions in a salt crystal, the lattice energy, is 788 kJ mol⁻¹. The energy to separate a $\ce{NaCl}$ pair in gas phase is 590 kJ mol⁻¹ (see [](#fig-03-sodiumchlorineboom)). This is a very strong connection and is sometimes called an ionic bond. It’s not a bond though; it is a favourable association that can be out-competed by a better offer. We will soon see that water can provide similar interaction energies for the ions and allow them to separate into aqueous solution. Water is highly polar and can provide electrostatic stabilization comparable to the crystal lattice, and many ionic solids easily dissociate in water. Organic solvent is generally less polar compared to water, and separating the ions in a non-polar environment takes a large amount of energy. We will see that effect in the centre of many proteins.
 
 :::{figure} images/AG-Ionicbonds.png
 :label: fig-03-sodiumchlorineboom
@@ -57,9 +59,9 @@ The energy to break up the ions in a salt crystal, the {sc}`lattice energy`, is 
 
 
 (subsec-maw-bonds-covalent)=
-### Covalent Bonding
+## Covalent Bonding
 
-A bond can be imagined as a pair of electrons that is being shared between the atoms. Gilbert Lewis would depict methane as a carbon atom, with four electrons in its outer valence shell, interacting with four hydrogen atoms, each with one electron in their valence shell. Lewis would propose that this makes four {sc}`covalent bonds`, each composed of a shared pair of electrons. Carbon has a similar electronegativity to hydrogen. Carbon and hydrogen atoms can share electrons almost equally in a covalent bond. By sharing the electrons, the atoms are able to satisfy their valence shells: eight electrons for the carbon and two each for the hydrogens. Lewis structures use a line to represent each electron pair in a bond. The energy required to separate the four covalent $\ce{C-H}$ bonds in methane is 415 kJ mol⁻¹ per bond. This is the {sc}`dissociation energy` for the covalent bond. Although this takes slightly less energy than separating the ionic pair of $\ce{NaCl}$, there will be no better offers. Covalent bonds make molecules that will not separate. The molecule could rearrange or exchange covalent bonds and become something new, but it won’t just separate in solvent like salt can. Covalent bonds define separate discrete assemblies of atoms that we call {sc}`molecules`.
+A bond can be imagined as a pair of electrons that is being shared between the atoms. Gilbert Lewis would depict methane as a carbon atom, with four electrons in its outer valence shell, interacting with four hydrogen atoms, each with one electron in their valence shell. Lewis would propose that this makes four covalent bonds, each composed of a shared pair of electrons. Carbon has a similar electronegativity to hydrogen. Carbon and hydrogen atoms can share electrons almost equally in a covalent bond. By sharing the electrons, the atoms are able to satisfy their valence shells: eight electrons for the carbon and two each for the hydrogens. Lewis structures use a line to represent each electron pair in a bond. The energy required to separate the four covalent $\ce{C-H}$ bonds in methane is 415 kJ mol⁻¹ per bond. This is the dissociation energy for the covalent bond. Although this takes slightly less energy than separating the ionic pair of $\ce{NaCl}$, there will be no better offers. Covalent bonds make molecules that will not separate. The molecule could rearrange or exchange covalent bonds and become something new, but it won’t just separate in solvent like salt can. Covalent bonds define separate discrete assemblies of atoms that we call molecules.
 
 :::{figure} images/AH-methanecovalent2.png
 :label: fig-03-covalentmethane
@@ -71,7 +73,7 @@ A bond can be imagined as a pair of electrons that is being shared between the a
 In Figure [{number}](#fig-03-covalentmethane), the structure of methane is shown in the classic Lewis dot structure as well as other versions of the Lewis structure. The Kekulé style is named after August Kekulé, who first drew atoms connected by lines long before electrons were discovered. Donald Cram popularized the “dash and wedge” style that denotes relative positions of atoms in 3D space. The tetrahedron reveals the tetrahedral structure of methane.
 
 (subsec-maw-bonds-polar)=
-### Polar Covalent Bonding
+## Polar Covalent Bonding
 
 ::::{admonition} {sc}`Review of general chemistry`
 :class: bhw-deeper dropdown
@@ -79,7 +81,7 @@ In Figure [{number}](#fig-03-covalentmethane), the structure of methane is show
 The subject of [polar bonds](https://openstax.org/books/chemistry-atoms-first-2e/pages/4-6-molecular-structure-and-polarity) and the net polarity of a molecule is discussed in [chapter 4](https://openstax.org/books/chemistry-atoms-first-2e/pages/4-introduction) of “[Chemistry: Atoms First](https://openstax.org/details/books/chemistry-atoms-first-2e)” by Flowers et al. at OpenStax. [Intermolecular forces](https://openstax.org/books/chemistry-atoms-first-2e/pages/10-1-intermolecular-forces) in solution, such as van der Waals, dipole-dipole, ion interactions and hydrogen-bonding forces are discussed in [chapter 10](https://openstax.org/books/chemistry-atoms-first-2e/pages/10-introduction).
 ::::
 
-Oxygen can share electrons with hydrogen or carbon and make a covalent bond. Oxygen is significantly more electronegative, and a bond to hydrogen or carbon will have electron sharing that is unequal. The electrons will favour the electronegative oxygen and it will have slightly higher electron density. This results in a small negative charge on the oxygen and a small positive on the carbon or hydrogen. This is a {sc}`polar covalent bond`.
+Oxygen can share electrons with hydrogen or carbon and make a covalent bond. Oxygen is significantly more electronegative, and a bond to hydrogen or carbon will have electron sharing that is unequal. The electrons will favour the electronegative oxygen and it will have slightly higher electron density. This results in a small negative charge on the oxygen and a small positive on the carbon or hydrogen. This is a polar covalent bond.
 
 :::{figure} images/AI-waterpolarbond2.png
 :label: fig-03-polarcovalentbonds
@@ -88,10 +90,10 @@ Oxygen can share electrons with hydrogen or carbon and make a covalent bond. Oxy
 **Polar Covalent Bonds**. Oxygen is more electronegative than hydrogen and the $\ce{O-H}$ bonds of water are highly polar. Observe that in the Kekulé style we often do not show the lone pairs. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
-The slight difference in charge means that the bond generates a weak electric field called a {sc}`dipole`. The dipoles of several polar bonds in a molecule will add up to a {sc}`net dipole` for a molecule. Assuming that the dipoles do not cancel out, the molecule will have a net electric field that will result in weak attractive forces between other dipoles, just like a bag of magnets might all stick together. The dissociation energies for the $\ce{C-O}$ and $\ce{O-H}$ polar bonds in methanol are 385 kJ mol⁻¹ and 440 kJ mol⁻¹, respectively. The $\ce{O-H}$ bond is slightly stronger than the $\ce{C-H}$ bond. This has been interpreted as the weak opposite charges adding some extra attractive force between the atoms, but the real answer is more complicated.
+The slight difference in charge means that the bond generates a weak electric field called a dipole. The dipoles of several polar bonds in a molecule will add up to a net dipole for a molecule. Assuming that the dipoles do not cancel out, the molecule will have a net electric field that will result in weak attractive forces between other dipoles, just like a bag of magnets might all stick together. The dissociation energies for the $\ce{C-O}$ and $\ce{O-H}$ polar bonds in methanol are 385 kJ mol⁻¹ and 440 kJ mol⁻¹, respectively. The $\ce{O-H}$ bond is slightly stronger than the $\ce{C-H}$ bond. This has been interpreted as the weak opposite charges adding some extra attractive force between the atoms, but the real answer is more complicated.
 
 (subsec-maw-bonds-dipoles)=
-### Dipoles and Hydrogen Bonds
+## Dipoles and Hydrogen Bonds
 
 :::{figure} images/AJ-waterHbonds.png
 :label: fig-03-hydrogenbondswater
@@ -100,7 +102,7 @@ The slight difference in charge means that the bond generates a weak electric fi
 **Hydrogen bonding in water**. Each molecule has two lone pairs that can accept H-bonds and two $\ce{O-H}$ bonds that can donate H-bonds. An extensive network of H-bonds defines the physical properties of water. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
-Polar bonds between hydrogen and oxygen or nitrogen can align dipoles to orient the weakly electropositive hydrogen toward the weakly electronegative heteroatom. This dipole-dipole interaction is weakly stabilizing. But these groups can have a further, stronger association—the {sc}`hydrogen bond`. A hydrogen bond results when the electron-dense oxygen or nitrogen of one group donates a small amount of electron density to the electron-poor hydrogen atom on the adjacent group. This relaxes the uneven electron density and results in lower energy because electrons hate each other. The energy required to separate the hydrogen bond is highly dependant on the situation, but can be ball-parked at about 20 kJ mol⁻¹.
+Polar bonds between hydrogen and oxygen or nitrogen can align dipoles to orient the weakly electropositive hydrogen toward the weakly electronegative heteroatom. This dipole-dipole interaction is weakly stabilizing. But these groups can have a further, stronger association—the hydrogen bond. A hydrogen bond results when the electron-dense oxygen or nitrogen of one group donates a small amount of electron density to the electron-poor hydrogen atom on the adjacent group. This relaxes the uneven electron density and results in lower energy because electrons hate each other. The energy required to separate the hydrogen bond is highly dependant on the situation, but can be ball-parked at about 20 kJ mol⁻¹.
 
 :::{admonition} {sc}`So many bad analogies`
 Stating that electrons hate each other was another bad analogy. Electrons are lower in energy if they can find a way to be farther apart. Spreading out along a hydrogen bond is one way to do this. Electrons do not feel love or hate. They are the uncaring automatons that power our AI overlords.
@@ -111,7 +113,7 @@ There are five other bad analogies in this chapter. Can you find them all?
 In water, we will see that ionic bonds have almost no importance. Ask the rock salt what happened to it in water. Hydrogen bonds, although weak, have an important role in enabling and organizing the associations of molecules in water. We will return to this subject in the [](#ch-water) chapter.
 
 (subsec-maw-bonds-activity)=
-### Activity: Making Molecules
+## Activity: Making Molecules
 
 This activity will review the rules of valence bond theory, Lewis structure diagrams, polar bonds and molecular dipole moments. The short discussion above cannot truly review this subject; I wrote it to remind you that you have seen it all of this before. By practicing, you will quickly remind yourself of this very important topic. In biochemistry, molecules are constantly changing in chemical reactions that manipulate the building blocks of life. To understand these reactions, you must first be able to interpret the structure of a molecule; especially where the electrons are.
 

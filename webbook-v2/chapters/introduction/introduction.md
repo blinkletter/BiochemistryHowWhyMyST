@@ -4,6 +4,7 @@ label: ch-introduction
 numbering:
   title:
     offset: 0
+  heading_3: false
   figure:
     start: 1
     enumerator: "2.%s"
@@ -29,12 +30,12 @@ I enjoy telling stories. This book will feature many digressions into stories of
 
 
 (sec-intro-story)=
-## A Story About the Power of Biochemistry
+# A Story About the Power of Biochemistry
 
-All living things rely on a surrounding environment that is far from equilibrium. I cannot extract energy from a still pond, but I can power a civilization with a waterfall. In the early moments of life on Earth, many chemical situations could be exploited for energy as they moved toward equilibrium. One such example is electron transfer between elements expelled from volcanic vents in the ocean depths. Living chemistry likely began in these conditions. If life is found elsewhere in our solar system, it will likely be similar to this primitive life on Earth.
+All living things rely on a surrounding environment that is far from equilibrium. I cannot extract energy from a still pond, but I can power a civilization with a waterfall. In the early moments of life on Earth, many chemical situations could be exploited for energy as they moved toward equilibrium. One such example is electron transfer between elements expelled from volcanic vents in the ocean depths. Living chemistry likely began in these conditions. If life is found elsewhere in our solar system, it might be similar to this primitive life on Earth.
 
 (subsec-intro-story-catastrophe)=
-### The Oxygen Catastrophe
+## The Oxygen Catastrophe
 
 What enabled the chemistry of life on Earth to progress past the single-cell stage and fundamentally altered the planet’s geology was the arrival of oxygenic photosynthesis. Three billion years ago, the ability to harness sunlight’s energy to rip electrons from water appeared. This process produced both the energy and the reducing power required to fix atmospheric carbon dioxide and nitrogen gas into the molecules and materials of life. The waste product is oxygen gas {cite:p}`West2022`.
 
@@ -44,7 +45,7 @@ What enabled the chemistry of life on Earth to progress past the single-cell sta
 :width: 50%
 :align: center
 
-**Prochlorococcus marinus**: No living thing has influenced the Earth’s geological history more than cyanobacteria. This image is a micrograph of *prochlorococcus* ([source](#sec-images-powerofbiochem-prochlorococcus)), perhaps the most significant contributor to oxygen production in the present day. It’s so small that it was not discovered until 1980 {cite:p}`Partensky1999`.
+***Prochlorococcus marinus***: No living thing has influenced the Earth’s geological history more than cyanobacteria. This image is a micrograph of *prochlorococcus* ([source](#sec-images-powerofbiochem-prochlorococcus)), perhaps the most significant contributor to oxygen production in the present day. It’s so small that it was not discovered until 1980 {cite:p}`Partensky1999`.
 :::
 
 It took more than two billion years for the waste oxygen to rust the iron out of the oceans and oxidize everything else on the surface of the Earth, such as the oxidation of hydrogen sulphide to make sulphates. Along the way, the environment was greatly altered, and the older forms of living chemistry had to adapt or die out. This change is often called the “Great Oxygen Catastrophe.” The old world was destroyed by toxic oxygen and remade. Simultaneously, atmospheric greenhouse gases were converted to biomass, which was deposited on the ocean floor. The Earth cooled and entered a period of global ice ages that lasted a hundred million years. Living chemistry froze the whole planet solid (perhaps more than once) {cite:p}`Fischer2016`.
@@ -52,7 +53,7 @@ It took more than two billion years for the waste oxygen to rust the iron out of
 Early archaic life could only exist in places where the Earth served up chemical energy. Later, photosynthetic organisms, which could live anywhere the sun shines, spread across the surface of all the oceans and the world was covered in biological waste, including an oxygen atmosphere. The whole world wanted to burn, and aerobic life forms evolved to help make that happen. The power of oxidative metabolism produced enormous amounts of biological energy, enabling cells to combine into multicellular, mobile organisms. Life exploded and imploded several times along the way.
 
 (subsec-intro-story-planet)=
-### The Planet Played a Part
+## The Planet Played a Part
 
 Oxygen should never have built up to the extent we see today. In photosynthesis, water is converted to oxygen and carbon dioxide is fixed to make biomolecules; aerobic organisms should quickly use that oxygen to consume the biomass and generate energy, returning the $\ce{CO2}$. We should see a closed loop where oxygen is produced and consumed at equal rates. Here we see the consequence of geology upon biochemistry. The biomass sank to the bottom of the oceans, where there was very little oxygen available. There it was eventually buried under continents as continental drift remade the surface of the Earth several times over between the start of photosynthesis and now. The carbon was permanently separated from the oxygen waste product of photosynthesis, and oxygen built up in the atmosphere.
 
@@ -74,7 +75,7 @@ In turn, we see the effect of life on the geology of our planet. Oxygen chemical
 The carbon that was buried beneath the Earth’s crust has returned to the surface from time to time during epochs of volcanism and may have been responsible for many of the great extinction events. Life itself may have “gone too far” occasionally, and altered the world in ways that also produced mass extinctions (are we doing this now?). Sometimes, it was no one’s fault—asteroids happen.
 
 (subsec-intro-story-visualize)=
-### Visualizing the Story
+## Visualizing the Story
 
 Consider the information presented in [](#fig-00-introearthrocks). I combined a presentation of the changing composition of the Earth’s crust over the eons with a graph of the fraction of the atmosphere composed of oxygen. We see that the rise in oxygen levels coincides with the acceleration of chemical changes in the crust. Did life change the surface and kick-start erosion? Did plate tectonics accelerate and increase carbon sequestration and allow oxygen to build up? I believe both occurred simultaneously and fed into each other. Add in three “snowball Earth” global ice ages as life changed the level of greenhouse gases, and you may start to see the power of living chemistry to change the world.
 
@@ -94,10 +95,10 @@ the surface of the Earth was profoundly altered by living chemistry. Life can ch
 
 
 (sec-introduction-res)=
-## Resources
+# Resources
 
 (subsec-introduction-ques)=
-### Questions and Activities
+## Questions and Activities
 
 Every chapter will end with a set of problems and activities. Comments, hints and the occasional answer are provided in the accompanying student guide. Here are some questions to help you think about the tragic destruction of the biosphere two billion years ago. 
 
@@ -111,7 +112,7 @@ Every chapter will end with a set of problems and activities. Comments, hints an
 
 
 (subsec-introduction-res-bib)=
-### Bibliography
+## Bibliography
 
 % The annotated reading list, grouped by topic (the `keywords` field in
 % bibliography/frontmatter.bib). Write each annotation here, after the citation.

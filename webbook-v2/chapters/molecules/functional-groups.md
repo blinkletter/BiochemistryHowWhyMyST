@@ -4,6 +4,8 @@ label: sec-molecules-fungroups
 numbering:
   title:
     offset: 1
+  heading_3: false
+  heading_4: false
   figure:
     enumerator: "4.%s"
   table:
@@ -37,7 +39,7 @@ Simple alkenes are normally not reactants in biochemistry. When we see alkenes a
 :::
 
 
-The {sc}`alcohol group` is a carbon atom connected to a hydroxide group by a $\sigma$ bond. Both the carbon atom and the oxygen atom are tetrahedral (four sets of electrons around each) and therefore $sp^3$ hybridized. The oxygen atom has two pairs of electrons that we can represent as being in $sp^3$ AOs. We often call these {sc}`lone pairs` of electrons. The bonding $\sigma$ MOs are low in energy and the corresponding anti-bonding MOs are high. But, the lone pairs were never combined with orbitals of another atom and so remain in the middle. These lone pairs are the highest energy electrons in the molecule, and are available for reactions. We will see the lone pairs of oxygens atoms are able to push into other atoms to make bonds. We often say that alcohol groups are {sc}`nucleophilic`.
+The alcohol group is a carbon atom connected to a hydroxide group by a $\sigma$ bond. Both the carbon atom and the oxygen atom are tetrahedral (four sets of electrons around each) and therefore $sp^3$ hybridized. The bonding $\sigma$ MOs are low in energy and the corresponding anti-bonding MOs are high. The oxygen atom has two lone pairs of electrons that we can represent as being in $sp^3$ AOs. We often consider these lone pairs of electrons to be in non-bonding orbitals.  These were never combined with orbitals of another atom and so remain in the middle. These non-bonding orbitals contain the highest-energy electrons in the molecule, and are available for reactions. We will see the lone pairs of oxygens atoms are able to push into other atoms to make bonds. We can thus say that alcohol groups are nucleophilic.
 
 :::{figure} images/CF-FunctionalGroups_alcoholMOs.png
 :label: fig-03-alcohol
@@ -55,7 +57,7 @@ An introduction to the structure, naming and chemistry of alcohol groups is pres
 (subsec-maw-fungroups-carbonyl)=
 ### Carbonyl Group
 
-{sc}`Carbonyl groups` are oxygen atoms connected to triangular carbon atoms. The carbon atoms is $sp^2$ hybridized and the oxygen atom must be $sp^2$ hybridized as well. It is a high-energy situation to have a lone $p$-orbital that cannot participate in a bond. One of the $p$-orbitals of the oxygen will overlap with the spare $p$-orbital of the carbon to make that $\pi$ bond. This means that there are only three AOs left to participate in bonding and that means we will have $sp^2$ hybridization. The two lone pairs of the oxygen are in the same plane as the $\sigma$-bonds of the carbon. The energy split when the $p$-orbital on carbon and the $p$-orbital on oxygen combine is not as large as in the case of the alkene. The energies of the AOs of oxygen are lower than on carbon and the energy difference reduces the magnitude of the combination. The result is that the empty anti-bonding $\pi^*$ MO is low enough to be attacked by a nucleophilic lone pair of electrons, like those on an alcohol group.
+Carbonyl groups are oxygen atoms connected to triangular carbon atoms. The carbon atoms is $sp^2$ hybridized and the oxygen atom must be $sp^2$ hybridized as well. It is a high-energy situation to have a lone $p$-orbital that cannot participate in a bond. One of the $p$-orbitals of the oxygen will overlap with the spare $p$-orbital of the carbon to make that $\pi$ bond. This means that there are only three AOs left to participate in bonding and that means we will have $sp^2$ hybridization. The two lone pairs of the oxygen are in the same plane as the $\sigma$-bonds of the carbon. The energy split when the $p$-orbital on carbon and the $p$-orbital on oxygen combine is not as large as in the case of the alkene. The energies of the AOs of oxygen are lower than on carbon and the energy difference reduces the magnitude of the combination. The result is that the empty anti-bonding $\pi^*$ MO is low enough to be attacked by a nucleophilic lone pair of electrons, like those on an alcohol group.
 
 :::{figure} images/CG-FunctionalGroups_carbonylMOs.png
 :label: fig-03-carbonyl
@@ -78,7 +80,7 @@ A [list of functional groups](https://openstax.org/books/organic-chemistry/pages
 (subsec-maw-fungroups-reactalcoholtocarbonyladdition)=
 ## Our First Reaction: Nucleophilic Addition to a Carbonyl Group
 
-An alcohol group can push a lone pair of electrons into the empty $\pi^*$ orbital of a carbonyl group. This is an example of a {sc}`nucleophilic addition` reaction. We added the oxygen of the alcohol to the carbon of the carbonyl and made a new bond. Functional groups are where the action is in biochemistry and the reactions that you learned in organic chemistry are all going to come back and show how they matter in the real world of living chemistry. Who cares about synthesizing medicines or making plastics? We’re talking about real life here! That is why biochemistry is the most important course that you will ever take.
+An alcohol group can push a lone pair of electrons into the empty $\pi^*$ orbital of a carbonyl group. This is an example of a nucleophilic addition reaction. We added the oxygen of the alcohol to the carbon of the carbonyl and made a new bond. Functional groups are where the action is in biochemistry and the reactions that you learned in organic chemistry are all going to come back and show how they matter in the real world of living chemistry. Who cares about synthesizing medicines or making plastics? We’re talking about real life here! That is why biochemistry is the most important course that you will ever take.
 
 Neutral alcohol groups are poor nucleophiles, but carbonyl groups are generally good electrophiles. The addition reaction is slow unless the carbonyl group is activated by protonation. Acid helps these addition reactions and we will revisit the idea of acid (and base) catalysis many times in this course. For now, I will present the acid-catalyzed addition reaction. First, a proton is transferred from an acid, perhaps hydronium ion, to the oxygen of the carbonyl group. It is one of the lone pairs that accepts the proton, not the $\pi$-bond. The lone pairs are the highest occupied molecular orbitals and the most likely source of electrons to make a bond. This means that the proton approaches along the axis of the non-bonding MO in the plane of the carbonyl group. Simple Lewis structure predicts the reactivity but not the directionality.
 
@@ -108,7 +110,7 @@ The angle of approach to a carbonyl carbon was an active area of investigation f
 An acidic group could also be present in this enzyme pocket and aligned with the carbonyl group’s lone pair. In addition to all of that, a group that can accept an acidic proton (a base) could be positioned so that it can accept the proton from the alcohol group. These positions matter because of the molecular orbital arrangements of the reactants. We will see later that the real thing that we need to think about is the nature of the transition state for the reaction, but using FMOT and considering only the starting materials is a fine way to appreciate how an enzyme can use precise positioning of reactants and other functional groups to catalyze the reactions of living chemistry.
 
 (subsec-maw-fungroups-reactmech)=
-### Our First Mechanism
+## Our First Mechanism
 
 The reaction of an alcohol group pushing electrons into a $\pi$ bond of a carbonyl group to give the addition product proceeds by a path that provides the lowest energy barrier to the change. This path is called the reaction mechanism. A mechanism describes the steps and the electron movement as bonds change in a reaction.
 

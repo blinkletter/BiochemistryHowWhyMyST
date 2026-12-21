@@ -21,6 +21,9 @@ import psi4
 import py3Dmol
 import IPython.display
 
+# rotate_only lives in py3dmol_helpers.py (no Psi4 needed); ph.rotate_only(view) still works
+from py3dmol_helpers import rotate_only, _lock_script
+
 BOHR2ANG = psi4.constants.bohr2angstroms
 
 # Colours and covalent radii (Å) used for static ball-and-stick pictures
@@ -152,7 +155,7 @@ def show_molecule(mol, interactive=True, ax=None, numbers=False, **view):
     """
     symbols, xyz = _molecule_atoms(mol)
     if interactive:
-        v = py3Dmol.view(width=400, height=300)
+        v = py3Dmol.view(width=600, height=300)
         v.addModel(mol.save_string_xyz_file(), "xyz")
         v.setStyle({"stick": {"radius": 0.05}, "sphere": {"scale": 0.15}})     # thinner bonds (default is 0.25)
 #        v.setStyle({"stick": {}, "sphere": {"scale": 0.25}}) # traditional settings
@@ -243,7 +246,7 @@ def show_density(cube_path, isoval=0.001, esp_cube_path=None, esp_range=0.05,
     esp_max = esp_range if esp_max is None else esp_max
     if interactive:
         dens = Path(cube_path).read_text()
-        v = py3Dmol.view(width=400, height=350)
+        v = py3Dmol.view(width=600, height=350)
         v.addModel(mol.save_string_xyz_file() if mol is not None else dens,
                    "xyz" if mol is not None else "cube")
         v.setStyle({"stick": {"radius": 0.05}, "sphere": {"scale": 0.15}})     # thinner bonds (default is 0.25)
@@ -278,10 +281,14 @@ def show_density(cube_path, isoval=0.001, esp_cube_path=None, esp_range=0.05,
         plt.show()
 
 
-def show_frames(xyz_text, interactive=True, nshow=5, interval=500, loop="forward", **view):
-    """A multi-frame XYZ string: py3Dmol animation, or a static strip of nshow frames."""
+def show_frames(xyz_text, interactive=True, nshow=5, interval=500, loop="forward",
+                rotate_only=False, **view):
+    """A multi-frame XYZ string: py3Dmol animation, or a static strip of nshow frames.
+
+    rotate_only=True: readers can rotate the molecule but not zoom or pan (see py3dmol_helpers).
+    """
     if interactive:
-        v = py3Dmol.view(width=400, height=300)
+        v = py3Dmol.view(width=600, height=300)
         v.addModelsAsFrames(xyz_text, "xyz")
         v.setStyle({"stick": {"radius": 0.05}, "sphere": {"scale": 0.15}})     # thinner bonds (default is 0.25)
 #        v.setStyle({"stick": {}, "sphere": {"scale": 0.25}})
@@ -290,6 +297,8 @@ def show_frames(xyz_text, interactive=True, nshow=5, interval=500, loop="forward
         v.zoomTo()
         v.animate({"loop": loop, "interval": interval})
         v.show()
+        if rotate_only:                   # block zoom and pan on this viewer
+            IPython.display.display(IPython.display.HTML(_lock_script(v.uniqueid)))
         return
     frames = _xyz_frames(xyz_text)
     picks = np.unique(np.linspace(0, len(frames) - 1, min(nshow, len(frames))).round().astype(int))
@@ -340,14 +349,22 @@ def scan_to_xyz(structures, labels=None, align=None):
 
 
 def show_scan(xyz_text, labels=None, interactive=True, interval=300, start=0,
-              width=400, height=300, nshow=5, **view):
+              width=600, height=300, nshow=5, rotate_only=False, zoom=1.0, turn=None,
+              **view):
     """A multi-frame XYZ string as a py3Dmol viewer with a scrubber bar and a play button.
 
     labels:   text shown beside the slider for each frame (defaults to the XYZ comment lines).
     interval: milliseconds per frame when playing.
     start:    the frame shown first (counting from 0).
+    rotate_only: True lets readers rotate the molecule but not zoom or pan; the slider and
+              Play button still work (see py3dmol_helpers).
+    zoom:     starting zoom; 1 fits the molecule in the viewer, 2 is twice as close, 0.8 farther away.
+    turn:     starting viewing angle, as (degrees, axis) or a list of them applied in order.
+              Axes: "x" across the screen, "y" up the screen, "z" out of the screen.
+              Example: turn=[(20, "x"), (-30, "y")] tips the top towards you, then turns 30°.
     The controls are plain JavaScript, so they also work in the static web book and on Colab.
-    interactive=False draws a static strip of nshow frames instead (see show_frames).
+    interactive=False draws a static strip of nshow frames instead (see show_frames);
+    zoom and turn apply only to the interactive viewer.
     """
     if not interactive:
         show_frames(xyz_text, interactive=False, nshow=nshow, **view)
@@ -361,6 +378,13 @@ def show_scan(xyz_text, labels=None, interactive=True, interval=300, start=0,
     v.setStyle({"stick": {"radius": 0.05}, "sphere": {"scale": 0.15}})     # thinner bonds (default is 0.25)
     v.setBackgroundColor("#ffffff")
     v.zoomTo()
+    if turn is not None:                  # starting viewing angle
+        if isinstance(turn[0], (int, float)):
+            turn = [turn]                 # a single (degrees, axis) pair
+        for degrees, axis in turn:
+            v.rotate(degrees, axis)
+    if zoom != 1.0:                       # starting zoom
+        v.zoom(zoom)
     v.setFrame(start)
     viewer_html = v.write_html()          # HTML fragment; this also sets v.uniqueid
     uid = v.uniqueid
@@ -415,6 +439,8 @@ def show_scan(xyz_text, labels=None, interactive=True, interval=300, start=0,
 </script>
 """
     html = viewer_html + controls
+    if rotate_only:
+        html += _lock_script(uid)         # block zoom and pan on this viewer
     # Same output types py3Dmol uses, so it renders in Jupyter, JupyterLab, Colab and MyST
     IPython.display.publish_display_data({"application/3dmoljs_load.v0": html, "text/html": html},
                                          metadata={})

@@ -6,14 +6,12 @@ label: ch-molecules
 numbering:
   title:
     offset: 0
+  heading_3: false
   figure:
-    start: 1
     enumerator: "4.%s"
   table:
-    start: 1
     enumerator: "4.%s"
   equation:
-    start: 1
     enumerator: "4.%s"
 ---
 
@@ -46,18 +44,18 @@ This chapter is divided into the following sections:
 
 (subsec-molecules-allreview)=
 ### It's All Review
-You will find that the topics presented in the pages of this chapter are mostly a review of organic chemistry. As you proceed, I will be presenting notes that guide you to the corresponding topics listed in the [free textbooks for organic chemistry](#funfact-foundations-ochem-books) described in the [](#ch-foundations) chapter.
+You will find that the topics presented in the pages of this chapter are mostly a review of organic chemistry. As you proceed, I will be presenting notes that guide you to the corresponding topics listed in the [free textbooks for organic chemistry](#funfact-foundations-ochem-books) that are described in the [](#ch-foundations) chapter.
 
 (sec-molecules-plan)=
 ## Lesson Plan
 
-Atoms can be combined into molecules and these stable arrangements of nuclei and electrons can change. The energies of each arrangement and the path for changes define how chemistry works. In many ways, biochemistry is a simpler subset of the general and organic chemistry that you have already mastered. Almost everything in this course is from the top two rows of the periodic table and all the reactions must happen in water. We will begin with atoms and end with the simplest biomolecule, water.
+Atoms can be combined into molecules and these stable arrangements of nuclei and electrons can change. The energies of each arrangement and the path for changes define how chemistry works. In many ways, biochemistry is a simpler subset of the general and organic chemistry that you have already mastered. Almost everything in this course is from the top two rows of the periodic table and all the reactions must happen in water.
 
 :::{figure} images/AA-visualization-of-water.png
 :label: fig-03-water
 :alt: Water in water
 :width: 200px
-**A visualization of water as a liquid**. Water is the defining biomolecule of life on Earth. It is the solvent for all biochemical reactions, and a participant in many. &#x2E3A; {span .bhw-small}`Image produced using *UCSF ChimeraX*.`
+**A visualization of water as a liquid**. Water is the defining biomolecule of life on Earth. It is the solvent for all biochemical reactions, and a participant in many. {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 :::
 
 
@@ -73,7 +71,7 @@ The structure and chemistry of a short list of important functional groups will 
 
 (subsec-molecules-plan-reacts)=
 ### Reactions & Mechanisms
-Bonding in molecules can be changed in a chemical reaction and we will explore the idea of moving electrons around to change bonds ([](#sec-molecules-react)). The new arrangement will have a different energy and so we will discuss thermodynamics and equilibrium ([](#sec-molecules-equil)). The kinetics of these reactions and the pathways by which they occur are discussed with the first hints of how we can use that knowledge to understand the function of enzymes ([](#sec-molecules-mech)).
+Bonding in molecules can be changed in a chemical reaction and we will explore the idea of moving electrons around to change bonds ([](#sec-molecules-react)). The new arrangement will have a different energy and so we must discuss thermodynamics and equilibrium ([](#sec-molecules-equil)). The kinetics of these reactions and the pathways by which they occur provide the first hints of how we can use that knowledge to understand the function of enzymes ([](#sec-molecules-mech)).
 
 You will have seen all of these topics in greater detail in your previous general chemistry and organic chemistry courses, so I will try to be a brief as possible. Please review these topics on your own as necessary.
 

@@ -4,6 +4,8 @@ label: sec-molecules-res
 numbering:
   title:
     offset: 1
+  heading_3: false
+  heading_4: false
   figure:
     enumerator: "4.%s"
   table:
@@ -22,7 +24,7 @@ This chapter was a review of a few selected topics from your previous chemistry 
 Recalling your training in organic chemistry will allow you to interpret the structure and the reactivity of the molecules of biochemistry. Next, we will explore another subject that you already know; the chemistry of water. Water is the most important biomolecule and biochemistry is the most important subject that you will encounter in university. So try to contain your enthusiasm and consider the resources and notes below before you jump ahead into the water.
 
 (subsec-maw-res-bib)=
-### Bibliography
+## Bibliography
 
 In the bibliography for each chapter, I will repeat any literature references that were used. This will help to quickly find any reading resources you have been inspired to investigate further. I will also present suggested readings for exploring the ideas that were presented in this chapter. I will organize this section by topic.
 

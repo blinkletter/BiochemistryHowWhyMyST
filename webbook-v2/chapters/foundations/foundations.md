@@ -4,6 +4,8 @@ label: ch-foundations
 numbering:
   title:
     offset: 0
+  heading_3: false
+  heading_4: false
   figure:
     start: 1
     enumerator: "3.%s"
@@ -34,15 +36,14 @@ This course is not your first rodeo. You actually already have all the tools nee
 :alt: AtlasDrawing
 :align: center
 :width: 200px
-**Atlas never shrugged.** With a proper foundation, you can accomplish mighty things. The titan Atlas bears the celestial sphere on his shoulders ([source](#sec-images-foundations-atlas)). Atlas stood at the western edge of the World (the straights of Gibraltar) and held up the sky to keep it from crashing down onto the Earth. He eventually became the Atlas Mountains of Morocco. The Atlantic Ocean is named after him. Don’t read too much Greek mythology, though. It is totally nsfw. 
+**Atlas never shrugged.** With a proper foundation, you can accomplish mighty things. In this drawing by Baldassarre Tommaso Peruzzi (1481-1536), the titan Atlas bears the celestial sphere on his shoulders ([source](#sec-images-foundations-atlas)). Atlas stood at the western edge of the World (the Strait of Gibraltar) and held up the sky. He eventually became the Atlas Mountains of Morocco. The Atlantic Ocean is named after him. Don’t read too much Greek mythology, though. It is totally nsfw. 
 :::
 
+This course presumes that students have completed a typical set of first-year university-level chemistry, biology, and math courses. In addition, students are expected to have completed an organic chemistry course. In this chapter, I will present a hasty, incomplete list of essential prerequisite topics for biochemistry. You already have this knowledge; you just need to convince yourself of that.
 
-This course presumes that students have completed a typical set of first-year university-level chemistry, biology, and math courses. In addition, students are expected to have completed an organic chemistry course. In this chapter, I will attempt a hasty, very incomplete review of essential prerequisite topics in biochemistry. You already have this knowledge; you just need to convince yourself of that.
+In the following sections, I will list the topics that you need to review and show you free resources that you can use. I cannot review your previous knowledge for you, but I won’t leave you hanging. When topics from previous courses are needed, I will point them out so you can review as you move through this course.
 
-In the following sections, I will list the topics that you need to review and show you free resources that you can use. I cannot review your previous knowledge for you, but I won’t leave you hanging. When topics from previous courses are needed, I will point them out so you can review them as you move through this course.
-
-Biochemistry unites the fields of biology, chemistry, mathematics and physics to provide a platform for understanding how the living world is constructed and why it works the way it does. Everything that you have learned so far has been leading to this course; the most important course that you will ever take. Your previous learning and experience will be needed. You have already been there and you will remember your skills as we apply them in this course. When review is needed, the following sections provide some guidance.
+Biochemistry unites the fields of biology, chemistry, mathematics and physics to provide a platform for understanding how the living world is constructed and why it works the way it does. Everything that you have learned so far has been leading up to this course; the most important course that you will ever take. Your previous learning and experience will be needed. You have already been there and you will remember your skills as we apply them in this course. When review is needed, the following sections provide some guidance.
 
 
 (sec-foundation-math)=

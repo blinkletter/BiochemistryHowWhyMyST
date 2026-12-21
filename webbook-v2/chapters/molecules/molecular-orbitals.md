@@ -4,6 +4,8 @@ label: sec-molecules-mo
 numbering:
   title:
     offset: 1
+  heading_3: false
+  heading_4: false
   figure:
     enumerator: "4.%s"
   table:
@@ -20,7 +22,7 @@ numbering:
 % are its \subsections. Figure/table/equation numbers continue from the
 % previous page; only the chapter landing page sets `start: 1`.
 
-> You likely have fond memories of VSEPR theory from your previous chemistry courses. VSEPR theory is very important because it explains the shapes of molecules (most of the time). There is one more layer of sophistication—molecular orbital theory. I’m sure you loved it last time around; again, in this course, you will see how it provides real answers.
+> You likely have fond memories of VSEPR theory from your previous chemistry courses. VSEPR theory is very important because it explains the shapes of molecules (most of the time). There is one more layer of sophistication—molecular orbital theory. I’m sure you loved it last time around; in this course, you will see how it provides real answers.
 
 For most cases, simple Lewis structures and arrow pushing to show electron movement in changing bonds [is all we will ever need](#sec-molecules-skiptoend) in this course. But, an understanding of molecular orbital theory will explain some important and consequential observations. The idea of conjugation, resonance structures and aromatic rings are best expressed using MO theory. That is why you learned it in preparation for biochemistry. You did not study organic chemistry for its own sake; you studied it for biochemistry. This is the [only subject that matters](#sec-molecules-allthatmatters).
 
@@ -33,13 +35,13 @@ Is biochemistry the sole reason for coming to university? I like to think so. It
 ::::{admonition} {sc}`Skip to the end?`
 :class: bhw-aside dropdown
 :label: sec-molecules-skiptoend
-I wrote sections [](#sec-maw-mo-math) and [](#sec-molecules-hao) to express my belief that MO theory needs to be appreciated to better use the shortcuts of Lewis structures and arrow pushing. You could skip to [](#subsec-maw-mo-tldr) and just read the conclusion, but I hope that you are curious as to why I put some effort into these sections. You will be a better biochemist when you are curious about the chemistry as well as the biology. In the end, Lewis structures and arrow pushing are all we need for this course—except when we need more. The following two chapter sections are all about that “more.”
+I wrote sections [](#sec-maw-mo-math) and [](#sec-molecules-hao) to express my belief that MO theory needs to be appreciated to better utilize the shortcuts of Lewis structures and arrow pushing. You could skip to [](#subsec-maw-mo-tldr) and just read the conclusion, but I hope that you are curious as to why I put some effort into these sections. You will be a better biochemist when you are curious about the chemistry as well as the biology. In the end, Lewis structures and arrow pushing are all we need for this course—except when we need more. The following two chapter sections are all about that “more.”
 ::::
 
 (sec-maw-mo-math)=
 ## Molecular Orbital Mathematics
 
-Lewis structure is almost all we will need, but to understand the nuances of biochemistry we need an appreciation of {sc}`molecular orbital theory`. Let us use a simple set of rules for combining $s$ and $p$-atomic orbitals into molecular orbitals. The rules are simple.
+Lewis structure is almost all we will need, but to understand the nuances of biochemistry we need an appreciation of molecular orbital theory. Let us use a simple set of rules for combining $s$ and $p$-atomic orbitals into molecular orbitals. The rules are simple.
 
 1. Two atomic orbitals (AOs) can combine to make two molecular orbitals (MOs).
 
@@ -50,7 +52,7 @@ Lewis structure is almost all we will need, but to understand the nuances of bio
    - Matching symmetry—the two AOs must align along the same kind of axis of symmetry
    - Matching size—the interaction is more significant when there is a close match in size
    - Matching energy—the interaction is better when the energy levels are similar
-   - more of the lower energy AO will contribute to the lower energy MO and vice-versa. MOs have more resemblance to the AO contributors that are closer in energy.
+   - More of the lower energy AO will contribute to the lower energy MO and vice-versa. MOs have more resemblance to the AO contributors that are closer in energy.
 
 3. Its rarely just a pair of orbitals. All atomic orbitals must be used to describe the molecular orbital system. Combining a number of AOs will give you the same number of MOs. The math gets complicated quickly. It is much better to always be combining pairs of atomic orbitals. That is why we will quickly be turning to hybrid atomic orbitals to keep the math easy.
 
@@ -63,9 +65,9 @@ Lewis structure is almost all we will need, but to understand the nuances of bio
 
 Let us consider the example of the hydrogen molecule, $\ce{H2}$, as presented in [](#fig-03-h2mo). If we take two hydrogen atoms and place them at a bond-distance from each other, the $s$-orbitals will overlap. In [](#fig-03-h2mo), the simple math of creating MOs is shown. We start with an $s$ AO on each of the two hydrogen atoms. The orbitals have the same symmetry along the bond axis: they are both circular along that axis. They are the same size and have the same energy. We expect a significant interaction energy.
 
-We will now combine the two AOs to make two new MOs. We just add the two shapes together or subtract the two shapes from each other. In the diagram, I showed a positive combination as two circle of the same colour being added together. We can express that as just drawing two overlapping circles or we can imagine that they add up to an oval shape. This is the {sc}`bonding orbital`. It is larger than the two circles combined and so the two electrons in the bond have slightly more room to avoid one another. As a result, positive combinations of atomic orbitals lower the energy of the resulting bonding molecular orbital.
+We will now combine the two AOs to make two new MOs. We just add the two shapes together or subtract the two shapes from each other. In the diagram, I showed a positive combination as two circle of the same colour being added together. We can express that as just drawing two overlapping circles or we can imagine that they add up to an oval shape. This is the bonding orbital. It is larger than the two circles combined and so the two electrons in the bond have slightly more room to avoid one another. As a result, positive combinations of atomic orbitals lower the energy of the resulting bonding molecular orbital.
 
-The negative combination is depicted as one circle having an opposite sign. Negative is the opposite of positive and you get to decide which colour is which. The two AOs will cancel out at the midpoint of the bond. This is the {sc}`anti-bonding orbital`. You can see that we have lost volume in the orbital and any electrons here would be forced to spend more time closer to each other. If this orbital were occupied, it would have a higher energy than the AOs that combined to form it.
+The negative combination is depicted as one circle having an opposite sign. Negative is the opposite of positive and you get to decide which colour is which. The two AOs will cancel out at the midpoint of the bond. This is the anti-bonding orbital. You can see that we have lost volume in the orbital and any electrons here would be forced to spend more time closer to each other. If this orbital were occupied, it would have a higher energy than the AOs that combined to form it.
 
 ::::{admonition} {sc}`Review of general chemistry`
 :class: bhw-deeper dropdown
@@ -78,7 +80,7 @@ Both MOs have circular symmetry along the bond axis. Designating them as $\sigma
 The two electrons that come with two hydrogen atoms will occupy the lowest energy MO. Overall, the energy of electrons in molecular $\ce{H2}$ is much lower than the energy of two separated hydrogen atoms. The bond-dissociation energy (BDE) for $\ce{H2}$ is 430 J mol⁻¹ K⁻¹. The lower energy of the bonding MO is the reason that covalent bonds exist.
 
 (subsec-maw-mo-methane1)=
-### Molecular Orbitals of Methane
+## Molecular Orbitals of Methane
 
 ::::{admonition} {sc}`Review of general chemistry`
 :class: bhw-deeper dropdown

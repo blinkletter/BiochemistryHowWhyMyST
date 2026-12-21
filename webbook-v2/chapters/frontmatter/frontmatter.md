@@ -4,7 +4,7 @@ label: ch-frontmatter
 numbering:
   title:
     offset: 0
-  heading_4: false
+  heading_3: false
   figure:
     start: 1
     enumerator: "1.%s"
@@ -24,16 +24,16 @@ numbering:
 > Welcome. This first chapter briefly describes the philosophy and organization of this textbook. I hope that you will agree that it is worth reading. 
 
 (sec-frontmatter-why)=
-## Why This Book?
+# Why This Book?
 
 I have not yet found an open-access textbook suitable for the Biochemistry course I teach at the University of Prince Edward Island. I won’t promise that this book will achieve any measure of quality, but it will be my point of view. I plan to use this in my course and make it available to others.
 
 (subsec-frontmatter-why-better)=
-### There Are Better Books Available
+## There Are Better Books Available
 
-This book will be given to students as a free and open educational resource. However, I must be humble and recognize that better textbooks are available. I will note two of the absolute classics below; there are many other offerings from commercial publishers. Note that these two books are never referred to by title; only by the author’s name. One says, “I read ‘Stryer’ and learned a lot about biochemistry.” That is just how famous they are.
+This book will be given to students as a free and open educational resource. However, I must be humble and recognize that better textbooks are available. I will note two of the absolute classics below; there are many other offerings from commercial publishers. These two books are never referred to by title; only by the author’s name. One says, “I read ‘Stryer’ and learned a lot about biochemistry.” That is just how famous they are.
 
-#### Lehninger
+### Lehninger
 ::::{div}
 :class: bhw-wrap
 :::{image} images/LehningerFirst.jpg
@@ -41,10 +41,10 @@ This book will be given to students as a free and open educational resource. How
 :width: 150px
 :alt: Cover of the first edition of Lehninger
 :::
-Albert Lehninger (1917-1986) was a giant in biochemistry {cite:p}`Lane1986`. He was a founding member of the Enzyme Commission that decided the names and classification of the enzymes in 1956. Fourteen years later, he published the first edition of what is perhaps the greatest biochemistry textbook ever written ([image source](#sec-images-frontmatter-books)). It is available today in the $\rm 8^{th}$ edition as “Biochemistry” by Nelson and Cox (I note they no longer credit Lehninger—did they write a whole new book? I don’t think so). It is readily available [from the publisher](https://store.macmillanlearning.com/ca/search?text=biochemistry) and on the used textbook market. Any version from the last ten years would be a good resource for this course. You can find the $\rm 7^{th}$ and the current $\rm 8^{th}$ on many used book platforms. I’m still looking for a mint condition first edition. 
+Albert Lehninger (1917-1986) was a giant in biochemistry {cite:p}`Lane1986`. He was a founding member of the Enzyme Commission that decided the names and classification of the enzymes in 1956. Fourteen years later, he published the first edition of what is perhaps the greatest biochemistry textbook ever written ([image source](#sec-images-frontmatter-books)). It is available today in the $\rm 8^{th}$ edition as “Biochemistry” by Nelson and Cox (I see that they no longer credit Lehninger—did they write a whole new book? I don’t think so). It is readily available [from the publisher](https://store.macmillanlearning.com/ca/search?text=biochemistry) and on the used textbook market. Any version from the last ten years would be a good resource for this course. You can find the $\rm 7^{th}$ and the current $\rm 8^{th}$ on many used book platforms. I’m still looking for a mint condition first edition. 
 ::::
 
-#### Stryer
+### Stryer
 ::::{div}
 :class: bhw-wrap
 :::{image} images/stryer1sted.jpeg
@@ -57,7 +57,7 @@ In 1975, Lubert Stryer {cite:p}`Berg2024` produced a game-changing textbook for 
 Someday, when I have time, I dream of reading the first edition of one of these and appreciating how far the field of biochemistry has come since the 1970s.
 
 (subsec-frontmatter-why-otherbooks)=
-### There are Other Free Books Available
+## There are Other Free Books Available
 
 The [LibreText project](https://commons.libretexts.org) has collected open educational resources from many contributors. In this collection, authors have used these resources and added their own to create biochemistry textbooks that reflect their perspectives. In the biochemistry section of the LibreTexts project, you can find many options.
 
@@ -66,7 +66,7 @@ One [collection of LibreText modules titled “Principles of Biochemistry”](ht
 There are many other biochemistry offerings in the LibreTexts project. Just navigate to the [LibreText website](https://commons.libretexts.org) and search for “biochemistry.”
 
 (subsec-frontmatter-why-really)=
-### So, Why this Book, Really?
+# So, Why this Book, Really?
 
 There are better, well established, peer reviewed and time-tested options available. Prices are quite reasonable on the used market. There are free options available via the LibreText project of varying scope and quality. So why am I writing my own offering in a crowded landscape?
 
@@ -75,11 +75,11 @@ The short, honest answer is vanity.
 Another reason for this book is that I have a point of view. I see biochemistry through the lens of bio-organic chemistry, a field that seeks to understand the processes of life using organic chemistry and to apply this knowledge to model, mimic, and manipulate the chemistry of living things. I also want to make available modern tools for data analysis and visualization so that enable students can participate with this book interactively. 
 
 (sec-frontmatter-approach)=
-## My Approach for Writing this Textbook
+# My Approach for Writing this Textbook
 
 I believe that I can offer a different book than the free offerings available at the moment. The LibreText resources are available, but they come only as a website and are often assembled from disparate modules that lack a unified approach. Commercial offerings are excellent and superior to anything that I might produce, but they aren't free 
 
-The Libretext option to export a textbook as a PDF produces a procedurally generated printout of the website resources. But it is not typeset; it has no style. Typography and graphical design are important in textbooks. If you peruse a copy of Lehninger or Stryer, you will see the effort put into presenting the information. I began writing this book in *LaTex*, a typesetting system, to achieve by own goals in design. I quickly realized that this did not provide one important advantage to a web-based textbook – interactivity. So I have chosen to produce this book using the *MyST* document engine. It can produce both the web site and a PDF version. The PDF version will suffer the same procedural style issues as the LibreText versions, but the web is the future; I must adapt.
+I began writing this book in *LaTeX*, a typesetting system, to achieve by own goals in design. I quickly realized that this did not provide one important advantage to a web-based textbook – interactivity. So I have chosen to produce this book using the *MyST* document engine. It can produce both the web site and a PDF version. 
 
 Information density is important to me. I prefer as much on a page as possible. I prefer to input and digest the information without having to flip back or ahead for supporting references or information. When I was starting in *LaTeX*, I used the “Tufte book” style class for this book. It provides for footnotes appearing in a generous side margin. The supporting information is right there where you need it, in context. You can follow a link to an external resource without having to find the reference at the end of the chapter. The style championed by Tufte and his disciples emphasizes clear, dense presentation of information. It is the complete antithesis of *PowerPoint*. 
 
@@ -93,7 +93,7 @@ The *MyST* system is heavily inspired by Tufte's approach and enables many of hi
 
 
 (subsec-frontmatter-approach-vis)=
-### Visualization
+## Visualization
 
 Math is abstract, and biology is more visual, and chemistry is somewhere in between. Biochemistry benefits from both an abstract and a visual approach. The complex structures of the molecular machinery of life, such as enzymes, give rise to their function. Visualization of these systems will help you better understand how structure informs function. The functional aspects of biochemistry can be measured, and this data can be interpreted using mathematical models, such as chemical kinetics, and visualized using plots and other statistical tools.
 
@@ -155,7 +155,7 @@ This web book will use mostly *py3Dmol* to present basic visualizations. When mo
 We can imbed all kinds of interactive tools into the pages of this web book. You will see many more examples and have the chance to use these tools within this web book to investigate biochemical concepts for yourself. Touch it, break it and have fun learning. 
 
 (subsec-frontmatter-approach-math)=
-### Math and Modelling
+## Math and Modelling
 
 Where concepts are more abstract, we will use math and data analysis. The driving forces of metabolic pathways can be expressed in terms of the laws of thermodynamics. The results of the calculations can often be visualized as plots and charts.
 
@@ -178,7 +178,7 @@ In [](#fig-frontmatter-plotly-example) shows an interactive plot demonstrating e
 
 
 (subsec-frontmatter-approach-data)=
-### Data and Data Analysis
+## Data and Data Analysis
 
 As described above, data analysis can help you to understand the nature of biochemical systems. Numbers and methods described in the primary literature will reveal how our knowledge of biochemistry was built. We often see a diagram or read a statement in a textbook, take it as fact and move on. Most university textbooks are heavily peer-reviewed (not this one, though—it might be garbage), and it is reasonable to give these works that level of trust. However, it is also instructive to examine the original experimental evidence and methods. We will learn more about experimental biochemistry that way and gain a healthy respect for the work done by researchers before the age of computers. We can then analyze the data using the power of modern computers and observe the results. Hopefully, we will always get the same answers. [](#fig-frontmatter-ramachandran) demonstrates one type of data analysis for protein structure, the Ramachandran plot. We will explore this idea later in this textbook.
 
@@ -199,36 +199,13 @@ As I write, this may turn out to be a case-based textbook. There isn’t the tim
 Visualization of the structure of biomolecules and biomaterials also requires data describing the positions of atoms in these molecules. To use the software that allows you to present the three-dimensional structure of a biomolecule in different graphical paradigms, we need to access these data sets. We will mostly use freely accessible databases provided by the Protein Data Bank. [](#fig-frontmatter-trypsin-example) presents a modern way to express the structure of a protein.
 
 (subsec-frontmatter-res-bioorganic)=
-### Bio-organic Chemistry
+## Bio-organic Chemistry
 
 Everything in biochemistry is actually merely organic chemistry in action. The field of bio-organic chemistry delves into the reaction of biochemistry and seeks to understand the underlying mechanisms and driving forces using simpler models. You will see tha language of organic chemistry being applied directly to living chemistry and will observe the consequences of chemical structure on the pathways available to living things for producing energy and making more molecules.  
 
 Despite my focus on organic chemistry, this is not a course in that subject. You already know organic chemistry and here we will use it to better understand the processes of life. Whenever you observe me dive deep into organic chemistry, I am just showing you the gears of a clock. You can appreciate the complex arrangement of gears as they are shown to you by a wise clockmaker, but you don’t have to memorize the exact mechanism. I will show you organic chemistry and we will use it as a language to explain the processes of biochemistry, but you don’t have to start memorizing it all now. You will review as we go along—and you will see that you know it already.
 
 I hope that by the end of this course you will have gained confidence in your knowledge of organic chemistry and how it applies to the world around you. Sometimes you have to apply knowledge to know its purpose. You will better appreciate you organic chemistry knowledge as you see it in every corner of biochemistry.
-
-(sec-frontmatter-howwhy)=
-## How and Why
-
-As we explore the chemistry of life, the focus will be on the big questions: how and why? The carbon where a sugar ring closes is the key site in sugar chemistry for connecting and breaking down polymers of these sugar units. We will see how the chemistry of the acetal group at this location provides an opportunity for ATP activation in the biosynthesis of sugar polymers, and also an Achilles’ heel that enables the polymers to be rapidly chopped up. the chemical structure of glucose informs its function in biochemistry. Using the language of organic chemistry, we will be better able to answer the question of how and why living chemistry has come to dominate the surface of the Earth. 
-
-The journey through the chemistry of life will find its truth in data analysis. As we explore examples like the one above, we can use data for free energy differences to better understand how living chemistry moves relentlessly toward order by exploiting the environment around itself. Consider the cell in [](#sec-frontmatter-fig-cell) as an example of exquisite organization, built by the chemistry of life.
-
-(subsec-frontmatter-cell)=
-### The Summary in a Cell
-
-In the [next chapter](#sec-intro-story), I will argue that the sphere of living chemistry covering the Earth has radically changed the geology and destiny of our planet. I will use [data sets](#subsec-intro-story-visualize) for atmospheric composition over time to make my case. Let us here consider another sphere, that of the smallest functioning cell known (so far), *Mycoplasma genitalium*. Using structural data sets and computational methods, researchers have built a detailed model of the cell and are working toward a complete simulation that can reproduce the cells life cycle and responses to changing conditions, all within a computer.
-
-Data will allow us to delve deeper into concepts of biochemistry. I hope that you will take advantage of the digressions into data that demonstrate the principles and power of biochemistry. For now, consider a recent report on these efforts {cite:p}`Maritan2022` that produced the most detailed 3-dimensional model of cellular structure that I have ever seen.
-
-:::{figure} images/model-of-a-mycoplasma-cell.png
-:width: 70%
-:label: sec-frontmatter-fig-cell
-:alt: Mycoplasma genitalium
-**A visualization of *Mycoplasma genitalium*** based on a database of structures and interactions of biomolecules ([source](#sec-images-frontmatter-cell)). DNA, RNA and ribosomes are shown in the top, cyctosolic proteins are added in the middle and the bottom shows the cell membrane and its associated molecules.
-
-Data, and its interpretation, can greatly enhance our intuitive understanding of biochemistry. More [images of this cell](https://ccsb.scripps.edu/gallery/mycoplasma_model/) are available at the Center for Computational Structural Biology. 
-:::
 
 
  
@@ -243,7 +220,7 @@ In writing this open-access textbook, I will use free and open resources as much
 In the main body of each chapter, I will try to cite only open-access resources and keep subscription access sources to a minimum. Open-access information will always be free, and your access will not change with library budget cycles. In the bibliography for each chapter, I may recommend resources that require a subscription. Usually, these will be available through your university library, but access may vary by location and over time. I will identify the access for each resource.
 
 (subsec-frontmatter-open-copyright)=
-### Copyleft and Copyright
+## Copyleft and Copyright
 
 Please do not pirate others’ work. No matter how we might feel about the fairness of the current scientific publishing system, it is what we have, and most of us benefit from it. If you do not have the license to access a resource through your library, use the inter-library loan service. It takes a few days, but it is an ethical way to access resources.
 
@@ -268,7 +245,7 @@ I am a professor at a university and I am paid to teach and expand knowledge in 
 :::
 
 (subsec-frontmatter-res-style)=
-### A Note on Style
+## A Note on Style
 
 Everyone’s brain works a different way and we all have different learning styles. I have a learning style that works best for me and this textbook is written using my mind and learning style. If there is a mismatch, please let me know and I will do my best to point you to other resources. But I can’t change; I’m too old.
 
@@ -278,7 +255,7 @@ I use the [Grammarly](https://grammarly.com) system to check grammar and organiz
 
 I like to make images and diagrams that have a crisp graphical appearance. I sometime add annotations in a font that resembles handwriting to give a feel of notes added by a person. I believe that this makes it clear what is part of the diagram and what is extra commentary.
 
-### A Note on the Use of LLM Systems
+## A Note on the Use of LLM Systems
 
 I mentioned above that I have used LLM systems in making this book. All of the text in this book is written by me, the author. Modern spell checking and grammar tools use LLMs so the text has been touched by an artificial mind in a small way. I have used LLMs to analyze my writing and suggest improvements. Sometimes I agree and made a change, other times I did not. For example, the LLM told me that "some students may not appreciate my 'attempts' at humour." I disagreed with that statement and ignored the sugegsted changes. This book contains only 'successes' in humour. 
 
@@ -291,17 +268,41 @@ I have used LLMs as tools to build with other tools that present this book, not 
 You could probably command an LLM to produce a book like my own (including appropriate interactive elements) and let it go until it declared itself finished. Copy the table of contents of any modern biochemistry textbook and use that as the guide. Give it a try. I bet you'll hate it. And it might wrong. Unlike code, statements of fact cannot be tested inside the machine.
 
 We should all be using LLMs where we find them useful. I have been able to write *Python* code in minutes that would previously have taken me all day searching the web for stuff to copy and paste. I have found LLMs to be useless in writing prose. I get statements and then must check them against facts, and that can take a lot of time. For myself, it is faster to start with the facts, write my own words and then have the LLM criticise my work. 
+
 (subsec-frontmatter-res-vis)=
-### Notes on the Use of Images
+## Notes on the Use of Images
 
 This textbook is meant to explore biochemistry through visualization and data analysis. Attribution for any images that are used without alteration is presented in the text of this book. For images that are of my own creation in whole or in part, the tools used for creating these images and detailed attributions for any components are available in the text. For plots and interactive elements made with *Python* tools, you can access the code directly by sending the page to Google Colab using the available link. Some tools are external and appear as windows in this book (and may not render in the PDF version). There will be a link in the text to the service that is serving up the interactive object.
 
 
 (subsec-frontmatter-res-link)=
-### Notes on Hyperlinks
+## Notes on Hyperlinks
 
 This is a connected document, like any website, and uses hyperlinks. The links appear in blue. For references, I will repeat each citation in the [bibliography section](#subsec-frontmatter-res-bib) of each chapter so that you can see my sources at a glance, obtain information on access restrictions, and decide where you want to read further.
 
+
+(sec-frontmatter-howwhy)=
+# How and Why
+
+As we explore the chemistry of life, the focus will be on the big questions: how and why? The carbon where a sugar ring closes is the key site in sugar chemistry for connecting and breaking down polymers of these sugar units. We will see how the chemistry of the acetal group at this location provides an opportunity for ATP activation in the biosynthesis of sugar polymers, and also an Achilles’ heel that enables the polymers to be rapidly chopped up. the chemical structure of glucose informs its function in biochemistry. Using the language of organic chemistry, we will be better able to answer the question of how and why living chemistry has come to dominate the surface of the Earth. 
+
+The journey through the chemistry of life will find its truth in data analysis. As we explore examples like the one above, we can use data for free energy differences to better understand how living chemistry moves relentlessly toward order by exploiting the environment around itself. Consider the cell in [](#sec-frontmatter-fig-cell) as an example of exquisite organization, built by the chemistry of life.
+
+(subsec-frontmatter-cell)=
+## The Summary in a Cell
+
+In the [next chapter](#sec-intro-story), I will argue that the sphere of living chemistry covering the Earth has radically changed the geology and destiny of our planet. I will use [data sets](#subsec-intro-story-visualize) for atmospheric composition over time to make my case. Let us here consider another sphere, that of the smallest functioning cell known (so far), *Mycoplasma genitalium*. Using structural data sets and computational methods, researchers have built a detailed model of the cell and are working toward a complete simulation that can reproduce the cells life cycle and responses to changing conditions, all within a computer.
+
+Data will allow us to delve deeper into concepts of biochemistry. I hope that you will take advantage of the digressions into data that demonstrate the principles and power of biochemistry. For now, consider a recent report on these efforts {cite:p}`Maritan2022` that produced the most detailed 3-dimensional model of cellular structure that I have ever seen.
+
+:::{figure} images/model-of-a-mycoplasma-cell.png
+:width: 70%
+:label: sec-frontmatter-fig-cell
+:alt: Mycoplasma genitalium
+**A visualization of *Mycoplasma genitalium*** based on a database of structures and interactions of biomolecules ([source](#sec-images-frontmatter-cell)). DNA, RNA and ribosomes are shown in the top, cyctosolic proteins are added in the middle and the bottom shows the cell membrane and its associated molecules.
+
+Data, and its interpretation, can greatly enhance our intuitive understanding of biochemistry. More [images of this cell](https://ccsb.scripps.edu/gallery/mycoplasma_model/) are available at the Center for Computational Structural Biology. 
+:::
 
 
 
@@ -317,7 +318,7 @@ Most chapters will end with a set of problems and activities. Comments, hints an
 
 
 1. **Monkey business**: Read about the monkey and that photo in [](#fig-frontmatter-open-monkey) and then participate in the following activity. 
-    - Discuss with your friends who owns the copyright of that photo. What are the implications for work that is generated by animals (i.e. elephants that paint) or LLM systems? Write a short report that summarizes where you agreed and disagreed.
+    - Discuss the aoutcome of the legal dispute who owns the copyright of that photo with your peers. What are the implications for work that is generated by animals (i.e. elephants that paint) or LLM systems? Write a short report that summarizes where you agreed and disagreed.
 
 1. **Resource Check**: In this book, I intend to use only resources for which we have legitimate access. I chose resources that are openly available or accessible to my students through the university library. Participate in the following activity and write a short report of your findings.
     - Attempt to access the literature references from the [bibliography](#subsec-frontmatter-res-bib) for this chapter. Determine which resources you can access at your university and write a brief report for your instructor that identifies your access to these resources. Access to resources can change at any moment, and this is always a useful exercise. Keep an eye on your resources and take action if things change in a way you find unsatisfactory.

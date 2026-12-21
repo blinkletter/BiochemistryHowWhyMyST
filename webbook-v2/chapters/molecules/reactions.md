@@ -4,6 +4,8 @@ label: sec-molecules-react
 numbering:
   title:
     offset: 1
+  heading_3: false
+  heading_4: false
   figure:
     enumerator: "4.%s"
   table:
@@ -39,7 +41,7 @@ We will examine the chemistry and driving forces of glycolysis later in this boo
 We will now embark on an incomplete survey of reactions that you have learned and that we will see again in this course.
 
 (subsec-maw-react-acidbase)=
-### Acids and Bases
+## Acids and Bases
 
 The following chapter on the chemistry of water explores the concept of acids and bases more deeply, but here we will present it as a simple reaction. A base is something with a pair of electrons that can be donated into something else. An acid is something that can accept that pair of electrons. In water, the proton is that something. The Brønsted-Lowry concept of acids and bases uses the proton as the thing transferred between acids and bases.
 
@@ -62,7 +64,7 @@ The proton moves and makes a bond with the lone pair from the base. It leaves be
 We will discuss many more acid-base reactions in the next chapter.
 
 (subsec-maw-react-substitution)=
-### Substitution Reactions
+## Substitution Reactions
 
 ::::{admonition} {sc}`Organic chemistry review`
 :class: bhw-deeper dropdown
@@ -98,7 +100,7 @@ In [](#fig-03-reactions-sn1), I present an example $\rm S_N1$ mechanism. The bro
 An example of an $\rm S_N2$ substitution reaction is presented in [](#fig-03-reactions-sn2). A strong nucleophile can push out a good leaving group. The primary alkyl bromide presented here cannot form a cationic intermediate because less substituted cationic carbon atoms are extremely high in energy. The $\rm S_N2$ mechanism is the only possible path for substitution in this case. Amines are stronger nucleophiles than alcohol groups and in this example we connect two molecules together and make a product that contains a secondary amine functional group.
 
 (subsec-maw-react-eliminations)=
-### Elimination Reactions
+## Elimination Reactions
 
 ::::{admonition} {sc}`Organic chemistry review`
 :class: bhw-deeper dropdown
@@ -132,12 +134,12 @@ If the reactant also contains a carbonyl group there is the possibility of an $\
 :::
 
 (subsec-maw-react-elimorsub)=
-### Substitution or Elimination
+## Substitution or Elimination
 
 You will recall spending some time in your organic chemistry course on cases where both substitution and elimination reactions are possible for a given reactant. It is conceivable to have cases where $\rm S_N1$, $\rm S_N2$, $\rm E1$, and $\rm E2$ mechanisms are all providing some portion of the observed substitution and elimination products. There are ways to control this, for example, if you wanted to favour elimination, you would use a base that cannot act as a nucleophile. In enzyme-catalyzed biochemical reactions, we don’t have to worry about these many options. The enzyme will catalyze a single route to the only product. Understanding these mechanisms will help you to interpret how enzyme catalysis can accelerate reactions like these. Organic chemistry is the foundation for understanding biochemistry.
 
 (subsec-maw-react-addtocarbonyl)=
-### Addition to Carbonyl Groups
+## Addition to Carbonyl Groups
 
 ::::{admonition} {sc}`Organic chemistry review`
 :class: bhw-deeper dropdown
@@ -155,7 +157,7 @@ Aldehydes and ketones can undergo addition reactions. We have already discussed 
 :::
 
 (subsec-maw-react-redox)=
-### Oxidation and Reduction
+## Oxidation and Reduction
 
 Most biological oxidation and reduction reactions in metabolism involve oxidizing alcohols to make aldehydes or ketones and reducing aldehydes or ketones to make alcohols.
 
@@ -193,7 +195,7 @@ You already know a lot of the basic of biochemistry. Introductory biology is ful
 Again, count electrons in the reactant and the product, and you will see that there are two additional electrons in glycerol compared to dihydroxyacetone (glycerone); a reduction.
 
 (subsec-maw-react-condense)=
-### Condensation Reactions and Hydrolysis Reactions
+## Condensation Reactions and Hydrolysis Reactions
 
 A condensation reaction is when two molecules combine to make a new bond and water is one of the products. We saw in [](#subsec-maw-react-substitution) an example of a substitution reaction making an ether group as a new connection between the reactants. Consider the same goal accomplished using a condensation reaction in acidic conditions as shown in [](#fig-03-reactions-ethercond).
 
@@ -235,7 +237,7 @@ The above discussion of condensation reactions actually just introduced examples
 :::
 
 (subsec-maw-react-acylsubs)=
-### Acyl Substitution Reactions
+## Acyl Substitution Reactions
 
 ::::{admonition} {sc}`Organic chemistry review`
 :class: bhw-deeper dropdown
@@ -270,7 +272,7 @@ You could consider that the $\ce{SOCl2}$ acted as a dehydration agent in the con
 :::
 
 (subsec-maw-react-kingcarbonyl)=
-### Carbonyls and Making Carbon-Carbon Bonds
+## Carbonyls and Making Carbon-Carbon Bonds
 
 ::::{admonition} {sc}`Organic chemistry review`
 :class: bhw-deeper dropdown

@@ -4,6 +4,8 @@ label: sec-molecules-conjugation
 numbering:
   title:
     offset: 1
+  heading_3: false
+  heading_4: false
   figure:
     enumerator: "4.%s"
   table:
@@ -94,7 +96,7 @@ The interactive view in [](#fig-03-butane-interactive) shows the optimized struc
 :::{embed} #molecules-conjugation-scan-viewer-butane
 :remove-input: true
 :::
-**Rotational of the Central Bond in butadiene**. Structure of butadiene at each point of the rotational scan. Drag the slider or press Play. Do you agree with the energy plot in [](#fig-03-butane-pes)? See the code that made this plot on [its notebook page](#molecules-conjugation-scan-butane-plotting-energy-plotly). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
+**Rotational of the Central Bond in butane**. Structure of butadiene at each point of the rotational scan. Drag the slider or press Play. Do you agree with the energy plot in [](#fig-03-butane-pes)? See the code that made this plot on [its notebook page](#molecules-conjugation-scan-butane-plotting-energy-plotly). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)`
 ::::
 
 

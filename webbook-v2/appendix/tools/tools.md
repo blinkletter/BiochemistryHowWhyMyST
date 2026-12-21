@@ -9,6 +9,7 @@ numbering:
     enumerator: "A.%s"
   heading_2:
     enumerator: "A.%s"
+  heading_3: false
   figure:
     start: 1
     enumerator: "A.%s"
@@ -45,7 +46,7 @@ Over the past 20 years a new and powerful force has invaded science—the idea o
 In this chapter, I will present tools that you will use or see demonstrated in this course. Some are open source, and some are commercial; but all are free (or made available to you for free by the university).
 
 (sec-tools-need)=
-## What You Will Need
+# What You Will Need
 
 What do you need? The short answer is nothing. You will need access to a computer. There are computers available all over campus that have all the required tools already installed, most notably in the library.
 
@@ -273,7 +274,7 @@ Professional chemical communication requires the use of a molecular drawing prog
 **BIOVIA Draw.** In the early years of the 21{sup}`st` century, a company called Accelrys produced a free chemical drawing program for *Windows*. This was *Symyx Draw*. They were purchased by Dassault Systèmes in 2014 and folded into the BIOVIA division of that company. The software is now called *BIOVIA Draw* and has hardly changed. Dassault has been trying to squeeze revenue out of it, but does offer it free to students and academics. So this is another good option for *Windows* users.
 
 (sec-tools-chemdraw-web)=
-### Web-based Chemical Drawing
+## Web-based Chemical Drawing
 
 :::{admonition} {sc}`Free javascript drawing tools`
 :class: bhw-aside dropdown
@@ -377,12 +378,12 @@ There are many vector illustration programs and image editors available for free
 **OBS Studio.** This is an open-source video capture system that can record your screen and do much more. It is a favourite of many streamers. Perhaps you will become a science influencer. I use this program to record my computer screen when making videos for my classes.
 
 (sec-tools-recommended)=
-## A Set of Recommended Tools
+# A Set of Recommended Tools
 
 Many options were described above and I encourage the curious to check out the links and see what tools are available. In my course each year I will set a list of the tools that students should choose, but feel free to go with the alternative that you prefer in each category. I can only support the tools on the list below.
 
 (sec-tools-recommended-list)=
-### The List
+## The List
 
 Below is the recommended list of computer tools for this year. All of these will be accessible via a web browser and no software needs to be installed (unless you want to).
 
@@ -402,7 +403,7 @@ Everything Else
 : We will use *Jupyter* notebooks presented through Google *Colab* to present data analysis, plotting, mathematics and visualization using *Python* tools. Use any tools that you prefer for making and editing images and videos; you probably know more about that than me.
 
 (sec-tools-recommended-links)=
-### The Links
+## The Links
 
 All tools required for activities and exercises in this book are accessible via the web. Many can be installed on your computer but you can perform every exercise needed via web-based tools and never need to install anything. Below is a list of the websites that you will use on a regular basis. If one of these does not work for you, please use an on-campus computer as your first step in trouble-shooting.
 
@@ -415,12 +416,12 @@ All tools required for activities and exercises in this book are accessible via 
 Activities presented in this book will have a link to a *Jupyter* notebook that has been set up in Google *Colab*.
 
 (sec-tools-res)=
-## Resources
+# Resources
 
 Here, I will present resources to help you explore the topics in a chapter, should you be inspired to learn more.
 
 (sec-tools-res-bib)=
-### Bibliography
+## Bibliography
 
 In the bibliography for each chapter, I will repeat any literature references that were used. This will help you find any reading resources you have been inspired to investigate further more quickly. I will organize this section by topic.
 

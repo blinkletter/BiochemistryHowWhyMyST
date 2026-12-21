@@ -4,6 +4,8 @@ label: sec-molecules-mech
 numbering:
   title:
     offset: 1
+  heading_3: false
+  heading_4: false
   figure:
     enumerator: "4.%s"
   table:
@@ -23,7 +25,7 @@ numbering:
 Chemical reactions usually involve structural change in a molecule. As new bonds are made and others are broken, the energy of the system changes. Molecules are most stable when the octet rule is obeyed and all atoms are at their preferred bond distances from each other. The process of making and breaking bonds requires energy to stretch a bond to the breaking point or to push the electrons of a nucleophile into a happy octet to start the formation of a new bond. While bonds are breaking and forming, we will be at much higher energies than the initial or final states.
 
 (subsec-maw-mech-ts)=
-### The Transition State
+## The Transition State
 
 ::::{admonition} {sc}`Organic chemistry review`
 :class: bhw-deeper dropdown
@@ -42,7 +44,7 @@ Let us return to the concerted addition of an alcohol to an aldehyde that was pr
 :::
 
 (subsec-maw-mech-ts-b)=
-### Reaction Rates
+## Reaction Rates
 
 ::::{admonition} {sc}`General chemistry review`
 :class: bhw-deeper dropdown
@@ -66,7 +68,7 @@ You will note that both equations have the same exponential relationship to the 
 In both cases, the energy that it takes to reach the transition state will govern the rate of reaction. A catalyst, like an enzyme, reduces the energy difference between the reactants and the transition state. To do this, a catalyst must stabilize the transition state more than the ground state. Enzymes are usually designed to stabilize the transition state of a reaction more than the reactants or products. Understanding the nature of the transition state for a reaction will help you to understand how an enzyme works.
 
 (subsec-maw-mech-whichts)=
-### More than One Transition State?
+## More than One Transition State?
 
 Most reactions in biochemistry are multi-step mechanisms. For example, the $\rm S_N1$ mechanism is by far the most common path for substitution reactions in enzyme-catalyzed reactions. In Figure [{number}](#fig-03-reactions-sn1), I presented an $\rm S_N1$ reaction for the substitution of a bromide by an alcohol group. The reaction coordinate for a similar two-step reaction is now presented in Figure [{number}](#fig-03-reactions-sn1-coord)
 

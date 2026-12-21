@@ -6,6 +6,8 @@ label: ch-water
 numbering:
   title:
     offset: 0
+  heading_3: false
+  heading_4: false
   figure:
     start: 1
     enumerator: "5.%s"
@@ -188,7 +190,7 @@ VSEPR theory has been mentions a few times already in this chapter. You may reca
 
 In fact, this chapter on water contains nothing new. I will argue that your existing knowledge about molecular structure and properties is going to serve you well in biochemistry and remind you about what you already know. We can never review our foundational knowledge enough. I hope that you will carry on and explore how everything that you already know about water explains why it is the medium for all living chemistry on Earth or anywhere else in the universe. That is just how unique and essential the properties of water are to living chemistry. 
 
-For a vision of life that might exist without water, read [Arthur C. Clarke's short story, "Out of the Sun"](https://www.quotev.com/story/13834974/Out-of-the-Sun-by-Arthur-C-Clarke) (it's only 800 words). That author imagined a very different kind of life; and it tragically did not last long.
+For a vision of life that might exist without water, read [Arthur C. Clarke's short story, "Out of the Sun"](https://www.quotev.com/story/13834974/Out-of-the-Sun-by-Arthur-C-Clarke) (it's only 800 words). Clarke imagined a very different kind of life; and it tragically did not last long.
 :::
 
 Electronic structure of a tetrahedral arrangement can be modelled using $sp^3$ [hybrid atomic orbitals](#sec-molecules-hao). We have already see this approach applied to methane in [](#fig-03-methanemosfromhoas). Now compare that to the MO scheme for water presented in [](#fig-water-mos-rabbit). This diagram is not accurate; it is a model. It provides a simplified set of molecular orbitals that align with bonds and lone pairs. We can use computational methods to calculate localized molecular orbitals and these resemble the MOs in our simplified diagram. We don't need to get into it, but these local MOs can be derived from the actual MOs. Visualizations of localized bonding molecular orbitals are more informative when evaluating reactivity in molecules.
@@ -236,9 +238,9 @@ The $sp^3$ orbitals for the lone pairs align with observed interactions of water
 :class: dropdown
 As explained in [Chapter {number}](#sec-molecules-hao), hydrid atomic orbitals are versions of the atomic orbitals that align with observed bond angles. They are not the set of true atomic orbital, but they are a more convenient set. the localized bonding molecular orbitals one can construct using pairs of hybrid atomic orbitals are often easier to interpret visually. Like VSEPR theory, hydrid orbitals work when they work. When they fail to predict observations we can easily return to using the actual orbitals. 
 
-VSEPR theory and the concept of hybrid orbitals ($sp$, $sp^2$ and $sp^3$) enable hand-waving arguements that are qualitatively accurate and often give better insight into structure and reactivity compared to the actual molecular orbital system. These tools are not reliable past the second row of the periodic table, but biochemistry stays very close to the surface of that table. You will find that we do not need to consider more sophisticated theory in 99% of examples in this course. 
+VSEPR theory and the concept of hybrid orbitals ($sp$, $sp^2$ and $sp^3$) enable hand-waving arguments that are qualitatively accurate and often give better insight into structure and reactivity compared to the actual molecular orbital system. These tools are not reliable past the second row of the periodic table, but biochemistry stays very close to the surface of that table. You will find that we do not need to consider more sophisticated theory in 99% of examples in this course. 
 
-I have stated already that I will us bad analogies throughout this book. VSEPR and hybrid atomic orbitals are some great examples of bad analogies that have proved themselves to be effective and useful in interpreting and teaching structure and reactivity. The depths will always be there for those of you who seek the truth, and you will find the gurus who can lead you when you are ready to take the dive.
+I have stated already that I will use bad analogies throughout this book. VSEPR and hybrid atomic orbitals are some great examples of bad analogies that have proved themselves to be effective and useful in interpreting and teaching structure and reactivity. The depths will always be there for those of you who seek the truth, and you will find the gurus who can lead you when you are ready to take the dive.
 :::
 
 (sec-water-molecule-intermolecular)=

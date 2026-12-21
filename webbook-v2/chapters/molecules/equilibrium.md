@@ -4,6 +4,8 @@ label: sec-molecules-equil
 numbering:
   title:
     offset: 1
+  heading_3: false
+  heading_4: false
   figure:
     enumerator: "4.%s"
   table:
@@ -33,9 +35,9 @@ Now imagine a waterfall. Kayakers love plunging down waterfalls. In this situati
 How is equilibrium even possible? Any energy difference at all should result in a process sliding completely downhill. If my pool table is not level, all the balls end up at one end. The answer lies in the laws of thermodynamics.
 
 (subsec-maw-equil-thermo)=
-### Thermodynamics
+## Thermodynamics
 
-Taxes and statistics both enable the decisions of your government; enthalpy and entropy both decide the fate of a chemical change. {sc}`Enthalpy` is the energy difference between the initial state and the final state. As bonds change, the energy of the molecule is changing. If the system is to remain at room temperature then it will need to give off heat (an exothermic reaction) or absorb heat (an endothermic reaction). A negative enthalpy change from reactant to product is an exothermic change; the system contains less energy after the change and that energy was released as heat. We might say the reaction change was “downhill” in energy in that case. {sc}`Entropy` arises from the statistics of a system. A state that has more arrangements at the same energy level is more likely than a state that has fewer arrangements. A negative change in entropy means that there are fewer equivalent states available in the system and that it is statistically “less likely”. Both enthalpy and entropy must be considered to evaluate an equilibrium.
+Taxes and statistics both enable the decisions of your government; enthalpy and entropy both decide the fate of a chemical change. Enthalpy is the energy difference between the initial state and the final state. As bonds change, the energy of the molecule is changing. If the system is to remain at room temperature then it will need to give off heat (an exothermic reaction) or absorb heat (an endothermic reaction). A negative enthalpy change from reactant to product is an exothermic change; the system contains less energy after the change and that energy was released as heat. We might say the reaction change was “downhill” in energy in that case. Entropy arises from the statistics of a system. A state that has more arrangements at the same energy level is more likely than a state that has fewer arrangements. A negative change in entropy means that there are fewer equivalent states available in the system and that it is statistically “less likely”. Both enthalpy and entropy must be considered to evaluate an equilibrium.
 
 ::::{admonition} {sc}`Organic chemistry review`
 :class: bhw-deeper dropdown
@@ -48,7 +50,7 @@ Let us consider the analogy of kayakers on a slow river. We found that the equil
 Every reaction will have a value for the change in standard enthalpy, $\Delta H^\circ$, and a change in standard entropy, $\Delta S^\circ$. The small circle above each symbol indicates that the value is for standard conditions. Standard conditions are standard temperature (25 °C or 298 K), standard air pressure (1 atm or 101 kPa) and setting all concentrations in the observed system to a value of 1 mol L⁻¹.
 
 (subsec-maw-equil-keq)=
-### Equilibrium Constants
+## Equilibrium Constants
 
 You will recall the idea of equilibrium constants. When a reaction reaches a point where concentrations of reactants and products are no longer changing, we are at equilibrium. If were are able to measure all concentrations then we can calculate the equilibrium constant, $K_{eq}$. For a simple change between two different states, A and B, we can define an equilibrium as… Recall that the value of the equilibrium constant is the concentrations of the product divided by the concentrations of the reactants. For an example of how enthalpy and entropy combine to define chemical equilibrium, let us consider the energy profile for bond rotation of butane that was presented in [](#subsec-maw-conjugation-example1) and presented again in [](#fig-03-butane-equilibrium).
 
@@ -66,26 +68,27 @@ If we measure the ratio of the two conformations of butane at standard temperatu
 :label: fig-03-butane-equilibrium
 :alt: Full Rotation in Butane with Components
 :width: 70%
-**Complete rotational energy profile for butane**. This is a version of [](#fig-03-butane-pes) in which I have extended the $x$-axis to include the full turn of the central bond of butane. There is one state (*anti*) that is the energy minimum and two equivalent states that represent a second stable conformation (*gauche*). The enthalpy difference between the two options is 3.8 kJ mol⁻¹. See the code that made this plot on [its notebook page TBA](XXX). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)` 
+**Complete rotational energy profile for butane**. This is a version of [](#fig-03-butane-pes) in which I have extended the $x$-axis to include the full turn of the central bond of butane. There is one state (*anti*) that is the energy minimum and two equivalent states that represent a second stable conformation (*gauche*). The enthalpy difference between the two options is 3.8 kJ mol⁻¹. See the code that made this plot on [its notebook page TBA](#notebook-molecules-butane-pes). {sc}`[cc by-nc-sa](#sec-images-molecules-byauthor)` 
 :::
 
 (subsec-maw-equil-freeenergy)=
-### Entropy and Free Energy
+## Entropy and Free Energy
 
 The calculated enthalpy difference between the two stable conformers, *gauche* and *anti*, is about −3.8 kJ mol⁻¹ and the equilibrium constant disagrees with this value and indicates that the difference in energy is −3.4 kJ mol⁻¹.
 
-:::{admonition} {sc}`Don't trust the meachines`
+:::{admonition} {sc}`Don't trust the machines`
+:class: bhw-deeper dropdown
 The computational methods that I used to determine the energy difference between the two stable conformers calculate only electronic energy, not the whole system. I am missing vibrational and rotational components to the total energy, although these are usually very small. Most importantly, a single molecule has no concept of entropy. The universe cannot perform statistics with a sample of one. Entropy arises from populations of molecules. There are ways to calculate the entropy within the molecule using vibrational analysis, but we will always be missing the effects of interactions with other molecules in a condensed phase. The value given here represents enthalpy only. 
 :::
 
 
-Remember that the equilibrium constant is not defined by enthalpy only. It is related to a combination of enthalpy (real energy of the change) and entropy (statistical likelihood for the change) and this combination is called *free energy*. The standard free energy, $\Delta G^\circ$, for a change is related to equilibrium constant, $K_{eq}$, by the following equation… where R is the gas constant and T is the absolute temperature.
-
+Remember that the equilibrium constant is not defined by enthalpy only. It is related to a combination of enthalpy (real energy of the change) and entropy (statistical likelihood for the change) and this combination is called free energy. The standard free energy, $\Delta G^\circ$, for a change is related to equilibrium constant, $K_{eq}$, by the following equation… 
 ```{math}
 K_{eq} = e^{-\frac{\Delta G^\circ}{RT}}
 ```
+…where R is the gas constant and T is the absolute temperature.
 
-The energy that defines the equilibrium constant, $\Delta G^\circ$ for the change from *gauche* and *anti*, has been revealed to be −3.4 kJ mol⁻¹. We have calculated the change in standard enthalpy, $\Delta H^\circ$ to be −3.8 kJ mol⁻¹. We can now calculate the change in standard entropy, $\Delta S^\circ$, using the Gibbs equation. Let us do the math. We know the following values… Using [Eq. {number}](#eq-03-gibbs), we calculate that the value of $\Delta S^\circ$ is −1.3 J mol⁻¹ K⁻¹. Is this a reasonable value?
+The energy that defines the equilibrium constant, $\Delta G^\circ$ for the change from *gauche* and *anti*, has been revealed to be −3.4 kJ mol⁻¹. We have calculated the change in standard enthalpy, $\Delta H^\circ$ to be −3.8 kJ mol⁻¹. We can now calculate the change in standard entropy, $\Delta S^\circ$, using the Gibbs equation. Let us do the math. We know the following values… 
 
 ```{math}
 :enumerated: false
@@ -95,10 +98,16 @@ The energy that defines the equilibrium constant, $\Delta G^\circ$ for the chang
 T &= 298\ \mathrm{K} \\
 \end{aligned}
 ```
-
+Using [Eq. {number}](#eq-03-gibbs), we calculate that the value of $\Delta S^\circ$ is −1.3 J mol⁻¹ K⁻¹. Is this a reasonable value?
 ```{math}
 :label: eq-03-gibbs
-\Delta G^\circ = \Delta H^\circ - T\Delta S^\circ
+\begin{aligned}
+\Delta G^\circ &= \Delta H^\circ - T\Delta S^\circ \\
+-3,400 &= -3800 - 298\Delta S^\circ \\
+\Delta S^\circ &= \frac{400}{-298} \\
+\Delta S^\circ &= -1.34 \\
+\end{aligned}
+
 ```
 
 ::::{admonition} {sc}`General chemistry review`
@@ -124,10 +133,10 @@ You can review how to [calculate entropy](https://openstax.org/books/college-phy
 Take note that in both of those textbooks, the authors use the Boltzmann constant, $k_B$, rather than the gas constant, $R$. They get entropy in units of J K⁻¹. If we want units of J mol⁻¹ K⁻¹, we will need to divide by Avogadro’s number, $N$. You might recall that ${}^{k_B}\!/_{N} = R$.
 ::::
 
-Using those values we can calculate that $\Delta S^\circ = -5.8\ \mathrm{J\,mol^{-1}\,K^{-1}}$. This is lower than the observed value, but it is in the ball park. The real world is more complicated than can be captured in our simple idea of two states vs one. Butane has many vibrating bonds. The *gauche* conformation experiences more steric strain and this constrains some of the bond vibrations compared to the *anti* conformation. We can say that the *gauche* conformation is higher in entropy, but this is counteracted by the fact that its bond vibrations have fewer options, and represent a lower entropy. We can conclude that the true entropy change will be higher than −5.8 J mol⁻¹ K⁻¹ and the value of −1.3 J mol⁻¹ K⁻¹ is consistent with that.
-
+Using those values we can calculate that $\Delta S^\circ = -5.8\ \mathrm{J\,mol^{-1}\,K^{-1}}$. This is more negative than the observed value, but it is in the ball park. The real world is more complicated than can be captured in our simple idea of two states vs one. Butane has many vibrating bonds. The *gauche* conformation experiences more steric strain and this constrains some of the bond vibrations compared to the *anti* conformation. We can say that the *gauche* conformation has more microstates than the *anti* (2 to 1), but this is counteracted by the fact that the bond vibrations in the *gauche* conformation have fewer options, and represent a lower entropy. We can conclude that the true entropy change will be more positive than $−5.8\ \rm{J\, mol^{-1}\, K^{-1}}$ and the value of $−1.3\ \rm{J\, mol^{-1}\, K^{-1}}$ is consistent with that.
+<!-- than −5.8 J mol⁻¹ K⁻¹ and the value of −1.3 J mol⁻¹ K⁻¹ is consistent with that. -->
 (subsec-maw-equil-freeenergyinbiochem)=
-### Free Energy in Biochemistry
+## Free Energy in Biochemistry
 
 The standard free energy, $\Delta G^\circ$, is a combination of the enthalpy and entropy of the reaction. The standard value is only true if all concentrations are unity. What is the actual free energy difference between the initial and final state of a reaction in a real cell, where concentrations are never anywhere near 1 mol L⁻¹? There is another aspect of chemical energy—concentration.
 
