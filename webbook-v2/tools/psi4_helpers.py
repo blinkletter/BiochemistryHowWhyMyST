@@ -350,7 +350,7 @@ def scan_to_xyz(structures, labels=None, align=None):
 
 def show_scan(xyz_text, labels=None, interactive=True, interval=300, start=0,
               width=600, height=300, nshow=5, rotate_only=False, zoom=1.0, turn=None,
-              **view):
+              dashed=None, **view):
     """A multi-frame XYZ string as a py3Dmol viewer with a scrubber bar and a play button.
 
     labels:   text shown beside the slider for each frame (defaults to the XYZ comment lines).
@@ -362,9 +362,12 @@ def show_scan(xyz_text, labels=None, interactive=True, interval=300, start=0,
     turn:     starting viewing angle, as (degrees, axis) or a list of them applied in order.
               Axes: "x" across the screen, "y" up the screen, "z" out of the screen.
               Example: turn=[(20, "x"), (-30, "y")] tips the top towards you, then turns 30°.
+    dashed:   a pair of atom numbers (counting from 1), or a list of pairs, to join with a gray
+              dashed line that follows the atoms from frame to frame, such as a hydrogen bond.
+              Example: dashed=(2, 4)
     The controls are plain JavaScript, so they also work in the static web book and on Colab.
     interactive=False draws a static strip of nshow frames instead (see show_frames);
-    zoom and turn apply only to the interactive viewer.
+    zoom, turn and dashed apply only to the interactive viewer.
     """
     if not interactive:
         show_frames(xyz_text, interactive=False, nshow=nshow, **view)
@@ -389,6 +392,19 @@ def show_scan(xyz_text, labels=None, interactive=True, interval=300, start=0,
     viewer_html = v.write_html()          # HTML fragment; this also sets v.uniqueid
     uid = v.uniqueid
 
+    dash_list = draw_dashes = ""          # JavaScript that redraws the dashed lines for frame k
+    if dashed is not None:
+        if isinstance(dashed[0], int):
+            dashed = [dashed]             # a single pair of atoms
+        ends = [[[dict(zip("xyz", map(float, xyz[atom - 1]))) for atom in pair] for pair in dashed]
+                for _, _, xyz in _xyz_frames(xyz_text)]
+        dash_list = "\n  var dashes = [];"
+        draw_dashes = f"""
+      dashes.forEach(function(d) {{ viewer.removeShape(d); }});
+      dashes = {json.dumps(ends)}[k].map(function(p) {{
+        return viewer.addCylinder({{start: p[0], end: p[1], radius: 0.02, color: "gray", dashed: true}});
+      }});"""
+
     controls = f"""
 <div id="scan_{uid}" style="width:{width}px; font-family:sans-serif; font-size:13px;
      display:flex; align-items:center; gap:8px; margin-top:4px;">
@@ -402,7 +418,7 @@ def show_scan(xyz_text, labels=None, interactive=True, interval=300, start=0,
   var slider = document.getElementById("slider_{uid}");
   var label  = document.getElementById("label_{uid}");
   var button = document.getElementById("play_{uid}");
-  var timer  = null;
+  var timer  = null;{dash_list}
 
   // Wait for py3Dmol's viewer: newer py3Dmol has a promise, older only a global variable
   function whenReady(callback) {{
@@ -417,7 +433,7 @@ def show_scan(xyz_text, labels=None, interactive=True, interval=300, start=0,
   whenReady(function(viewer) {{
     function show(k) {{
       slider.value = k;
-      label.textContent = labels[k];
+      label.textContent = labels[k];{draw_dashes}
       Promise.resolve(viewer.setFrame(k)).then(function() {{ viewer.render(); }});
     }}
     function stop() {{ clearInterval(timer); timer = null; button.textContent = "Play"; }}

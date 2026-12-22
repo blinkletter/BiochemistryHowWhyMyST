@@ -1,0 +1,287 @@
+"""Functions shared by the water dimer notebooks (chapters/water/notebooks/water-dimer-*.ipynb).
+
+Usage:
+    import water_dimer_helpers as wd
+    wd.settings("MP2/aug-cc-pVDZ", "MP2-augccpVDZ")     # once, before anything else
+
+Atom numbers, in every structure:
+    1, 2, 3   the hydrogen-bond donor: O, the shared H, the free H
+    4, 5, 6   the hydrogen-bond acceptor: O, H, H
+
+Every scan saves its results in Psi4data/<theory_name>/Water_Dimer/. A notebook asks wd.saved(name)
+before it calculates, so a scan that has already been done at this level of theory is not repeated.
+"""
+
+from contextlib import chdir
+from pathlib import Path
+from types import SimpleNamespace
+import base64
+import io
+import json
+
+import numpy as np
+import matplotlib.pyplot as plt
+import psi4
+from IPython.display import display
+
+import psi4_helpers as ph
+
+HtoKJ = psi4.constants.hartree2kJmol        # value to convert Hartree to kJ/mole
+SYMBOLS = ["O", "H", "H", "O", "H", "H"]    # the atoms of the dimer, in order
+
+# Plot style for the points of a scan: open circles joined by a line
+POINTS = dict(color="black", linewidth=0.7, marker="o", markerfacecolor="white",
+              markeredgecolor="black", markeredgewidth=0.5, zorder=2)
+
+# The solvent model: a polarizable continuum (PCM) with the properties of liquid water. Area is the size
+# (in square ångströms) of the tiles that cover the surface of the cavity. Tiles of 0.3 are too large for
+# this molecule: the calculation becomes unstable.
+SOLVENT_MODEL = """
+Units = Angstrom
+Medium {
+  SolverType = IEFPCM
+  Solvent = Water
+}
+Cavity {
+  Type = GePol
+  RadiiSet = UFF
+  Scaling = True
+  Area = 0.2
+  Mode = Implicit
+}
+"""
+
+_now = SimpleNamespace(theory=None, output_dir=None, data_dir=None, recalculate=False)
+
+
+# ------------------------------------------------------------------ settings and saved results
+
+def settings(theory, theory_name, recalculate=False, exp_name="Water_Dimer"):
+    """Set the level of theory and the folders for every calculation that follows.
+
+    theory_name names the folders, so each level of theory keeps its own results.
+    recalculate=True repeats every calculation, even if its results are already saved.
+    """
+    psi4.set_memory("4 GB")             # house limits: 4 GB, 4 threads
+    psi4.set_num_threads(4)
+    _now.theory, _now.recalculate = theory, recalculate
+    _now.output_dir = Path(f"Psi4output/{theory_name}/{exp_name}").resolve()     # Psi4 output (.out, .log)
+    _now.data_dir = Path(f"Psi4data/{theory_name}/{exp_name}").resolve()         # results to keep and plot
+    _now.output_dir.mkdir(parents=True, exist_ok=True)
+    _now.data_dir.mkdir(parents=True, exist_ok=True)
+    print(f"Level of theory: {theory}")
+
+
+def theory():
+    """The level of theory, for psi4.energy and psi4.optimize."""
+    return _now.theory
+
+
+def output_dir():
+    """The folder for Psi4 output files."""
+    return _now.output_dir
+
+
+def saved(filename):
+    """True if these results are saved for this level of theory (and recalculate is not set)."""
+    found = (_now.data_dir / filename).exists() and not _now.recalculate
+    print(f"{filename}: " + ("using the saved results" if found else f"calculating at {_now.theory}"))
+    return found
+
+
+def save(filename, **results):
+    """Write results to a JSON file, with NumPy arrays turned into plain lists."""
+    text = json.dumps(results, default=lambda obj: obj.tolist())
+    (_now.data_dir / filename).write_text(text)
+
+
+def load(filename):
+    """Read results from a JSON file, with lists turned into NumPy arrays."""
+    results = json.loads((_now.data_dir / filename).read_text())
+    return SimpleNamespace(**{k: np.array(v) if isinstance(v, list) else v for k, v in results.items()})
+
+
+def relative(results):
+    """The energies in kJ/mol, relative to two separate water molecules."""
+    return (results.energies - results.separate) * HtoKJ
+
+
+# ------------------------------------------------------------------ structures
+
+def unit(v):
+    """The vector v scaled to a length of 1."""
+    return v / np.linalg.norm(v)
+
+
+def to_xyz(xyz):
+    """Coordinates (Å) of a dimer, or of one water molecule, as XYZ text."""
+    lines = [str(len(xyz)), ""]
+    lines += [f"{s:2s} {x:12.6f} {y:12.6f} {z:12.6f}" for s, (x, y, z) in zip(SYMBOLS, xyz)]
+    return "\n".join(lines)
+
+
+def to_molecule(xyz):
+    """Coordinates (Å) as a Psi4 molecule."""
+    return psi4.geometry("0 1\n" + "\n".join(to_xyz(xyz).splitlines()[2:]) + "\nsymmetry c1\n")
+
+
+def coordinates(mol):
+    """The coordinates (Å) of a Psi4 molecule."""
+    return mol.geometry().np * psi4.constants.bohr2angstroms        # Psi4 works in bohr
+
+
+def lay_flat(xyz):
+    """Turn a dimer so that the donor O is at the origin, the acceptor O is along +x and the donor is in the xy plane."""
+    xyz = xyz - xyz[0]
+    x = unit(xyz[3])                        # from the donor O to the acceptor O
+    z = np.cross(xyz[1], xyz[2])            # perpendicular to the donor molecule
+    z = unit(z - np.dot(z, x) * x)
+    y = np.cross(z, x)
+    return xyz @ np.column_stack([x, y, z])
+
+
+def distance(xyz, i, j):
+    """Distance (Å) between atoms i and j, counting from 1."""
+    return np.linalg.norm(xyz[i - 1] - xyz[j - 1])
+
+
+def angle(xyz, i, j, k):
+    """Angle (degrees) between atoms i, j and k, with atom j in the middle."""
+    cosine = np.dot(unit(xyz[i - 1] - xyz[j - 1]), unit(xyz[k - 1] - xyz[j - 1]))
+    return np.degrees(np.arccos(np.clip(cosine, -1, 1)))
+
+
+def make_dimer(distance=1.95, angle=175.0):
+    """Starting guess for the dimer with this H···O distance (Å) and O–H···O angle (degrees)."""
+    return psi4.geometry(f"""
+0 1
+O
+H 1 0.97
+H 1 0.96 2 104.5
+O 2 {distance} 1 {angle} 3 180.0
+H 4 0.96 1 110.0 3  122.0
+H 4 0.96 1 110.0 3 -122.0
+symmetry c1
+""")
+
+
+def lonepair_dimer(phi, dimer):
+    """Coordinates (Å) of a dimer with a straight hydrogen bond, phi degrees from the C2 axis of the acceptor.
+
+    dimer: coordinates of the optimized dimer, which supply the bond lengths, the bond angles and
+    the H···O distance. The acceptor O is at the origin. Its C2 axis is y, with its hydrogens pointing
+    down and its lone pairs up. The xy plane is the mirror plane that passes between its two hydrogens."""
+    r_shared, r_free = distance(dimer, 1, 2), distance(dimer, 1, 3)      # the donor's O–H bonds
+    donor_angle = np.radians(angle(dimer, 2, 1, 3))
+    r_acc, half_angle = distance(dimer, 4, 5), np.radians(angle(dimer, 5, 4, 6)) / 2
+    R_HO = distance(dimer, 2, 4)                                         # H···O distance
+
+    phi = np.radians(phi)
+    out = np.array([np.sin(phi), np.cos(phi), 0])        # from the acceptor O towards the donor
+    ahead = np.array([np.cos(phi), -np.sin(phi), 0])     # direction of travel, as phi increases
+    H_shared = R_HO * out
+    O_donor = (R_HO + r_shared) * out                    # O, H and O in a straight line
+    H_free = O_donor + r_free * (-np.cos(donor_angle) * out + np.sin(donor_angle) * ahead)
+    down, side = -r_acc * np.cos(half_angle), r_acc * np.sin(half_angle)
+    return np.array([O_donor, H_shared, H_free, [0, 0, 0], [0, down, side], [0, down, -side]])
+
+
+def turn_donor(xyz, turn):
+    """Turn the donor's free H about the line of the hydrogen bond by this many degrees."""
+    turn = np.radians(turn)
+    axis = unit(xyz[0] - xyz[3])                        # from the acceptor O to the donor O
+    free = xyz[2] - xyz[0]                              # the donor's free O–H bond
+    along = np.dot(free, axis) * axis                   # the part that the turn does not change
+    across = free - along                               # the part that swings around the axis
+    new = xyz.copy()
+    new[2] = xyz[0] + along + np.cos(turn) * across + np.sin(turn) * np.cross(axis, across)
+    return new
+
+
+# ------------------------------------------------------------------ calculations
+
+def optimized_dimer():
+    """The optimized dimer, and the energy of two separate water molecules, at this level of theory.
+
+    Returns .dimer and .water (coordinates in Å), .energy and .separate (hartree). They are read from
+    the file that water-dimer-optimize.ipynb saves. If there is no file for this level of theory yet,
+    the same two optimizations are done here first.
+    """
+    if not (_now.data_dir / "dimer_optimized.json").exists():
+        print(f"dimer_optimized.json: calculating at {_now.theory}")
+        ph.reset_psi4() # start fresh
+        ph.new_output(_now.output_dir / "water_monomer.out")
+        water = psi4.geometry("0 1\nO\nH 1 0.96\nH 1 0.96 2 104.5\nsymmetry c1\n")
+        E_water = psi4.optimize(_now.theory, molecule=water)
+        ph.reset_psi4()
+        ph.new_output(_now.output_dir / "dimer_opt.out")
+        psi4.set_options({"frag_mode": "single"})
+        dimer = make_dimer()
+        E_dimer = psi4.optimize(_now.theory, molecule=dimer)
+        steps = int(psi4.variable("OPTIMIZATION ITERATIONS"))
+        save("dimer_optimized.json", water=coordinates(water), dimer=lay_flat(coordinates(dimer)),
+             energy=E_dimer, separate=2 * E_water, steps=steps)
+    return load("dimer_optimized.json")
+
+
+def relaxed_scan(name, values, frozen):
+    """Optimize the dimer at each value with one coordinate frozen. Returns energies and structures.
+
+    name is "distance" or "angle"; frozen is the Psi4 option that holds that coordinate.
+    """
+    energies, structures = [], []
+    for value in values:
+        ph.reset_psi4() # start fresh
+        ph.new_output(_now.output_dir / f"{name}_{value:.2f}.out")
+        psi4.set_options({"frag_mode": "single", "geom_maxiter": 100})
+        psi4.set_options(frozen)
+        mol = make_dimer(**{name: value})
+        energies.append(psi4.optimize(_now.theory, molecule=mol))
+        structures.append(lay_flat(coordinates(mol)))
+    return energies, structures
+
+
+def gas_energies(structures, filename):
+    """The energy (hartree) of each structure in the gas phase, with nothing optimized."""
+    ph.reset_psi4() # start fresh
+    ph.new_output(_now.output_dir / filename)
+    return [psi4.energy(_now.theory, molecule=to_molecule(xyz)) for xyz in structures]
+
+
+def solvent_energies(structures, filename):
+    """The energy (hartree) of each structure in the solvent model, with nothing optimized."""
+    ph.reset_psi4() # start fresh
+    ph.new_output(_now.output_dir / filename)
+    with chdir(_now.output_dir):         # the solvent model leaves files behind: keep them with the output
+        psi4.set_options({"pcm": True, "pcm_scf_type": "total"})
+        psi4.pcm_helper(SOLVENT_MODEL)
+        energies = [psi4.energy(_now.theory, molecule=to_molecule(xyz)) for xyz in structures]
+    ph.reset_psi4() # turn the solvent off again
+    return energies
+
+
+def separate_in_solvent():
+    """The energy (hartree) of two separate water molecules that are each in the solvent model."""
+    if not (_now.data_dir / "water_solvent.json").exists():
+        E_water, = solvent_energies([optimized_dimer().water], "water_solvent.out")
+        save("water_solvent.json", separate=2 * E_water)
+    return load("water_solvent.json").separate
+
+
+# ------------------------------------------------------------------ pictures
+
+def show_figure(fig, alt):
+    """Show a plot with alt as its text: the webbook uses it as the image's alt text."""
+    buf = io.BytesIO()
+    fig.savefig(buf, format="png", dpi=150, bbox_inches="tight")
+    plt.close(fig)
+    display({"image/png": base64.b64encode(buf.getvalue()).decode(), "text/plain": alt}, raw=True)
+
+
+def show_dimers(structures, labels, **options):
+    """A viewer with a slider that steps through the structures, with the hydrogen bond as a dashed line.
+
+    options are passed on to ph.show_scan (interval, start, zoom, turn ...).
+    """
+    frames = ph.scan_to_xyz([to_xyz(xyz) for xyz in structures], labels, align=False)
+    ph.show_scan(frames, **{"interval": 150, "width": 550, "rotate_only": True, "dashed": (2, 4), **options})
