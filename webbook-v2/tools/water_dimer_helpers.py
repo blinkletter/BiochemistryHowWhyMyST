@@ -12,7 +12,7 @@ Every scan saves its results in Psi4data/<theory_name>/Water_Dimer/. A notebook 
 before it calculates, so a scan that has already been done at this level of theory is not repeated.
 """
 
-from contextlib import chdir
+from contextlib import chdir, contextmanager
 from pathlib import Path
 from types import SimpleNamespace
 import base64
@@ -22,6 +22,7 @@ import json
 import numpy as np
 import matplotlib.pyplot as plt
 import psi4
+from scipy.optimize import minimize_scalar
 from IPython.display import display
 
 import psi4_helpers as ph
@@ -248,6 +249,15 @@ def tilt_donor(xyz, tilt):
     return new
 
 
+def set_distance(xyz, R):
+    """Slide the donor along the line of the hydrogen bond until the H···O distance is R (Å).
+
+    The donor is not turned, and the acceptor does not move."""
+    new = xyz.copy()
+    new[:3] += (R - distance(xyz, 2, 4)) * unit(xyz[1] - xyz[3])
+    return new
+
+
 # ------------------------------------------------------------------ calculations
 
 def optimized_dimer():
@@ -323,16 +333,73 @@ def gas_energies(structures, filename):
     return [psi4.energy(_now.theory, molecule=to_molecule(xyz)) for xyz in structures]
 
 
-def solvent_energies(structures, filename):
-    """The energy (hartree) of each structure in the solvent model, with nothing optimized."""
+def optimize_distance(structures, filename, shortest=1.6, longest=4.5):
+    """Find the H···O distance with the lowest energy for each structure, in the gas phase.
+
+    Only the distance changes (see set_distance). The search stays between shortest and longest (Å),
+    and stops when the distance is known to about 0.002 Å. Returns energies and structures.
+    """
+    ph.reset_psi4() # start fresh
+    ph.new_output(_now.output_dir / filename)
+    energies, best = [], []
+    for xyz in structures:
+        def energy(R):
+            return psi4.energy(_now.theory, molecule=to_molecule(set_distance(xyz, R)))
+        found = minimize_scalar(energy, bounds=(shortest, longest), method="bounded", options={"xatol": 0.002})
+        energies.append(found.fun)
+        best.append(set_distance(xyz, found.x))
+    return energies, best
+
+
+@contextmanager
+def in_solvent(filename, area=0.2):
+    """Turn the solvent model on for the calculations inside a with block, and off again afterwards.
+
+    area is the size of the tiles on the surface of the cavity (see SOLVENT_MODEL)."""
     ph.reset_psi4() # start fresh
     ph.new_output(_now.output_dir / filename)
     with chdir(_now.output_dir):         # the solvent model leaves files behind: keep them with the output
         psi4.set_options({"pcm": True, "pcm_scf_type": "total"})
-        psi4.pcm_helper(SOLVENT_MODEL)
-        energies = [psi4.energy(_now.theory, molecule=to_molecule(xyz)) for xyz in structures]
+        psi4.pcm_helper(SOLVENT_MODEL.replace("Area = 0.2", f"Area = {area}"))
+        yield
     ph.reset_psi4() # turn the solvent off again
-    return energies
+
+
+def solvent_energies(structures, filename):
+    """The energy (hartree) of each structure in the solvent model, with nothing optimized."""
+    with in_solvent(filename):
+        return [psi4.energy(_now.theory, molecule=to_molecule(xyz)) for xyz in structures]
+
+
+def optimize_distance_in_solvent(structures, filename, step=0.2, longest=4.6):
+    """Find the H···O distance with the lowest energy for each structure, in the solvent model.
+
+    Only the distance changes (see set_distance). When the molecules hardly attract each other the energy
+    is almost flat and can have more than one shallow dip. So the donor first moves outward in steps (Å),
+    from just inside its starting distance, and then the search closes in on the lowest point.
+    The tiles on the cavity are smaller than usual (0.1 instead of 0.2). With larger tiles the energy can
+    jump by 1 kJ/mol at a single unlucky distance, and a search for the lowest energy finds those jumps.
+    Returns energies and structures.
+    """
+    energies, best = [], []
+    with in_solvent(filename, area=0.1):
+        for xyz in structures:
+            tried = {}                                      # every distance so far, and its energy
+
+            def energy(R):
+                tried[R] = psi4.energy(_now.theory, molecule=to_molecule(set_distance(xyz, R)))
+                return tried[R]
+
+            for R in np.arange(distance(xyz, 2, 4) - step / 2, longest, step):
+                # stop when the energy is 3 kJ/mol above the lowest: there is no dip that deep farther out
+                if (energy(R) - min(tried.values())) * HtoKJ > 3:
+                    break
+            R = min(tried, key=tried.get)
+            minimize_scalar(energy, bounds=(R - step, R + step), method="bounded", options={"xatol": 0.01})
+            R = min(tried, key=tried.get)
+            energies.append(tried[R])
+            best.append(set_distance(xyz, R))
+    return energies, best
 
 
 def separate_in_solvent():
