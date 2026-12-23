@@ -60,8 +60,8 @@ PAIRS = {
     "water-acetate": (("water", 0, [0, -1, 0], [1, 0, 0]), ("acetate", 0, [1, 0, 0], [0, 1, 0]), 3.2),
 }
 
-# These two do not converge with the settings that work for the others, so they start with different ones (see _optimize)
-LOOSE = [["formamide", "water"], ["formamide", "formamide"]]
+# These do not converge with the settings that work for the others, so they start with different ones (see _optimize)
+LOOSE = [["formamide", "water"], ["formamide", "formamide"], ["water"] * 5]
 
 
 # ------------------------------------------------------------------ building
@@ -106,20 +106,27 @@ def _optimize(names, xyz, filename):
     No single setting of the optimizer works for every pair, so if one fails, the next one is tried."""
     ways = [{"frag_mode": "single", "geom_maxiter": 200, "g_convergence": "gau"},
             {"frag_mode": "multi", "geom_maxiter": 100},                                    # two separate pieces
-            {"frag_mode": "single", "geom_maxiter": 200, "opt_coordinates": "cartesian"}]
+            {"frag_mode": "single", "geom_maxiter": 200, "opt_coordinates": "cartesian"},
+            {"frag_mode": "single", "geom_maxiter": 100, "g_convergence": "gau_loose"}]     # stops sooner: less exact
     if names in LOOSE:
-        ways = [ways[1], ways[2], ways[0]]
+        ways = [ways[1], ways[2], ways[0], ways[3]]
     for way in ways:
         ph.reset_psi4() # start fresh
         ph.new_output(wd.output_dir() / filename)
         psi4.set_options(way)
         mol = to_molecule(names, xyz)
+        if way is ways[-1]:
+            print(f"{' + '.join(names)}: using looser limits, so this structure is less exact than the others.")
         try:
             return psi4.optimize(wd.theory(), molecule=mol), wd.coordinates(mol)
         except Exception as error:                  # the optimizer has several kinds of error
             problem = error
-            print(f"{' + '.join(names)}: the optimization failed ({type(error).__name__}). Trying another way.")
-    raise problem
+            print(f"{' + '.join(names)}: the optimization failed ({type(error).__name__}).")
+    # An arrangement that is not stable may never settle. Keep where it got to, but say so.
+    if not isinstance(problem, psi4.OptimizationConvergenceError):
+        raise problem
+    print(f"WARNING: {' + '.join(names)} did not converge. Its last structure is used, so do not trust its energy.")
+    return problem.wfn.energy(), wd.coordinates(problem.wfn.molecule())
 
 
 def _in_solvent(names, xyz, filename, area=0.2):
@@ -178,6 +185,175 @@ def calculate(name):
     return result
 
 
+def interaction(mol, theory, **options):
+    """The energy (hartree) between the two molecules of a pair, corrected for basis set superposition error.
+
+    Every calculation uses the functions of both molecules. Each molecule keeps the shape that it has in the pair."""
+    psi4.set_options(options)
+    energies = []
+    for part in (mol, mol.extract_subsets(1, 2), mol.extract_subsets(2, 1)):
+        energies.append(psi4.energy(theory, molecule=part))
+        psi4.core.clean()                       # CCSD(T) fails if it finds the scratch files of the one before
+    return energies[0] - energies[1] - energies[2]
+
+
+def larger_basis(name):
+    """The corrected energy (kJ/mol) of a pair with MP2 and two basis sets, .dz and .tz, in the structure from calculate(name)."""
+    filename = f"larger_basis_{name}.json"
+    if not wd.saved(filename):
+        result = calculate(name)
+        ph.reset_psi4() # start fresh
+        ph.new_output(wd.output_dir() / f"larger_basis_{name}.out")
+        mol = to_molecule(result.molecules, result.structure)
+        wd.save(filename, dz=interaction(mol, "MP2/aug-cc-pVDZ") * wd.HtoKJ, tz=interaction(mol, "MP2/aug-cc-pVTZ") * wd.HtoKJ)
+    return wd.load(filename)
+
+
+def check_angles(scan, angles):
+    """The corrected energy (kJ/mol) of two waters with MP2 and two basis sets, .dz and .tz, at some of the angles of a saved scan."""
+    filename = f"larger_basis_{scan}.json"
+    if not wd.saved(filename):
+        points = wd.load(f"{scan}.json")
+        every = points.tilts if hasattr(points, "tilts") else points.angles
+        ph.reset_psi4() # start fresh
+        ph.new_output(wd.output_dir() / f"larger_basis_{scan}.out")
+        found = {"dz": [], "tz": []}
+        for angle in angles:
+            mol = to_molecule(["water", "water"], points.structures[np.argmin(abs(every - angle))])
+            found["dz"].append(interaction(mol, "MP2/aug-cc-pVDZ") * wd.HtoKJ)
+            found["tz"].append(interaction(mol, "MP2/aug-cc-pVTZ") * wd.HtoKJ)
+        wd.save(filename, angles=angles, **found)
+    return wd.load(filename)
+
+
+def reference_energy():
+    """An accurate energy (kJ/mol) between the two waters of the water dimer, built up in steps.
+
+    Returns .mp2_dz, .mp2_tz and .mp2_qz (MP2 with larger and larger basis sets), .mp2_limit (where they are heading),
+    .step (what CCSD(T) adds to MP2, from the middle basis set) and .best = .mp2_limit + .step."""
+    filename = "reference_water-water.json"
+    if not wd.saved(filename):
+        result = calculate("water-water")
+        ph.reset_psi4() # start fresh
+        ph.new_output(wd.output_dir() / "reference_water-water.out")
+        mol = to_molecule(result.molecules, result.structure)
+        found = {}
+        for size, basis in (("dz", "aug-cc-pVDZ"), ("tz", "aug-cc-pVTZ"), ("qz", "aug-cc-pVQZ")):
+            found["mp2_" + size] = interaction(mol, f"MP2/{basis}", freeze_core=True) * wd.HtoKJ
+            found["scf_" + size] = interaction(mol, f"SCF/{basis}") * wd.HtoKJ
+        # The part from electron correlation shrinks as 1/X³, where X is 3 for TZ and 4 for QZ
+        tz, qz = (found["mp2_" + size] - found["scf_" + size] for size in ("tz", "qz"))
+        found["mp2_limit"] = found["scf_qz"] + (64 * qz - 27 * tz) / (64 - 27)
+        found["ccsdt_tz"] = interaction(mol, "CCSD(T)/aug-cc-pVTZ", freeze_core=True) * wd.HtoKJ
+        found["step"] = found["ccsdt_tz"] - found["mp2_tz"]
+        found["best"] = found["mp2_limit"] + found["step"]
+        wd.save(filename, **found)
+        ph.reset_psi4()
+    return wd.load(filename)
+
+
+def decompose(name):
+    """Split the energy between two molecules into its physical parts, with SAPT0/jun-cc-pVDZ.
+
+    The structure is the one from calculate(name). Returns kJ/mol: .electrostatics, .exchange, .induction, .dispersion, .total."""
+    filename = f"sapt_{name}.json"
+    if not wd.saved(filename):
+        result = calculate(name)
+        ph.reset_psi4()
+        ph.new_output(wd.output_dir() / f"sapt_{name}.out")
+        psi4.set_options({"scf_type": "df", "freeze_core": True})
+        total = psi4.energy("sapt0/jun-cc-pVDZ", molecule=to_molecule(result.molecules, result.structure))
+        parts = {"electrostatics": "ELST", "exchange": "EXCH", "induction": "IND", "dispersion": "DISP"}
+        wd.save(filename, total=total * wd.HtoKJ,
+                **{part: psi4.variable(f"SAPT {short} ENERGY") * wd.HtoKJ for part, short in parts.items()})
+        ph.reset_psi4()
+    return wd.load(filename)
+
+
+# ------------------------------------------------------------------ chains and rings of water
+
+def chain(dimer, n):
+    """Coordinates (Å) of n waters in a row, a list of 3 x 3 arrays. Each one donates to the next.
+
+    The step from the donor of the dimer to its acceptor is repeated, so that every neighbor is placed in the same way.
+    All the waters have the shape of the donor."""
+    def axes(water, first, second):
+        o = water[0]
+        return _axes(wd.unit(water[first] - o) + wd.unit(water[second] - o), water[first] - water[second])
+    donor, acceptor = dimer[:3], dimer[3:]
+    here, there = axes(donor, 1, 2), axes(acceptor, 1, 2)
+    turn = here.T @ there                                   # turns the donor into the acceptor's position
+    waters = [donor]
+    for _ in range(n - 1):
+        last = waters[-1]
+        # the same step, seen from the last water
+        seen = axes(last, 1, 2)
+        step = (acceptor[0] - donor[0]) @ here.T @ seen
+        local = (donor - donor[0]) @ turn @ here.T @ seen
+        waters.append(last[0] + step + local)
+    return waters
+
+
+def ring(n):
+    """Rough coordinates (Å) of n waters in a ring, each one donating to the next, with the free H's up and down in turn."""
+    radius = 2.8 / 2 / np.sin(np.pi / n)
+    centers = [radius * _way(360 * k / n) for k in range(n)]
+    waters = []
+    for k, o in enumerate(centers):
+        along = wd.unit(centers[(k + 1) % n] - o)
+        free = wd.unit(0.6 * wd.unit(o) + (1 if k % 2 == 0 else -1) * np.array([0, 0, 0.8]) - 0.25 * along)
+        waters.append(np.array([o, o + 0.98 * along, o + 0.96 * free]))
+    return waters
+
+
+def cluster_energy(waters, filename):
+    """The energy (kJ/mol) that holds these waters together, with nothing optimized, relative to separate optimized waters.
+
+    It is corrected for basis set superposition error in the same way as the pairs."""
+    n = len(waters)
+    ph.reset_psi4() # start fresh
+    ph.new_output(wd.output_dir() / filename)
+    mol = to_molecule(["water"] * n, np.vstack(waters))
+    total = psi4.energy(wd.theory(), molecule=mol)
+    if n > 1:
+        for one in range(1, n + 1):
+            others = [k for k in range(1, n + 1) if k != one]
+            total += psi4.energy(wd.theory(), molecule=mol.extract_subsets(one))
+            total -= psi4.energy(wd.theory(), molecule=mol.extract_subsets(one, others))
+    return (total - n * molecule("water").energy) * wd.HtoKJ
+
+
+def water_chain(n):
+    """A chain of n waters, each one placed like the pair in calculate("water-water"). Nothing is optimized.
+
+    Returns .structure (Å), .total, the energy (kJ/mol) that holds the chain together, and .ends, the same for
+    its first and last water without the others between them."""
+    filename = f"chain_{n}.json"
+    if not wd.saved(filename):
+        waters = chain(calculate("water-water").structure, n)
+        total = cluster_energy(waters, f"chain_{n}.out")
+        ends = total if n <= 2 else cluster_energy([waters[0], waters[-1]], f"chain_{n}_ends.out")
+        wd.save(filename, structure=np.vstack(waters), total=total, ends=ends)
+    return _waters(wd.load(filename), n)
+
+
+def water_ring(n):
+    """A ring of n waters, optimized in the gas phase. Returns .structure (Å) and .total, the energy (kJ/mol) that holds it together."""
+    filename = f"ring_{n}.json"
+    if not wd.saved(filename):
+        _, xyz = _optimize(["water"] * n, np.vstack(ring(n)), f"ring_{n}.out")
+        wd.save(filename, structure=xyz, total=cluster_energy(list(xyz.reshape(-1, 3, 3)), f"ring_{n}_energy.out"))
+    return _waters(wd.load(filename), n)
+
+
+def _waters(result, n):
+    """Add what the pictures and tables need: the symbols and the hydrogen bonds, as (O, H, acceptor O) atom numbers from 1."""
+    result.n, result.symbols, xyz = n, ["O", "H", "H"] * n, result.structure
+    result.bonds = [(3 * i + 1, 3 * i + k, 3 * j + 1) for i in range(n) for k in (2, 3) for j in range(n)
+                    if i != j and np.linalg.norm(xyz[3 * i + k - 1] - xyz[3 * j]) < 2.4]
+    return result
+
+
 def hydrogen_bonds(result, longest=2.6):
     """The short contacts (H to O, N or C) between the two molecules, as (X, H, acceptor) atom numbers from 1.
 
@@ -211,22 +387,31 @@ def lay_flat(result):
     return xyz @ np.column_stack([x, np.cross(normal, x), normal])
 
 
-def show_pairs(results, titles, columns=3, size=200, height=170):
-    """A grid of models, one for each pair, with every hydrogen bond (or closest contact) as a dashed line."""
+def lay_waters_flat(result):
+    """A chain or ring of waters turned so that its oxygens lie flat, with the longest direction across."""
+    oxygens = result.structure[::3] - result.structure[::3].mean(axis=0)
+    turn = np.linalg.svd(oxygens)[2]
+    turn[2] = np.cross(turn[0], turn[1])
+    return (result.structure - result.structure[::3].mean(axis=0)) @ turn.T
+
+
+def show_pairs(results, titles, columns=3, size=200, height=170, zoom=1.1):
+    """A grid of models, one for each pair, chain or ring, with every hydrogen bond (or closest contact) as a dashed line."""
     import py3Dmol
     rows = -(-len(results) // columns)
     view = py3Dmol.view(width=columns * size, height=rows * height, viewergrid=(rows, columns), linked=False)
     for k, (result, title) in enumerate(zip(results, titles)):
-        panel, xyz = divmod(k, columns), lay_flat(result)
+        panel, waters = divmod(k, columns), hasattr(result, "bonds")
+        xyz = lay_waters_flat(result) if waters else lay_flat(result)
         lines = [f"{s} {x:.5f} {y:.5f} {z:.5f}" for s, (x, y, z) in zip(result.symbols, xyz)]
         view.addModel("\n".join([str(len(lines)), "", *lines]), "xyz", viewer=panel)
         view.setStyle({"stick": {"radius": 0.05}, "sphere": {"scale": 0.15}}, viewer=panel)
-        for _, h, a in hydrogen_bonds(result):
+        for _, h, a in result.bonds if waters else hydrogen_bonds(result):
             start_at, end_at = (dict(zip("xyz", map(float, xyz[i - 1]))) for i in (h, a))
             view.addCylinder({"start": start_at, "end": end_at, "radius": 0.02, "color": "gray", "dashed": True}, viewer=panel)
         view.addLabel(title, {"position": {"x": size / 2, "y": 4, "z": 0}, "useScreen": True, "alignment": "topCenter", "fontSize": 12,
                               "fontColor": "black", "showBackground": False}, viewer=panel)
         view.zoomTo(viewer=panel)
-        view.zoom(1.1, viewer=panel)
+        view.zoom(zoom, viewer=panel)
     view.setBackgroundColor("#ffffff")
     ph.rotate_only(view)

@@ -180,3 +180,48 @@ These figures and models come from the notebooks for the [hydrogen bond](#sec-wa
 :::
 **The pairs of molecules.** Dashed lines are hydrogen bonds, or the closest contacts for methane and water. Rotate each pair with your pointer. See the code on [its notebook page](#hydrogen-bond-pairs-viewer). {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
 ::::
+
+### What holds the pairs together
+
+*Note:* Shows the difference in kind between a hydrogen bond (mostly electrostatics) and dispersion. The bars are shares, so they say nothing about strength. Use it with the bar chart above.
+
+::::{figure}
+:label: fig-water-temp-parts
+:alt: Bar chart that divides the attraction in eleven pairs of molecules into electrostatics, induction and dispersion: dispersion is largest for two methanes, and electrostatics for every hydrogen bond
+:align: center
+:width: 100%
+:::{embed} #hydrogen-bond-pairs-parts-plot-outputs
+:remove-input: true
+:::
+**What holds the pairs together.** The attraction in each pair, divided into its three parts. The repulsion that works against them is not shown. See the code on [its notebook page](#hydrogen-bond-pairs-parts-plot). {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
+::::
+
+## Hydrogen bonds strengthen each other
+
+*Note:* Shows cooperativity. The ring of three is low because its hydrogen bonds are bent, so it is also an example of the donor angle.
+
+::::{figure}
+:label: fig-water-temp-chains
+:alt: Plot of the average energy of each hydrogen bond in chains of two to five waters and rings of three to five waters, which rises with the number of waters
+:align: center
+:width: 100%
+:::{embed} #water-chains-plot-outputs
+:remove-input: true
+:::
+**Hydrogen bonds strengthen each other.** The average energy of each hydrogen bond in chains (circles) and rings (squares) of water, in the gas phase. The dotted line is the energy of the dimer. See the code on [its notebook page](#water-chains-plot). {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
+::::
+
+### Chains and rings
+
+*Note:* The structures behind the plot.
+
+::::{figure}
+:label: fig-water-temp-chains-viewer
+:alt: Interactive models of a chain of five waters and rings of three, four and five waters, with dashed lines for the hydrogen bonds
+:align: center
+:width: 100%
+:::{embed} #water-chains-viewer
+:remove-input: true
+:::
+**A chain and three rings of water.** Dashed lines are hydrogen bonds. Rotate each model with your pointer. See the code on [its notebook page](#water-chains-viewer). {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
+::::

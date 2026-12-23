@@ -126,7 +126,7 @@ Four sets, in order of priority. The first completes the angle story. The second
 | 1. Finish the acceptor angle | **Done** |
 | 2. Compare different pairs of molecules | **Done** |
 | 3. Show what a hydrogen bond is worth in water | **Done** |
-| 4. Check the accuracy | Partly done, through the benchmarks below |
+| 4. Check the accuracy | **Done** |
 
 ### Set 1. Finish the acceptor angle
 
@@ -230,6 +230,9 @@ The angle H···O–H tells most of the story in both directions around the acc
 | 9 | From one lone pair to the other | Beside the "rabbit ears" picture; the energy axis makes the dips look deeper than they are |
 | 10 | Bar chart of eleven pairs | The relative strength of hydrogen bonds |
 | 11 | Models of the eleven pairs | Goes with figure 10 |
+| 12 | Bar chart of what attracts each pair | A hydrogen bond is mostly electrostatics; two methanes are mostly dispersion |
+| 13 | Energy of each hydrogen bond in chains and rings of water | Hydrogen bonds strengthen each other |
+| 14 | Models of a chain and three rings | Goes with figure 13 |
 
 - To use a figure, copy its whole `::::{figure}` block to `water.md` and give it a new label.
 - When the figures have been placed, remove `temp.md` and its line in `myst.yml`.
@@ -271,7 +274,7 @@ Energies are in kJ/mol. The donor is named first. "Uncorrected" is comparable wi
 - **Water–formamide** has a bent O–H···O angle (154°) and a weak second contact: the water's oxygen is 2.65 Å from the hydrogen on carbon.
 - **Water–acetate** has two hydrogen bonds, because the water bridges both oxygens. It should not be compared directly with pairs that have one.
 - Finer tiles in the solvent model changed the energies in water by 0.05 kJ/mol or less.
-- The notebook also runs from scratch at the low level of theory (Hartree–Fock, about three minutes). If one optimizer setting fails for a pair, it tries another and says so.
+- The notebook also runs from scratch at the low level of theory (Hartree–Fock, about six minutes). If one optimizer setting fails for a pair, it tries another and says so. Ammonia–water is the hard one there, because it is not a stable structure. If nothing converges, the notebook keeps the last structure and prints a warning.
 
 ## Set 3 results: trading one hydrogen bond for another
 
@@ -299,10 +302,90 @@ The change is close to zero, and no larger than the errors of the method. A hydr
 - The benchmarks lie between the uncorrected and corrected values. The corrected energies are 10 to 45% too weak, and the error is largest, as a fraction, for the weakest pairs. The order of the pairs is the same.
 - The benchmark energies keep each molecule in the shape it has in the pair, so they are not defined in exactly the same way as the energies here. For these small neutral molecules the difference should be small.
 
+## Set 4 results: larger basis sets and CCSD(T)
+
+**The energy of the water dimer.** All values are in kJ/mol, in the gas phase, corrected, for the structure from MP2/aug-cc-pVDZ. Each molecule keeps the shape it has in the pair.
+
+| Method | Energy |
+| :-- | --: |
+| MP2/aug-cc-pVDZ | −18.6 |
+| MP2/aug-cc-pVTZ | −20.0 |
+| MP2/aug-cc-pVQZ | −20.7 |
+| MP2, complete basis set (extrapolated) | −21.1 |
+| With the step from MP2 to CCSD(T) | **−21.2** |
+
+- This is close to the published value of −21.0. The small basis set is the main source of error. The step to CCSD(T) is only −0.1.
+
+**Four pairs with a larger basis set**
+
+| Pair | aug-cc-pVDZ | aug-cc-pVTZ | Benchmark |
+| :-- | --: | --: | --: |
+| Methane–methane | −1.3 | −1.7 | −2.3 |
+| Methane–water (methane as the donor) | −2.0 | −2.4 | −2.8 |
+| Water–water | −18.6 | −20.1 | −21.0 |
+| Water–ammonia | −24.8 | −27.0 | −27.3 |
+
+**The cost of an angle** (the energy above the best point; gas phase, corrected, at the distances from the scans)
+
+| Angle | aug-cc-pVDZ | aug-cc-pVTZ |
+| :-- | --: | --: |
+| Tilt of the donor, 20° | 1.6 | 1.7 |
+| Tilt of the donor, 40° | 5.9 | 6.4 |
+| Tilt of the donor, 60° | 11.7 | 12.4 |
+| Tilt of the donor, 90° | 18.1 | 19.4 |
+| Between the acceptor's hydrogens, 80° | 2.0 | 2.2 |
+| Between the acceptor's hydrogens, 120° | 12.5 | 13.0 |
+| Towards an acceptor's hydrogen, 20° | 1.4 | 1.5 |
+| Towards an acceptor's hydrogen, 40° | 5.6 | 5.8 |
+| Towards an acceptor's hydrogen, 60° | 12.1 | 12.7 |
+
+- **The conclusions about the angles do not depend on the basis set.** The cost changes by less than 0.5 kJ/mol up to 40°, and by less than 1.5 further out, where the cost is above 10.
+- This check is for the gas phase. The solvent model itself was not checked against anything more accurate.
+
+## Extra: what holds each pair together
+
+SAPT0/jun-cc-pVDZ, gas phase, kJ/mol, in the same structures. It is a separate method, so the totals differ a little from the energies above.
+
+| Pair | Electrostatics | Induction | Dispersion | Repulsion | Total |
+| :-- | --: | --: | --: | --: | --: |
+| Methane–methane | −0.8 | −0.2 | −2.8 | 3.4 | −0.3 |
+| Methane–water | −3.8 | −1.5 | −2.1 | 5.6 | −1.7 |
+| Water–methane | −2.8 | −1.5 | −3.0 | 5.7 | −1.6 |
+| Ammonia–water | −17.1 | −3.1 | −3.3 | 13.6 | −9.9 |
+| Water–water | −37.4 | −9.2 | −5.4 | 30.1 | −21.9 |
+| Formamide–water (N–H) | −35.0 | −8.0 | −5.7 | 24.6 | −24.1 |
+| Water–ammonia | −51.5 | −15.6 | −7.9 | 46.9 | −28.2 |
+| Water–formamide (C=O) | −49.2 | −13.2 | −9.0 | 39.3 | −32.1 |
+| Formamide–formamide | −46.5 | −13.1 | −10.0 | 38.2 | −31.3 |
+| Methylammonium–water | −98.0 | −35.7 | −10.7 | 64.3 | −80.0 |
+| Water–acetate | −130.0 | −29.9 | −15.2 | 80.4 | −94.6 |
+
+- Dispersion is about three quarters of the attraction between two methanes. Electrostatics is about three quarters of the attraction between two waters.
+- The dispersion between two waters is not smaller than between two methanes. It is about twice as large, but it is a small part of a larger total.
+
+## Extra: chains and rings of water
+
+The new notebook is `water-chains.ipynb`, "Chains and Rings of Water". Energies are in kJ/mol, in the gas phase and corrected.
+
+| Chain | Energy | Sum of pairs | Extra | Per hydrogen bond |
+| :-- | --: | --: | --: | --: |
+| 2 waters | −18.4 | −18.4 | 0.0 | −18.4 |
+| 3 waters | −43.1 | −39.7 | −3.4 | −21.5 |
+| 4 waters | −68.1 | −60.9 | −7.2 | −22.7 |
+| 5 waters | −93.8 | −82.5 | −11.3 | −23.5 |
+
+| Ring | Energy | Per hydrogen bond | H···O (Å) | O–H···O (°) |
+| :-- | --: | --: | --: | --: |
+| 3 waters | −58.0 | −19.3 | 1.91 | 150 |
+| 4 waters | −101.8 | −25.4 | 1.77 | 168 |
+| 5 waters | −133.6 | −26.7 | 1.74 | 176 |
+
+- **Hydrogen bonds strengthen each other.** Every hydrogen bond in the chains has the same shape, so the extra energy comes from the waters changing each other.
+- **The ring of three has bent hydrogen bonds,** and that cancels most of the gain. It is a second example of why the donor angle matters.
+- The chains are not optimized, and the rings are. The rings were not tested with vibrations.
+
 ## What is left to do
 
-1. Decide which figures go in `water.md`.
-2. The rest of set 4: a larger basis set for a few points, and one CCSD(T) calculation on the best water dimer.
-3. The optional extras, if they are wanted: chains of waters, and the energy decomposition.
+Decide which figures go in `water.md`. Everything else in the plan is done.
 
-All of this work was committed to `main` on 23 December 2026, without the Psi4output folder. It has not been pushed.
+The work up to the pair comparison was committed to `main` on 23 December 2026 (`bcc0287`). Set 4 and the two extras came after that commit. `main` has not been pushed.
