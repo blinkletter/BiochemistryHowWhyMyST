@@ -90,6 +90,11 @@ def saved(filename):
     return found
 
 
+def exists(filename):
+    """True if another notebook has saved these results for this level of theory. Nothing is recalculated here."""
+    return (_now.data_dir / filename).exists()
+
+
 def save(filename, **results):
     """Write results to a JSON file, with NumPy arrays turned into plain lists."""
     text = json.dumps(results, default=lambda obj: obj.tolist())
@@ -197,6 +202,19 @@ def lonepair_dimer(phi, dimer):
     H_free = O_donor + r_free * (-np.cos(donor_angle) * out + np.sin(donor_angle) * ahead)
     down, side = -r_acc * np.cos(half_angle), r_acc * np.sin(half_angle)
     return np.array([O_donor, H_shared, H_free, [0, 0, 0], [0, down, side], [0, down, -side]])
+
+
+def hydrogen_dimer(psi, dimer):
+    """Coordinates (Å) of a dimer with a straight hydrogen bond, psi degrees from the C2 axis of the acceptor, towards one of its H's.
+
+    The same as lonepair_dimer, but the donor moves in the plane of the acceptor molecule (the yz plane)
+    and not in the mirror plane between its hydrogens. The donor's free H points straight out of that plane.
+    At psi = 0 the two functions give the same structure."""
+    new = lonepair_dimer(0, dimer)
+    t = np.radians(psi)
+    turn = np.array([[1, 0, 0], [0, np.cos(t), -np.sin(t)], [0, np.sin(t), np.cos(t)]])     # about x, from +y to +z
+    new[:3] = new[:3] @ turn.T
+    return new
 
 
 def turn_donor(xyz, turn):
