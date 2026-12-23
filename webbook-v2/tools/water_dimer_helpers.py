@@ -120,9 +120,10 @@ def to_xyz(xyz):
     return "\n".join(lines)
 
 
-def to_molecule(xyz):
-    """Coordinates (Å) as a Psi4 molecule."""
-    return psi4.geometry("0 1\n" + "\n".join(to_xyz(xyz).splitlines()[2:]) + "\nsymmetry c1\n")
+def to_molecule(xyz, fixed=False):
+    """Coordinates (Å) as a Psi4 molecule. fixed=True stops Psi4 from moving or turning it to its own axes."""
+    ending = "\nsymmetry c1\n" + ("no_com\nno_reorient\n" if fixed else "")
+    return psi4.geometry("0 1\n" + "\n".join(to_xyz(xyz).splitlines()[2:]) + ending)
 
 
 def coordinates(mol):
@@ -138,6 +139,17 @@ def lay_flat(xyz):
     z = unit(z - np.dot(z, x) * x)
     y = np.cross(z, x)
     return xyz @ np.column_stack([x, y, z])
+
+
+def on_donor(xyz, mirror=False):
+    """Turn a dimer so that the donor O is at the origin, its shared H is along +x and the donor is in the xy plane.
+
+    The donor then stays still from frame to frame. mirror=True returns the mirror image in the plane of the donor."""
+    xyz = xyz - xyz[0]
+    x = unit(xyz[1])
+    z = unit(np.cross(xyz[1], xyz[2]))
+    new = xyz @ np.column_stack([x, np.cross(z, x), z])
+    return new * [1, 1, -1] if mirror else new
 
 
 def distance(xyz, i, j):
@@ -198,6 +210,44 @@ def turn_donor(xyz, turn):
     return new
 
 
+def straighten(xyz):
+    """Move the acceptor, without turning it, so that the O–H···O angle is exactly 180°. The line is the x axis."""
+    new = xyz.copy()
+    new[3:] += xyz[1] + distance(xyz, 2, 4) * unit(xyz[1] - xyz[0]) - xyz[3]
+    return lay_flat(new)
+
+
+def bend_sideways(xyz, degrees):
+    """Bend the hydrogen bond by this many degrees, out of the plane of the donor molecule.
+
+    The acceptor swings around the shared H. The axis is in the plane of the donor, at 90° to its O–H bond."""
+    along = unit(xyz[1] - xyz[0])                       # the donor's shared O–H bond
+    normal = unit(np.cross(along, xyz[2] - xyz[0]))     # perpendicular to the donor molecule
+    axis = np.cross(normal, along)
+    t = np.radians(degrees)
+    arms = xyz[3:] - xyz[1]                             # from the shared H to each atom of the acceptor
+    new = xyz.copy()
+    new[3:] = xyz[1] + (np.cos(t) * arms + np.sin(t) * np.cross(axis, arms)
+                        + (1 - np.cos(t)) * np.outer(arms @ axis, axis))
+    return new
+
+
+def tilt_donor(xyz, tilt):
+    """Tilt the donor by this many degrees, out of the plane that it lies in. Nothing in the donor changes shape.
+
+    The donor swings around its shared H, so that H and the whole acceptor stay exactly where they are.
+    The axis is in the plane of the donor, at 90° to its shared O–H bond."""
+    along = unit(xyz[1] - xyz[0])                       # the donor's shared O–H bond
+    normal = unit(np.cross(along, xyz[2] - xyz[0]))     # perpendicular to the donor molecule
+    axis = np.cross(normal, along)
+    t = np.radians(tilt)
+    arms = xyz[:3] - xyz[1]                             # from the shared H to each atom of the donor
+    new = xyz.copy()
+    new[:3] = xyz[1] + (np.cos(t) * arms + np.sin(t) * np.cross(axis, arms)
+                        + (1 - np.cos(t)) * np.outer(arms @ axis, axis))
+    return new
+
+
 # ------------------------------------------------------------------ calculations
 
 def optimized_dimer():
@@ -238,6 +288,31 @@ def relaxed_scan(name, values, frozen):
         mol = make_dimer(**{name: value})
         energies.append(psi4.optimize(_now.theory, molecule=mol))
         structures.append(lay_flat(coordinates(mol)))
+    return energies, structures
+
+
+def sideways_scan(angles, dimer):
+    """Bend the hydrogen bond out of the plane of the donor, and optimize the dimer at each O–H···O angle.
+
+    angles must start at 180° and go down. Each optimization starts from the structure before it.
+    Two things are frozen: the O–H···O angle, and the 90° twist between the bend and the donor's free H.
+    Returns energies and structures.
+    """
+    energies, structures = [], []
+    xyz, last = straighten(dimer), 180.0
+    for value in angles:
+        ph.reset_psi4() # start fresh
+        ph.new_output(_now.output_dir / f"sideways_{value:.2f}.out")
+        psi4.set_options({"frag_mode": "single", "geom_maxiter": 100})
+        if value == 180:
+            # An angle of 180° cannot be frozen, so hold O, H and O on the x axis instead
+            psi4.set_options({"opt_coordinates": "cartesian", "frozen_cartesian": "1 yz 2 yz 4 yz"})
+        else:
+            psi4.set_options({"frozen_bend": "1 2 4", "frozen_dihedral": "3 1 2 4"})
+        mol = to_molecule(bend_sideways(xyz, last - value), fixed=(value == 180))
+        energies.append(psi4.optimize(_now.theory, molecule=mol))
+        xyz, last = lay_flat(coordinates(mol)), value
+        structures.append(xyz)
     return energies, structures
 
 
