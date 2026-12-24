@@ -306,15 +306,25 @@ def relaxed_scan(name, values, frozen):
     """Optimize the dimer at each value with one coordinate frozen. Returns energies and structures.
 
     name is "distance" or "angle"; frozen is the Psi4 option that holds that coordinate.
+    When the molecules are far apart the energy is almost flat, and the optimizer may never settle.
+    If that happens the point is repeated with looser limits (at HF/6-31G* this changes its energy by about 0.2 kJ/mol).
     """
+    ways = [{}, {"g_convergence": "gau_loose"}]     # the second stops sooner: a little less exact
     energies, structures = [], []
     for value in values:
-        ph.reset_psi4() # start fresh
-        ph.new_output(_now.output_dir / f"{name}_{value:.2f}.out")
-        psi4.set_options({"frag_mode": "single", "geom_maxiter": 100})
-        psi4.set_options(frozen)
-        mol = make_dimer(**{name: value})
-        energies.append(psi4.optimize(_now.theory, molecule=mol))
+        for way in ways:
+            ph.reset_psi4() # start fresh
+            ph.new_output(_now.output_dir / f"{name}_{value:.2f}.out")
+            psi4.set_options({"frag_mode": "single", "geom_maxiter": 100})
+            psi4.set_options({**frozen, **way})
+            mol = make_dimer(**{name: value})
+            try:
+                energies.append(psi4.optimize(_now.theory, molecule=mol))
+                break
+            except (psi4.OptimizationConvergenceError, psi4.SCFConvergenceError):
+                if way is ways[-1]:
+                    raise
+                print(f"{name} {value:.2f}: the optimization did not settle, so it is repeated with looser limits.")
         structures.append(lay_flat(coordinates(mol)))
     return energies, structures
 
@@ -342,6 +352,37 @@ def sideways_scan(angles, dimer):
         xyz, last = lay_flat(coordinates(mol)), value
         structures.append(xyz)
     return energies, structures
+
+
+def proton_transfer_scan(distances, dimer):
+    """Stretch the donor's shared O–H bond, and optimize the rest of the dimer at each O–H distance (Å).
+
+    The shared H is pushed towards the acceptor, which moves out of its way and finally keeps it.
+    O, H and O stay on a line (the x axis). Without this, a hydroxide ion can swing around and take
+    a different H from the hydronium ion, and the scan ends in an ordinary water dimer again.
+    distances can be in any order: the scan works outward from the optimized dimer, and then inward,
+    and each optimization starts from the structure before it. Returns energies and structures.
+    """
+    start = straighten(dimer)
+    r_opt = distance(dimer, 1, 2)
+    outward = sorted(r for r in distances if r >= r_opt)
+    inward = sorted((r for r in distances if r < r_opt), reverse=True)
+    found = {}
+    for values in (outward, inward):
+        xyz = start
+        for r in values:
+            ph.reset_psi4() # start fresh
+            ph.new_output(_now.output_dir / f"proton_{r:.2f}.out")
+            guess = xyz.copy()
+            guess[1] = [r, 0, 0]                                    # the donor O is at the origin
+            guess[3:, 0] += max(0, r + 0.98 - guess[3, 0])          # keep the acceptor O at least 0.98 Å from H
+            psi4.set_options({"frag_mode": "single", "geom_maxiter": 100, "opt_coordinates": "cartesian",
+                              "frozen_cartesian": "1 xyz 2 xyz 4 yz"})
+            mol = to_molecule(guess, fixed=True)
+            energy = psi4.optimize(_now.theory, molecule=mol)
+            xyz = coordinates(mol)
+            found[r] = energy, xyz
+    return [found[r][0] for r in distances], [found[r][1] for r in distances]
 
 
 def gas_energies(structures, filename):
@@ -426,6 +467,25 @@ def separate_in_solvent():
         E_water, = solvent_energies([optimized_dimer().water], "water_solvent.out")
         save("water_solvent.json", separate=2 * E_water)
     return load("water_solvent.json").separate
+
+
+def separate_ions():
+    """The energy (hartree) of a hydroxide ion and a hydronium ion that are far apart, at this level of theory.
+
+    Returns .gas, and .solvent with each ion in the solvent model. The shapes are optimized in the gas phase."""
+    if not (_now.data_dir / "ions.json").exists():
+        gas, ions = 0, []
+        for name, atoms in [("hydroxide", "-1 1\nO\nH 1 0.97"),
+                            ("hydronium", "1 1\nO\nH 1 0.98\nH 1 0.98 2 112\nH 1 0.98 2 112 3 130")]:
+            ph.reset_psi4() # start fresh
+            ph.new_output(_now.output_dir / f"{name}.out")
+            ion = psi4.geometry(atoms + "\nsymmetry c1\n")
+            gas += psi4.optimize(_now.theory, molecule=ion)
+            ions.append(ion)
+        with in_solvent("ions_solvent.out", area=0.1):
+            solvent = sum(psi4.energy(_now.theory, molecule=ion) for ion in ions)
+        save("ions.json", gas=gas, solvent=solvent)
+    return load("ions.json")
 
 
 # ------------------------------------------------------------------ pictures
