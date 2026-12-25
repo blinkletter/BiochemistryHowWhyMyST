@@ -354,6 +354,32 @@ def sideways_scan(angles, dimer):
     return energies, structures
 
 
+def potential_surfaces(structures, spacing=0.6):
+    """The electron density and the electrostatic potential around each structure in the gas phase, packed small.
+
+    They come from a Hartree-Fock calculation with the basis set of the current level of theory: a Psi4 energy
+    calculation at the MP2 level also gives Hartree-Fock densities. spacing is the distance (bohr) between grid
+    points. Returns a list to save, for show_dimers(surfaces=...).
+    """
+    cubes = _now.output_dir / "cubes"
+    cubes.mkdir(exist_ok=True)
+    basis = _now.theory.split("/")[1]
+    ph.reset_psi4() # start fresh
+    ph.new_output(_now.output_dir / "surfaces.out")
+    psi4.set_options({
+        "cubeprop_tasks": ["density", "esp"],   # total density (Dt.cube) and ESP (ESP.cube)
+        "cubeprop_filepath": str(cubes),
+        "cubic_grid_spacing": [spacing] * 3,    # bohr between grid points
+        "cubic_grid_overage": [4.5] * 3,        # bohr of space around the molecules
+    })
+    surfaces = []
+    for xyz in structures:
+        _, wfn = psi4.energy(f"HF/{basis}", molecule=to_molecule(xyz, fixed=True), return_wfn=True)
+        psi4.cubeprop(wfn)                      # these files are written over for the next structure
+        surfaces.append(ph.pack_surface(cubes / "Dt.cube", cubes / "ESP.cube"))
+    return surfaces
+
+
 def proton_transfer_scan(distances, dimer):
     """Stretch the donor's shared O–H bond, and optimize the rest of the dimer at each O–H distance (Å).
 
@@ -501,7 +527,7 @@ def show_figure(fig, alt):
 def show_dimers(structures, labels, **options):
     """A viewer with a slider that steps through the structures, with the hydrogen bond as a dashed line.
 
-    options are passed on to ph.show_scan (interval, start, zoom, turn ...).
+    options are passed on to ph.show_scan (interval, start, zoom, turn, surfaces ...).
     """
     frames = ph.scan_to_xyz([to_xyz(xyz) for xyz in structures], labels, align=False)
     ph.show_scan(frames, **{"interval": 150, "width": 550, "rotate_only": True, "dashed": (2, 4), **options})

@@ -11,7 +11,9 @@ Static isosurfaces use scikit-image (``skimage.measure.marching_cubes``).
 """
 
 from pathlib import Path
+import base64
 import json
+import zlib
 
 import numpy as np
 import matplotlib.pyplot as plt
@@ -144,6 +146,97 @@ def isosurface(cube, isoval):
     verts, faces, _, _ = marching_cubes(data, level=isoval)       # verts in grid-index units
     verts = cube["origin"] + verts @ cube["axes"]
     return verts[faces]
+
+
+# A packed surface keeps two values for each grid point, one byte each: the density, as log10(density), and
+# the electrostatic potential. A byte holds 0 to 255, spread over these ranges:
+LOG_DENSITY = (-4.7, -0.7)      # log10 of the density in e/bohr³: 0.00002 to 0.2
+POTENTIAL = (-0.2, 0.2)         # hartree/e
+
+
+def _to_bytes(values, limits):
+    """Values as whole numbers from 0 (the lower limit or less) to 255 (the upper limit or more)."""
+    low, high = limits
+    return np.clip(np.round((values - low) / (high - low) * 255), 0, 255).astype(np.uint8)
+
+
+def pack_surface(density_cube, esp_cube):
+    """Squeeze a density cube file and an ESP cube file into a small dict, for show_scan(surfaces=...).
+
+    A pair of cube files is about 25 times larger. The potential is kept only near the surface of the molecule."""
+    density, esp = read_cube(density_cube), read_cube(esp_cube)
+    rho = np.maximum(density["data"], 1e-12)
+    near = (rho > 1e-4) & (rho < 0.06)
+    data = _to_bytes(np.log10(rho), LOG_DENSITY).tobytes()
+    data += _to_bytes(np.where(near, esp["data"], 0), POTENTIAL).tobytes()
+    return {"size": list(rho.shape), "origin": [round(float(x), 4) for x in density["origin"]],
+            "step": [round(float(x), 5) for x in np.diag(density["axes"])],
+            "data": base64.b64encode(zlib.compress(data, 9)).decode()}
+
+
+def _surface_script(surfaces, isoval, esp_range, opacity, smoothness):
+    """JavaScript for show_scan: drawSurface(viewer, k) draws the packed surface of frame k."""
+    def code(x, limits):
+        return (x - limits[0]) / (limits[1] - limits[0]) * 255          # the scale used by _to_bytes
+    style = {"isoval": code(np.log10(isoval), LOG_DENSITY), "smoothness": smoothness, "opacity": opacity}
+    scheme = {"gradient": "rwb", "min": code(-esp_range, POTENTIAL), "max": code(esp_range, POTENTIAL)}
+    return f"""
+  var surfaces = {json.dumps(list(surfaces), separators=(",", ":"))};
+  var volumes = [], surface = null, wanted = 0;
+
+  // One grid as 3Dmol volume data, with an extra point halfway between each pair of neighbours. 3Dmol does not
+  // interpolate: on the coarse grid itself the surface would have steps and the colours would have patches.
+  function volume(s, bytes) {{
+    var n = s.size, m = n.map(function(x) {{ return 2 * x - 1; }}), data = new Float32Array(m[0] * m[1] * m[2]), i = 0;
+    for (var x = 0; x < m[0]; x++) for (var y = 0; y < m[1]; y++) for (var z = 0; z < m[2]; z++) {{
+      var sum = 0;
+      for (var c = 0; c < 8; c++)                                  // the average of the grid points around it
+        sum += bytes[(((x + (c & 1)) >> 1) * n[1] + ((y + (c >> 1 & 1)) >> 1)) * n[2] + ((z + (c >> 2)) >> 1)];
+      data[i++] = sum / 8;
+    }}
+    var v = new $3Dmol.VolumeData("", "");
+    v.size = {{x: m[0], y: m[1], z: m[2]}};
+    v.origin = new $3Dmol.Vector3(s.origin[0], s.origin[1], s.origin[2]);
+    v.unit = new $3Dmol.Vector3(s.step[0] / 2, s.step[1] / 2, s.step[2] / 2);
+    v.data = data;
+    v.getVal = function(x, y, z) {{                                // 3Dmol reads the colours with this: interpolate here too
+      var p = [(x - v.origin.x) / v.unit.x, (y - v.origin.y) / v.unit.y, (z - v.origin.z) / v.unit.z];
+      var a = p.map(function(q, j) {{ return Math.max(0, Math.min(m[j] - 2, Math.floor(q))); }}), sum = 0;
+      for (var c = 0; c < 8; c++) {{
+        var d = [c & 1, c >> 1 & 1, c >> 2], weight = 1;
+        for (var j = 0; j < 3; j++) weight *= d[j] ? p[j] - a[j] : 1 - p[j] + a[j];
+        sum += weight * data[((a[0] + d[0]) * m[1] + a[1] + d[1]) * m[2] + a[2] + d[2]];
+      }}
+      return sum;
+    }};
+    return v;
+  }}
+
+  // Unpack the two grids of frame k, the first time that they are needed
+  function unpack(k) {{
+    if (!volumes[k]) {{
+      var s = surfaces[k], packed = Uint8Array.from(atob(s.data), function(c) {{ return c.charCodeAt(0); }});
+      var stream = new Blob([packed]).stream().pipeThrough(new DecompressionStream("deflate"));
+      volumes[k] = new Response(stream).arrayBuffer().then(function(buffer) {{
+        var half = buffer.byteLength / 2;
+        return [volume(s, new Uint8Array(buffer, 0, half)), volume(s, new Uint8Array(buffer, half))];
+      }});
+    }}
+    return volumes[k];
+  }}
+
+  function drawSurface(viewer, k) {{
+    wanted = k;
+    return unpack(k).then(function(v) {{
+      if (k !== wanted) return;                                    // the slider has already moved on
+      var style = {json.dumps(style)};
+      style.voldata = v[1]; style.volscheme = {json.dumps(scheme)};
+      if (surface) viewer.removeShape(surface);
+      surface = viewer.addIsosurface(v[0], style);
+      viewer.render();
+    }});
+  }}
+"""
 
 
 # ------------------------------------------------------------------ public helpers
@@ -350,7 +443,7 @@ def scan_to_xyz(structures, labels=None, align=None):
 
 def show_scan(xyz_text, labels=None, interactive=True, interval=300, start=0,
               width=600, height=300, nshow=5, rotate_only=False, zoom=1.0, turn=None,
-              dashed=None, **view):
+              dashed=None, surfaces=None, isoval=0.002, esp_range=0.05, opacity=0.8, smoothness=5, **view):
     """A multi-frame XYZ string as a py3Dmol viewer with a scrubber bar and a play button.
 
     labels:   text shown beside the slider for each frame (defaults to the XYZ comment lines).
@@ -365,6 +458,10 @@ def show_scan(xyz_text, labels=None, interactive=True, interval=300, start=0,
     dashed:   a pair of atom numbers (counting from 1), or a list of pairs, to join with a gray
               dashed line that follows the atoms from frame to frame, such as a hydrogen bond.
               Example: dashed=(2, 4)
+    surfaces: a packed surface for each frame (see pack_surface), drawn where the electron density is isoval
+              (e/bohr³) and coloured by the electrostatic potential, from red at -esp_range to blue at
+              +esp_range (hartree/e). opacity: 1 = solid; smoothness: 1 = little, 10 = a lot.
+              The starting view then fits the longest frame.
     The controls are plain JavaScript, so they also work in the static web book and on Colab.
     interactive=False draws a static strip of nshow frames instead (see show_frames);
     zoom, turn and dashed apply only to the interactive viewer.
@@ -381,6 +478,14 @@ def show_scan(xyz_text, labels=None, interactive=True, interval=300, start=0,
     v.setStyle({"stick": {"radius": 0.05}, "sphere": {"scale": 0.15}})     # thinner bonds (default is 0.25)
     v.setBackgroundColor("#ffffff")
     v.zoomTo()
+    surface_script = draw_surface = ""
+    begin = f"show({start});"
+    if surfaces is not None:
+        surface_script = _surface_script(surfaces, isoval, esp_range, opacity, smoothness)
+        draw_surface = "\n      drawSurface(viewer, k);"
+        sizes = [np.ptp(xyz, axis=0).max() for _, _, xyz in _xyz_frames(xyz_text)]
+        begin = (f"Promise.resolve(viewer.setFrame({int(np.argmax(sizes))})).then(function() {{ "      # fit the longest frame
+                 f"viewer.zoomTo(); viewer.zoom({zoom}); show({start}); }});")
     if turn is not None:                  # starting viewing angle
         if isinstance(turn[0], (int, float)):
             turn = [turn]                 # a single (degrees, axis) pair
@@ -418,7 +523,7 @@ def show_scan(xyz_text, labels=None, interactive=True, interval=300, start=0,
   var slider = document.getElementById("slider_{uid}");
   var label  = document.getElementById("label_{uid}");
   var button = document.getElementById("play_{uid}");
-  var timer  = null;{dash_list}
+  var timer  = null;{dash_list}{surface_script}
 
   // Wait for py3Dmol's viewer: newer py3Dmol has a promise, older only a global variable
   function whenReady(callback) {{
@@ -433,7 +538,7 @@ def show_scan(xyz_text, labels=None, interactive=True, interval=300, start=0,
   whenReady(function(viewer) {{
     function show(k) {{
       slider.value = k;
-      label.textContent = labels[k];{draw_dashes}
+      label.textContent = labels[k];{draw_dashes}{draw_surface}
       Promise.resolve(viewer.setFrame(k)).then(function() {{ viewer.render(); }});
     }}
     function stop() {{ clearInterval(timer); timer = null; button.textContent = "Play"; }}
@@ -449,7 +554,7 @@ def show_scan(xyz_text, labels=None, interactive=True, interval=300, start=0,
         show(k);
       }}, {interval});
     }});
-    show({start});
+    {begin}
   }});
 }})();
 </script>
@@ -457,6 +562,9 @@ def show_scan(xyz_text, labels=None, interactive=True, interval=300, start=0,
     html = viewer_html + controls
     if rotate_only:
         html += _lock_script(uid)         # block zoom and pan on this viewer
+    if surfaces is not None:              # large, so store it once: this type works in all of them too
+        IPython.display.publish_display_data({"text/html": html}, metadata={})
+        return
     # Same output types py3Dmol uses, so it renders in Jupyter, JupyterLab, Colab and MyST
     IPython.display.publish_display_data({"application/3dmoljs_load.v0": html, "text/html": html},
                                          metadata={})
