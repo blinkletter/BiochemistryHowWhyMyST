@@ -119,3 +119,9 @@ TODO
 ## Questions
 
 TODO
+
+% ---- PDF only: everything after this is lettered as an appendix (A, B, ...).
+% Keep this block at the very end of the LAST main-matter chapter. Invisible on the web.
+```{raw:latex}
+\appendix
+```

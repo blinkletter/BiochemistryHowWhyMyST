@@ -20,9 +20,14 @@ import io
 import json
 
 import numpy as np
+import matplotlib
 import matplotlib.pyplot as plt
 import psi4
+import py3Dmol
+from scipy.interpolate import RectBivariateSpline
+from scipy.ndimage import map_coordinates
 from scipy.optimize import minimize_scalar
+from scipy.spatial.transform import Rotation
 from IPython.display import display
 
 import psi4_helpers as ph
@@ -217,6 +222,18 @@ def hydrogen_dimer(psi, dimer):
     return new
 
 
+def acceptor_dimer(phi, psi, dimer):
+    """Coordinates (Å) of a dimer with a straight hydrogen bond, moved phi degrees between the acceptor's H's and psi towards one.
+
+    Combines lonepair_dimer (psi = 0) and hydrogen_dimer (phi = 0). The donor starts on the C2 axis and makes one
+    turn around the acceptor O, in the direction set by the two angles. The size of the turn, sqrt(phi² + psi²),
+    is the angle between the hydrogen bond and the C2 axis."""
+    new = lonepair_dimer(0, dimer)
+    turn = Rotation.from_rotvec([psi, 0, -phi], degrees=True)      # +y moves towards +x (phi) and +z (psi)
+    new[:3] = turn.apply(new[:3])
+    return new
+
+
 def turn_donor(xyz, turn):
     """Turn the donor's free H about the line of the hydrogen bond by this many degrees."""
     turn = np.radians(turn)
@@ -380,6 +397,58 @@ def potential_surfaces(structures, spacing=0.6):
     return surfaces
 
 
+def atomic_charges(structures, filename):
+    """The charge on each atom (in units of e) of each structure in the gas phase, one row for each structure.
+
+    An atom in a molecule has no exact charge: the electrons have to be shared out by some rule. This is the
+    MBIS method (minimal basis iterative stockholder). The older Mulliken and Löwdin methods fail with the large,
+    diffuse basis sets that are used here. The calculation is a gradient, and not just an energy, because
+    that is how Psi4 finds the electron density at the MP2 level. Nothing is optimized.
+    """
+    ph.reset_psi4() # start fresh
+    ph.new_output(_now.output_dir / filename)
+    charges = []
+    for xyz in structures:
+        _, wfn = psi4.gradient(_now.theory, molecule=to_molecule(xyz, fixed=True), return_wfn=True)
+        psi4.oeprop(wfn, "MBIS_CHARGES")
+        charges.append(np.array(wfn.variable("MBIS CHARGES")).ravel())
+    return charges
+
+
+def surface_radii(water, theory, thetas, azimuths, isoval=0.002):
+    """The distance (Å) from the O atom to the surface of one water molecule, in many directions.
+
+    water: coordinates with the O atom first, at the origin, and the C2 axis along y. The surface is where the
+    electron density is isoval (e/bohr³). theta is the angle from the C2 axis (+y), and azimuth is the direction of
+    the turn, from +x towards +z, both in degrees. Returns one row for each theta."""
+    cubes = _now.output_dir / "cubes"
+    cubes.mkdir(exist_ok=True)
+    ph.reset_psi4() # start fresh
+    ph.new_output(_now.output_dir / "water_surface.out")
+    psi4.set_options({"cubeprop_tasks": ["density"], "cubeprop_filepath": str(cubes),
+                      "cubic_grid_spacing": [0.2] * 3, "cubic_grid_overage": [4.5] * 3})
+    mol = psi4.geometry("0 1\n" + "\n".join(to_xyz(water).splitlines()[2:])
+                        + "\nsymmetry c1\nno_com\nno_reorient\n")
+    _, wfn = psi4.energy(theory, molecule=mol, return_wfn=True)
+    psi4.cubeprop(wfn)
+    cube = ph.read_cube(cubes / "Dt.cube")
+    log_density = np.log(np.maximum(cube["data"], 1e-12))
+    r = np.arange(0.8, 2.6, 0.005)                                  # points along each direction
+    out = directions(*np.meshgrid(thetas, azimuths, indexing="ij"))
+    places = (out[..., None, :] * r[:, None] - cube["origin"]) / np.diag(cube["axes"])
+    along = map_coordinates(log_density, np.moveaxis(places, -1, 0), order=3, cval=-30)     # outside the grid: almost no density
+    last = along.shape[-1] - 1 - np.argmax(along[..., ::-1] > np.log(isoval), axis=-1)     # the last point inside
+    inside = np.take_along_axis(along, last[..., None], -1)[..., 0]
+    outside = np.take_along_axis(along, last[..., None] + 1, -1)[..., 0]
+    return r[last] + 0.005 * (inside - np.log(isoval)) / (inside - outside)
+
+
+def directions(theta, azimuth):
+    """Unit vectors theta degrees from the C2 axis (+y). azimuth is 0 towards +x and 90 towards +z."""
+    t, a = np.radians(theta), np.radians(azimuth)
+    return np.stack([np.sin(t) * np.cos(a), np.cos(t), np.sin(t) * np.sin(a)], axis=-1)
+
+
 def proton_transfer_scan(distances, dimer):
     """Stretch the donor's shared O–H bond, and optimize the rest of the dimer at each O–H distance (Å).
 
@@ -482,6 +551,11 @@ def optimize_distance_in_solvent(structures, filename, step=0.2, longest=4.6):
             R = min(tried, key=tried.get)
             minimize_scalar(energy, bounds=(R - step, R + step), method="bounded", options={"xatol": 0.01})
             R = min(tried, key=tried.get)
+            # Even with small tiles the energy can still jump at one distance. A real energy cannot fall by
+            # 0.5 kJ/mol within 0.02 Å on both sides, so leave out a distance that does, and take the next lowest.
+            while (min(energy(R - 0.02), energy(R + 0.02)) - tried[R]) * HtoKJ > 0.5:
+                del tried[R]
+                R = min(tried, key=tried.get)
             energies.append(tried[R])
             best.append(set_distance(xyz, R))
     return energies, best
@@ -531,3 +605,95 @@ def show_dimers(structures, labels, **options):
     """
     frames = ph.scan_to_xyz([to_xyz(xyz) for xyz in structures], labels, align=False)
     ph.show_scan(frames, **{"interval": 150, "width": 550, "rotate_only": True, "dashed": (2, 4), **options})
+
+
+def show_map_on_surface(water, thetas, azimuths, radii, energy, reach, levels, special=None, spot=None,
+                        cmap="Blues_r", label="", opacity=0.9, turn=(), zoom=1.3, width=600, height=350):
+    """One water molecule inside its surface, which is coloured by a map of energies around its O atom.
+
+    water, thetas, azimuths, radii: the molecule and its surface (see surface_radii).
+    energy: a function of two arrays of angles, energy(between, towards). It is used only for angles up to
+            reach = (between, towards) on either side of the C2 axis. The rest of the surface is gray.
+    levels: energies for the thin contour lines; the first and last are also the ends of the colour scale.
+    special: one more energy, drawn as a thick line. spot: a pair of angles to mark with a white ball.
+    """
+    radius = RectBivariateSpline(thetas, azimuths, radii)
+    colours = plt.get_cmap(cmap)
+
+    def point(theta, azimuth, lift=0.0):
+        """Points on the surface, turned so that the molecule stands in the plane of the screen with its H's down."""
+        azimuth = np.mod(azimuth, 360)
+        xyz = directions(theta, azimuth) * (radius(theta, azimuth, grid=False) + lift)[..., None]
+        return xyz[..., [2, 1, 0]] * [1, 1, -1]
+
+    def on_map(between, towards, lift=0.0):
+        """Points on the surface for pairs of angles on the map."""
+        return point(np.hypot(between, towards), np.degrees(np.arctan2(towards, between)), lift)
+
+    def dicts(points):
+        return [dict(zip("xyz", p)) for p in np.round(points, 3).tolist()]
+
+    def add_mesh(view, theta, azimuth, colour):
+        """Add a sheet of triangles through a table of points on the surface."""
+        rows, cols = theta.shape
+        i = (np.arange(rows - 1)[:, None] * cols + np.arange(cols - 1)).ravel()
+        faces = np.concatenate([np.stack([i, i + 1, i + cols], 1), np.stack([i + 1, i + cols + 1, i + cols], 1)])
+        points = point(theta, azimuth)
+        # the direction that the surface faces at each point, from the slope along the rows and the columns
+        d = 0.5
+        a = point(np.clip(theta + d, 0, 180), azimuth) - point(np.clip(theta - d, 0, 180), azimuth)
+        t = np.clip(theta, 1, 179)
+        b = point(t, azimuth + d) - point(t, azimuth - d)
+        normal = np.cross(b, a)
+        normal /= np.linalg.norm(normal, axis=-1, keepdims=True)
+        normal *= np.sign(np.sum(normal * points, axis=-1, keepdims=True))      # outwards
+        view.addCustom({"vertexArr": dicts(points.reshape(-1, 3)), "normalArr": dicts(normal.reshape(-1, 3)),
+                        "faceArr": faces.ravel().tolist(), "color": colour, "opacity": opacity})
+
+    view = py3Dmol.view(width=width, height=height)
+    view.addModel(to_xyz(water[:, [2, 1, 0]] * [1, 1, -1]), "xyz")
+    view.setStyle({"stick": {"radius": 0.05}, "sphere": {"scale": 0.15}})
+
+    # The part of the surface that is on the map, coloured, and the rest of it, gray
+    corner = np.degrees(np.arctan2(reach[1], reach[0]))
+    azimuth = np.unique(np.concatenate([np.arange(0, 361, 5.0), [corner, 180 - corner, 180 + corner, 360 - corner]]))
+    cosine, sine = np.abs(np.cos(np.radians(azimuth))), np.abs(np.sin(np.radians(azimuth)))
+    edge = 1 / np.maximum(cosine / reach[0], sine / reach[1])       # the last angle on the map in each direction
+    part = np.linspace(0, 1, 31)[:, None]
+    theta, a = part * edge, np.broadcast_to(azimuth, (31, len(azimuth)))
+    E = energy(theta * np.cos(np.radians(a)), theta * np.sin(np.radians(a)))
+    rgb = np.round(255 * colours((E - levels[0]) / (levels[-1] - levels[0]))[..., :3]).astype(int)
+    add_mesh(view, theta, a, (rgb @ [65536, 256, 1]).ravel().tolist())
+    part = np.linspace(0, 1, 13)[:, None]
+    add_mesh(view, edge + part * (180 - edge), np.broadcast_to(azimuth, (13, len(azimuth))), "#b8b8b8")
+
+    # Contour lines, from a flat contour plot that is not shown
+    b, t = np.linspace(-reach[0], reach[0], 121), np.linspace(-reach[1], reach[1], 91)
+    grid = energy(*np.meshgrid(b, t))
+    fig, ax = plt.subplots()
+    for level, thick in [(x, 0.006) for x in levels[1:-1]] + ([(special, 0.018)] if special is not None else []):
+        for line in ax.contour(b, t, grid, levels=[level]).allsegs[0]:
+            line = line[np.unique(np.r_[0:len(line):3, len(line) - 1])]
+            view.addCurve({"points": dicts(on_map(*line.T, lift=0.004)), "radius": thick, "color": "black",
+                           "smooth": 1})
+    plt.close(fig)
+    if spot is not None:
+        view.addSphere({"center": dicts(on_map(*np.array([spot], float).T, lift=0.03))[0], "radius": 0.07, "color": "white"})
+
+    view.setBackgroundColor("#ffffff")
+    view.zoomTo()
+    for degrees, axis in turn:
+        view.rotate(degrees, axis)
+    view.zoom(zoom)
+    html = view.write_html()                    # this also sets view.uniqueid
+    stops = ", ".join(matplotlib.colors.to_hex(colours(x)) for x in np.linspace(0, 1, 9))
+    html += f"""
+<div style="width:{width}px; font-family:sans-serif; font-size:13px; display:flex; align-items:center;
+     justify-content:center; gap:8px; margin-top:4px;">
+  <span>{levels[0]:.0f}</span>
+  <span style="width:180px; height:12px; background:linear-gradient(to right, {stops}); border:1px solid #888;"></span>
+  <span>{levels[-1]:.0f} {label}</span>
+  <span style="width:12px; height:12px; background:#b8b8b8; border:1px solid #888; margin-left:16px;"></span>
+  <span>not on the map</span>
+</div>""".replace("−", "-") + ph._lock_script(view.uniqueid)         # readers can rotate but not zoom or pan
+    display({"text/html": html}, raw=True)

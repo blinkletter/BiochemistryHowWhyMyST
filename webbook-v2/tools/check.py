@@ -190,11 +190,12 @@ for page in pages:
 # ---- numbering: one chapter prefix per folder, reset once per chapter ------
 # The toc order decides which page is the landing page: the first page of a
 # folder must reset the counters (start: 1), later pages must not.
-# A chapter's notebooks/ folder belongs to the chapter, not a chapter of its own.
+# A chapter's notebooks/ folder, and any folder inside it, belongs to the chapter,
+# not a chapter of its own.
 toc_pages = [ROOT / f for f in toc_files if f.startswith(("chapters/", "appendix/"))]
 folders = {}
 for p in toc_pages:
-    chapter = p.parent.parent if p.parent.name == "notebooks" else p.parent
+    chapter = next((f.parent for f in p.parents if f.name == "notebooks"), p.parent)
     folders.setdefault(chapter, []).append(p)
 for folder, plist in folders.items():
     prefixes = {}

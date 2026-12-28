@@ -10,6 +10,10 @@ Use the repository's environment in `.venv/` (Python 3.13, matching Google Colab
 
 If `.venv/` is missing, run `tools/setup-env.sh`. See `ENV.md`.
 
+## Psi4 calculations
+
+Never use more than four processor cores for Psi4 calculations. This is the total for everything that is running at the same time: one calculation with 4 threads, or up to four calculations with 1 thread each (`psi4.set_num_threads(1)` and `OMP_NUM_THREADS=1`). It applies to notebooks, helper files and scratch scripts.
+
 ## Where notebooks and their files go
 
 A chapter's Jupyter notebooks (`.ipynb`) go in a `notebooks/` folder inside the chapter folder, for example `webbook-v2/chapters/frontmatter/notebooks/frontmatter-trypsin.ipynb`. The chapter's `.md` pages stay in the chapter folder itself.
