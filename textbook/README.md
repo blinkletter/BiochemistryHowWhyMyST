@@ -41,7 +41,7 @@ that chapter. References into other chapters keep the values from the last full 
 | `graphics/<slug>/` | Figures, one folder per chapter (paths are relative to `graphics/`) |
 | `back/bibliography.tex` | Book-wide alphabetical bibliography (back matter) |
 | `tools/checkbib.py` | Checks the `.bib` files (see *Checking the `.bib` files*) |
-| `refs/` | Source PDFs and publisher `.ris` files collected while writing (PDFs are git-ignored) |
+| `refs/` | Source PDFs and publisher `.ris` files collected while writing (the whole folder is git-ignored) |
 | `attic/` | Files no longer used by the build (old class/styles, cut text) |
 | `tufte-book.cls`, `tufte-common.def` | Local copy of tufte-latex, **with one patch** (see below) |
 
