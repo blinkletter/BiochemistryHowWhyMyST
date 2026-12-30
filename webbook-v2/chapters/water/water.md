@@ -88,8 +88,8 @@ We can calculate the heat of a reaction (in gas-phase standard state: one atmosp
 :align: center
 
 * - **Reaction**
-  - ${\Delta H_f^\circ\;\rm{ (kJ/mol)}}$
-  - ${S^\circ\ \rm{ (J/mol\; K)}}$
+  - ${\Delta H_f^\circ\;\text{ (kJ/mol)}}$
+  - ${S^\circ\ \text{ (J/mol\; K)}}$
 * - $\ce{H2O}$
   - $-241.8$
   - $188.8$
@@ -115,7 +115,7 @@ We can calculate the heat of a reaction (in gas-phase standard state: one atmosp
  \begin{align}
  \Delta H_c^\circ &= (-393.5 + 2\cdot(-241.8) ) - (-74.6 + 2\cdot 0) \\
  \Delta H_c^\circ &= -877.1 - (-74.6) \\
- \Delta H_c^\circ &= -802.5 \rm{ kJ/mol}
+ \Delta H_c^\circ &= -802.5 \text{ kJ/mol}
  \end{align}
 
  [More calculations and data sources](#sec-water-molecule-thermochem-notebook) are detailed in a workbook.
@@ -236,15 +236,15 @@ The $sp^3$ orbitals for the lone pairs align with observed interactions of water
 :::{warning} {sc}`Danger: Hybrid orbitals do not exist`
 :label: warning-water-methane-hybrid-orbitals
 :class: dropdown
-As explained in [Chapter {number}](#sec-molecules-hao), hydrid atomic orbitals are versions of the atomic orbitals that align with observed bond angles. They are not the set of true atomic orbital, but they are a more convenient set. the localized bonding molecular orbitals one can construct using pairs of hybrid atomic orbitals are often easier to interpret visually. Like VSEPR theory, hydrid orbitals work when they work. When they fail to predict observations we can easily return to using the actual orbitals. 
+As explained previously, [hydrid atomic orbitals](#sec-molecules-hao) are calculated versions of the atomic orbitals that align with observed bond angles. They are not the set of true atomic orbital, but they are a more convenient set. The localized bonding molecular orbitals that one can construct using pairs of hybrid atomic orbitals are easier to interpret visually. Like VSEPR theory, hydrid orbitals work when they work. When they fail to predict observations, we can easily return to using the actual orbitals. 
 
 VSEPR theory and the concept of hybrid orbitals ($sp$, $sp^2$ and $sp^3$) enable hand-waving arguments that are qualitatively accurate and often give better insight into structure and reactivity compared to the actual molecular orbital system. These tools are not reliable past the second row of the periodic table, but biochemistry stays very close to the surface of that table. You will find that we do not need to consider more sophisticated theory in 99% of examples in this course. 
 
-I have stated already that I will use bad analogies throughout this book. VSEPR and hybrid atomic orbitals are some great examples of bad analogies that have proved themselves to be effective and useful in interpreting and teaching structure and reactivity. The depths will always be there for those of you who seek the truth, and you will find the gurus who can lead you when you are ready to take the dive.
+I have stated already that I will use bad analogies throughout this book. VSEPR and hybrid atomic orbitals are some great examples of bad analogies that have proved themselves to be effective and useful in interpreting and teaching structure and reactivity. The depths will always be there for those of you who seek the truth, and you will find the gurus who can lead you when you are ready to take that dive.
 :::
 
 (sec-water-molecule-intermolecular)=
-### Intermolecular Forces
+## Intermolecular Forces
 
 Within any condensed group of molecules, like liquid water or liquid methane, there will exist forces between the molecules. There is a repulsion between the electrons that define the bonds and lone pairs in the molecules. Molecules will "bounce off" each other and the average distance that this occurs at defines what we call the Van der Waals surface of a molecule. But molecules in the liquid or solid state are also attracted to each other by a set of attractive forces.
 
@@ -257,6 +257,7 @@ You can also [review intermolecular forces](https://openstax.org/books/organic-c
 
 These forces are listed below.
 
+(sec-water-intermolecular-listofforces)=
 Dispersion forces
 : Also known as Van der Waals interactions. This is a very weak force that exists between any molecules as they approach one another. It is the result of weak electrostatic attraction of the electrons in one molecule to the nuclei in another. 
 
@@ -276,34 +277,166 @@ There is one more very important "force" to introduce here: the hydrophobic effe
 The hydrophobic effect
 : This is not an intermolecular force; it is a statistical effect. We will discuss this in more detail soon. As we will see, the hydrophobic effect is driven by the material nature of water. This effect is perhaps the most important driver of protein folding, and proteins are the central molecules in living chemistry. This is another reason why I believe that we will never find living chemistry outside of water. 
 
+(sec-water-molecule-comparewater)=
+### Comparing Water and Methane
+
+Water has a molecular weight of 18&nbsp;g/mol; methane is 18&nbsp;g/mol. Both are small molecules. We might predict that they would have similar bulk properties but we know that they are very different. 
+
+:::{list-table} **Physical properties of water and methane**. Melting and boiling points are at 1 atm, and heats of vaporization are at the boiling point. Liquid water is at 25 °C. Liquid methane is at its boiling point, because it is a gas at 25 °C.
+:label: tab-water-methane-properties
+:align: center
+
+* - **Property**
+  - **Water,** $\ce{H2O}$
+  - **Methane,** $\ce{CH4}$
+* - Molar mass (g/mol)
+  - $18.02$
+  - $16.04$
+* - Melting point (°C)
+  - $0.0$
+  - $-182.5$
+* - Boiling point (°C)
+  - $100.0$
+  - $-161.5$
+* - Heat of fusion (kJ/mol)
+  - $6.01$
+  - $0.94$
+* - Heat of vaporization (kJ/mol)
+  - $40.7$
+  - $8.2$
+* - Density of the liquid (g/mL)
+  - $1.00$
+  - $0.42$
+* - Dipole moment (D)
+  - $1.85$
+  - $0$
+* - Dielectric constant of the liquid
+  - $78$
+  - $1.7$
+:::
+
+
+ The large differences in melting point and boiling point indcicate that, despite the similar mass and size, methane is very different than water. The reason for this observation is the difference in the intermolcular forces available.
+
+ Methane has a very low melting and boiling point. The forces between methane molecules are very weak and it is a gas in the standard state (1 atm, 25°C). The forces between water molecules are much stronger; its boiling point is 260°C higher than for methane. The intermolecular forces also hold water molecules closer together as evidenced by the much higher density of water compared to methane in the liquid state.
+
+ Let us catalog the contributions of the forces [listed above](#sec-water-intermolecular-listofforces).
+
+ Dispersion forces
+: All molecules will have dispersion forces between them. Both water and methane have similar sizes and so have similar attraction due to dispersion. Dispersion forces are weak. This is the only intramolecular force present in methane and we see that methane is a gas and water is a liquid in the standard state.
+
+Dipole interactions
+: Methane is not polar, and water is very polar. We see that water has a dipole moment of 1.85&nbsp;debye and methane has no dipole moment. Methane is symmetrical and any slight diploes in the four bonds cancel perfectly. Water is a "bent" molecule and the two dipolar bonds row in the same direction and add up to the net dipole value. 
+
+    The dipole-dipole interactions in water will hold the molecules near each other with the preferred orientation aligning the dipoles so as to minimize the overall electric field. Within water, this sea of dipoles creates a medium with a high dielectric constant. This is the ability of a material to oppose charges within it. Any charges that appears in water (e.g. a sodium ion and a chloride ion) will be quenched by water aligning its dipole moments to negate those charges. Ions in water do not experience the same interactive forces as they would in a non-polar medium. 
+
+Ionic interactions
+: Ionic forces between charged or partially charged groups can stabilize interactions. The hydrogen atoms of water have a partial positive charge and the oxygens atoms are neagtively charged to match. These charegs can experience electrostatic attraction that will align the hydrogen atoms of water molecules toward the oxygen atoms of others.
+
+Hydrogen bonds
+: Explaining a boiling point difference of 260°C between methane and water requires discussing something more than weak electrostatic forces. The strongest intramolecular force between water molecules is the hydrogen bond. We will analyze hydrogens bonds in water in the [next section](#sec-water-molecule-hbond).
+
+
+::::{admonition} {sc}`Review: Distances between molecules in a crystal`
+:class: bhw-deeper
+:label: aside-water-intramolecular-density
+:class: dropdown
+
+I stated above that water molecules must be closer together in liquid water compared to liquid methane. The densities of liquid water is more than twice that of liquid methane. this difference cannot be rationalized by the small difference in molecular weight.
+
+What is the spacing between water and methane molecules in the liquid state? I could not find experimental evidence in five minutes of searching, but I quickly came across lots of data for the solid state. Distances between atoms in crystals are easily measured by x-ray diffraction.
+
+For methane, I came across of recent paper that analyzed the crystal stryctures of solid methane and nitrogen {cite:p}`Maynard-Casely2020`. In a graph expressing the volume occupied by the methane unit cell at various temperatures within the face-centered cubic crystal lattice, I took the value of 210&nbsp;Å{sup}`3`. That means that each side of the cubic unit cell is 5.94&nbsp;Å. In a face-centered arrangement, There is a molecule of methane at each corner of the cube and in the center of each square face. that means that the sitance between carbon atoms in a methane crystal is half the diagonal of a square face. We can use the Pythagorean theorem to determine that value.
+\begin{align}
+a^2 + a^2 &= c^2 \\
+2(5.94^2) &= c^2 \\
+8.40 &= c
+\end{align}
+So the diagonal is 8.40&nbsp;Å and the spacing between the carbon atoms (the center of each metahn molecule) is 4.20&nbsp;Å.
+
+We can perform a quick sanity check on this data. There would be a total of four methane molecules in a face-centered cubic unit cell. We have the vulme of the cell and the mass within it. Can we obtain the density?
+\begin{align}
+d &= \frac{\text{mass}}{\text{volume}} \\
+d &= \frac{4\;\text{molecules}\times 16\;\text{g/mol}\times \frac{1 mol}{6.022\times 10^{23}\;\text{molecules}}}{210\;\AA^3 \times \left(\frac{10^{-8}\;\text{cm}}{1\;\AA} \right)^3}\\
+d &= 0.51\;\text{g/cm}^3
+\end{align}
+
+The CRC handbook reports the density of liquid methane to be 0.42&nbsp;g/cm{sup}`3`. I would expect that solid methane is denser, so it appears that the data for the unit cell was reasonable. 
+
+All of these calculations can be found in your textbook from general chemistry. See [Chapter 10.6](https://openstax.org/books/chemistry-atoms-first-2e/pages/10-6-lattice-structures-in-crystalline-solids) of  “[Chemistry: Atoms First](https://openstax.org/details/books/chemistry-atoms-first-2e)” by Flowers et al. at OpenStax.
+
+We have calculated a value for the spacing between the center of each methane molecule in a solid crystal calculated to be about 4.2 Å. The value for the distance between oxygen atoms in ice is much more readily available, and I will use the [value reported on Wikipedia](https://en.wikipedia.org/wiki/Phases_of_ice) of 2.75 Å. The bond length to the hydrogen atoms is very similar in both methane and water. The lone pairs of water are smaller than the electron cloude associated with a bonded atom, but the difference in spacing seems to be too large to explain by that fact alone. Could stronger intramolecular forces be pulling water molecules a little closer together than their van der Waals surfaces would be expected to allow?
+
+:::{admonition} {sc}`Was that too much?`
+:class:bhw-funfact
+Calculating parameters from crystal data is not a part of this course, but it is a skill you may recall from your general chemistry. Crystallography is a major part of experimental biochemistry and we will see how the detailed structures of proteins can be determined using data from X-ray crystallography. We won't spend much time on the methodology of crystallography in this course, and will take the data sets as gospel. We shouldn't. If you ever take graduate-level courses in protein crystallography you will learn that the data sets are noisy. Sometimes, they must be "interpreted" by biochemists using their lifetime of experience to peer through the fog. Always know that when someone says "the answer is ${5}$", they may have left off the fact that the answer is $5\pm 6$". 
+:::
+::::
+
 (sec-water-molecule-hbond)=
-### The Hydrogen Bond
+## The Hydrogen Bond
 
-It's a result of the large dipole moment and uneven electron sharing in bonds between hydrogen and electronegative second-row elements: oxygen, nitrogen and fluorine. The dipoles will align but there is also a weak donation of electron density from the non-bonding moelcular orbital for the lone pair on the electronegative atom and the empty antibonding MO for the bond to a hydrogen atom on the other molecule. Relaxing the high electron density on the electronegative atom will lower the energy of the system {cite:p}`Herschlag2018`. 
+It's a result of the large dipole moment and uneven electron sharing in bonds between hydrogen and electronegative second-row elements: oxygen, nitrogen and fluorine. The dipoles will align but there is also a weak donation of electron density from the non-bonding molecular orbital for the lone pair on the electronegative atom and the empty antibonding MO for the bond to a hydrogen atom on the other molecule. Relaxing the high electron density on the electronegative atom will lower the energy of the system {cite:p}`Herschlag2018`. 
 
-{cite:t}`Scheiner2019`
-{cite:t}`Huggins1971`
+There are two major drivers of the hydrogen bond: electrostatic forces and charge-transfer stabilization.
 
-% Donor and acceptor roles (water is both, twice each); strength and
-% directionality compared with covalent and van der Waals interactions.
+:::{figure} images/water-forces.png
+:label: fig-water-hbonds-forces
+:width: 400px
+:alt: The important intramolecular forces in liquid water
+**Attractive forces between water molecules**. Dipole-dipole, electrostaic attraction, and hydrogen bonds provide the intermolecular interactions that hold liquid water together at room temperature. {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
+:::
 
-TODO
+A hydrogen bond is defined as a relatively strong, directional attraction between a hydrogen atom covalently attached to a very electronegative "donor" atom—usually nitrogen (N) or oxygen (O) and a lone pair of electrons on another electronegative "acceptor" atom. Most of the energy that creates a hydrogen bond is derived from opposite-charge attraction (electrostatic interaction) but a significant portion is derived from a weak electron sharing interaction that helps relax the charge difference across the hydrogen bond. So, hydrogen bonds can be said to have a slight covalent character. There has been decades of arguments about the exact nature of the hydrogen bond {cite:p}`Scheiner2019, Huggins1971`. 
 
-(sec-water-molecule-amphoteric)=
-### Acid and Base in One Molecule
+A hydrogen bond donor is the $\ce{X-H}$ bond and the hydrogen bond acceptor is the electronegative atom and its lone pair. Remember, the donor has the hydrogen.
 
-% Amphoteric water: H2O/OH- and H3O+/H2O conjugate pairs. Water as a
-% nucleophile (lone pairs) and as a proton donor.
+The electrostatic contribution is due to the polar hydrogen bond donor and acceptor aligning their partial charges so as to put opposite charges next to each other. The charge-transfer interaction is best explained using molecular orbital theory. In [](#fig-water-hbonds-MOs), I will present the MOs using the local MOs constructed from pairs of $sp^3$ HAOs. We can imagine that, after the electrstatic attraction pulls a slightly positively charged hydrogen close to a sightly negatively charged oxygen atom on an adjacent water, th molecules could interact further if they pulled in a little closer so that the filled NBO of the lone pair of one water interacted with the vacant anti-bonding MO of the bond in the other water. When two orbitals interact we het two new orbitals. One is lowered and the other raised in energy. In this case, the interaction is weak. The hydrogen bond is much longer than a covalent bond and the orbitals are at a greater distance than in bonding interactions. The energy difference between the orbitals is also large. Nevertheless, the weak interaction does lower and raise the NBO and the antibonding MO of the two water molecules. The NBO is filled and the lowering of that energy level provides a real lowering of the overall electronic energy of the system.
 
-TODO
+:::{figure} images/H-bondingMOs.png
+:label: fig-water-hbonds-MOs
+:width: 500px
+:alt: Molecular orbital interactions in hydrogen bonds
+**Molecular orbital interactions in hydrogen bonds**. Weak donation of electron density from the non-bonding MO of one water (a lone pair of electrons) into the anti-bonding MO for the $\ce{O-H}$ bond of the other will lower the energy of the system slightly. {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
+:::
 
-(sec-water-plan-mechanism)=
-### Our First Mechanism
+If we push the water molecules together so that the orbitals in [](#fig-water-hbonds-MOs) interact, we might ask about the electrons in the filled bonding MO for that $\ce{O-H}$ bond. That MO of the hydrogen bond donor will also be interacting with the NBO of the lone pair of the acceptor. Yes, the interaction between two filled orbitals will have a destabilizing effect. Repulsion between filled orbitals is the reason for the preferred van der Waals distance we see between molecules. When the distance between water molecules is shortened slightly, we observe that the stabilizing interaction is greater than the destabilizing electron repulsion. The lone pair NBO is smaller and has greater electron density than the bonding MO of the donor $\ce{O-H}$ bond. So interacting with the empty anti-bonding MO will have more stabilizing effect than the destabilizing interaction of the filled bonding MO. The hydrogen bond cannot be pushed any closer, however. The small stabilizing interaction will be overwhelmed by the respulsion bewteen collection of electrons in both molecules. 
 
-% Autoionization of water: one water acts as a base, another as an acid.
-% Sets up arrow-pushing for later chapters; revisited in sec-water-participant-autoion.
+Does this charge-transfer effect indicate a covalent component to the hydrogen bond? Some say yes, some say no. It really depends on what definition you use to define covalency. We will not explore those arguments. Examine [](#fig-water-hbonds-MOs) again. The overalp between the two MOs is weak. The combined MOs will more closely resemble the contributing MO that is nearer in energy. In this case, the stabilizing MO will look almost exactly like the original lone pair NBO. So it is not a covalent ineraction, but there is a weakly stabilizing combination of a filled NBO and an empty MO that results in a sharing of electron density from one molecule to the other. 
 
-TODO
+### Exploring the Hydrogen Bond
+
+With the definitions of the hydrogen bond in mind, we can state a few predictions and ask some questions.
+
+1. **Covalent bond vs hydrogen bond**. The energy of hydrogen bond between two water molecules will be significant, but will be much, much weaker than a covalent bond. Its length should be much longer. I also expect that the slight electron donation into the antibonding MO for the $\ce{O-H}$ bond of the acceptor will slightly weaken and lengthen that bond.
+    - What evidence is there for the bond angles in hydrogen bonding?
+    - What evidence is there for the bond lengths?
+2. **A flexible connection?**. The anti-bonding MO and the filled NBO will have more interaction if they are aligned along a mutual axis of symmetry. I expect that hydrogen bonds will be strongest when the $\ce{H\bond{...}O-H}$ bond angle is straight (180°).
+    - What evidence is there for the bond angle? How flexible is that bond angle?
+    - The $\ce{H\bond{...}O-H}$ bond angle can be straight even as the donor moves over the surface of the acceptor. Is there evidence for the bond aligning with the lone pairs? 
+3. **Cooperation in connection**. When a hydrogen bond connects, the electron density of the hydrogen bond acceptor is shared into the hydrogen bond donor. This would seem to indicate that the other hydrogen on the acceptor would have a larger positive charge and the tha oxygen atom of the donor would likewise become more negative. While we relax the charge gradient at the hydrogen bond, we increase it elsewhere in the dimer. Subsequent hydrogen bonds to this dimer would therefore be stronger. 
+    - Can we find evidence that hydrogen bonding in water is a cooperative system and that chains of hydrogen bonds are stronger than separated hydrogen bonds?
+
+We can explore these ideas using data sets from the literature and using computational models for hydrogen bonding. 
+
+### Covalent or Not?
+
+We can investigate that first question by using computational chemistry. First let us calculate an optimized structure for a pair of water molecules connected by a hydrogen bond. the result is shown in [](#fig-water-hbond-optimized1). You can perform the calculations yourself using the *Python* notebooks for this exploration. So, you don't have to take my word for it. 
+
+::::{figure}
+:label: fig-water-hbond-optimized1
+:alt: A water dimer with the structure optimized
+:align: center
+:width: 100%
+:::{embed} #water-dimer-show-molecule
+:remove-input: true
+:::
+**A pair of water molecules with a hydrogen bond.** Two water molecules joined by a hydrogen bond (dashed line), optimized in the gas phase at the MP2/aug-cc-pVDZ level of theory. The donor is on the left and the acceptor is on the right. Drag to rotate the molecules. See the code on [its notebook page](#water-dimer-show-molecule). {sc}`[cc by-nc-sa](#sec-images-water-byauthor)`
+::::
+
+#### Bond lengths
+
+The distance between the donor hydrogen and the acceptor oxygen is one way to measure the length of a hydrogen bond. The value in this calculation was found to be 
 
 
 (sec-water-material)=
@@ -349,6 +482,22 @@ TODO
 
 % Water in reactions: as acid and base, as reactant, as product, and in
 % redox. Applies the Reactions, Equilibrium and Kinetics pages to one molecule.
+
+(sec-water-amphoteric)=
+### Acid and Base in One Molecule
+
+% Amphoteric water: H2O/OH- and H3O+/H2O conjugate pairs. Water as a
+% nucleophile (lone pairs) and as a proton donor.
+
+TODO
+
+(sec-water-plan-mechanism)=
+### Our First Mechanism
+
+% Autoionization of water: one water acts as a base, another as an acid.
+% Sets up arrow-pushing for later chapters; revisited in sec-water-participant-autoion.
+
+TODO
 
 (sec-water-participant-autoion)=
 ### Autoionization and pH
@@ -457,21 +606,21 @@ In this chapter there were references to the following chapters or sections of t
 
 - [Bent's rule](https://en.wikipedia.org/wiki/Bent%27s_rule) was mentioned in the discussion for the structure of water. I referenced a page in Wikipedia, which gives an excellent overview of that topic.
 
-**Water, the Molecule**
+**Hydrogen bonds in Water**
 
 In our discussion of the nature of water we reviewed the hydrogen bond between water molecules and the following reference was given.
 
 - Herschlag, D., & Pinney, M. M. (2018). Hydrogen Bonds: Simple after All? *Biochemistry*, *57*(24), 3338–3352. [10.1021/acs.biochem.8b00217](https://hdl.handle.net/10.1021/acs.biochem.8b00217). Open access.
 
-The story of our understanding, as current controversies, in the exact nature of hydrogen bonding could fill more than one book. If you are interested in reading further, below are a few places to start.
+The story of our understanding, and current controversies, in the exact nature of hydrogen bonding could fill more than one book. If you are interested in reading further, below are a few places to start.
 
 - Scheiner, S. (2019). Forty Years of Progress in the Study of the Hydrogen Bond. *Struct. Chem.*, *30*(4), 1119–1128. [10.1007/s11224-019-01357-2](https://hdl.handle.net/10.1007/s11224-019-01357-2). Subscription access.
 - Huggins, M. L. (1971). 50 Years of Hydrogen Bond Theory. *Angew. Chemie Int. Ed. Eng.*, *10*(3), 147–152. [10.1002/anie.197101471](https://hdl.handle.net/10.1002/anie.197101471). Inter-library loan.
 
-% ---- PDF only: everything after this is lettered as an appendix (A, B, ...).
-% Keep this block at the very end of the LAST main-matter chapter. Invisible on the web.
-```{raw:latex}
-\appendix
-```
+**Space chemistry**
+
+Biochemistry will take your mind to amazing places. In a discussion of the distance between molecules in water and methane, I used data from a paper discussing the structures of solid methane and nitrogen and related this information to geological features observed on the dwarf planet Pluto and its moon Chiron. In the introduction of the paper, the authors note that solid water on Pluto is hard as rock and makes up maintain ranges, while solid methane and nitrogen, having weaker intramolecular forces, flows like glaciers do here on our warm planet Earth.
+
+- Maynard-Casely, H. E., Hester, J. R., & Brand, H. E. A. (2020). Re-examining the crystal structure behaviour of nitrogen and methane. *IUCrJ*, *7*(Pt 5), 844–851. [10.1107/S2052252520007460](https://hdl.handle.net/10.1107/S2052252520007460). Open access.
 
 [notebook](notebooks/thermochemistry.ipynb)
